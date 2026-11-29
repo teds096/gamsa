@@ -85,7 +85,9 @@ jobs:
         timeout-minutes: 8
         id: watch
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%u)" != "7" ]; then echo "Not Sunday (UTC): skipped."; exit 0; fi
+          # GitHub starts the 19:00 UTC run up to several hours late, often after midnight UTC, so test the day
+          # as it was 8 hours ago: the Sunday run then counts as Sunday even when it starts on Monday (29 Nov 2026).
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u -d '8 hours ago' +%u)" != "7" ]; then echo "Not the Sunday run: skipped."; exit 0; fi
           python scraper/watch.py | tee /tmp/watch.log
           grep -q WATCH_NEW /tmp/watch.log && echo "new=true" >> "$GITHUB_OUTPUT" || true
 
