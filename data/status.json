@@ -1,8 +1,8 @@
 {
-  "finishedAt": "2026-11-29T00:24:16Z",
+  "finishedAt": "2026-11-29T05:52:46Z",
   "ok": true,
   "failedSteps": [],
   "issue": null,
-  "monthlyCostsRun": false,
+  "monthlyCostsRun": true,
   "linksBroken": false
 }
