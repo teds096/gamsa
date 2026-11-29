@@ -1,6 +1,12 @@
 [
  {
   "date": "2026-11-29",
+  "version": "v21.0.1",
+  "pages": [],
+  "text": "Fixed: on phones, the ribbon on the home page now meets the top line of each card."
+ },
+ {
+  "date": "2026-11-29",
   "version": "v21.0",
   "pages": [],
   "text": "More statements now cite their source. A few lines with no reputable source were removed."
