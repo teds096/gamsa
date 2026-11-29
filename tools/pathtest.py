@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     pg.on("response",lambda r: errs.append("HTTP %s %s"%(r.status,r.url)) if r.status>=400 else None)
     pg.on("console",lambda c: errs.append(c.text+" @ "+str(c.location.get("url"))) if (c.type=="error" and "TUNNEL" not in c.text and "fonts" not in c.text) else None)
     # direct load of deep pages
-    for path,want in [("/","v-home"),("/costs","v-costs"),("/medicines/spironolactone","v-med"),("/pharmacy","v-pharmacy"),("/easy","v-easy"),("/using","v-using"),("/using/clinic-injection","v-using-clinic-injection"),("/easy/doses","v-easy-guide")]:
+    for path,want in [("/","v-home"),("/health-checks","v-health-checks"),("/travel","v-travel"),("/low-dose","v-low-dose"),("/stopping","v-stopping"),("/costs","v-costs"),("/medicines/spironolactone","v-med"),("/pharmacy","v-pharmacy"),("/easy","v-easy"),("/using","v-using"),("/using/clinic-injection","v-using-clinic-injection"),("/doses/testosterone","v-doses-testosterone"),("/costs/authority","v-costs-authority"),("/monitoring/estradiol","v-monitoring-estradiol"),("/easy/doses","v-easy-guide")]:
         pg.goto(B+path); pg.wait_for_timeout(600)
         on=pg.evaluate("(document.querySelector('#main .view.on')||{}).id")
         n=pg.evaluate("document.querySelector('#main .view.on').innerText.length")
@@ -102,8 +102,8 @@ with sync_playwright() as pw:
         chk(pg.evaluate("document.querySelector('.view.on h1').textContent").strip()!="" and pg.evaluate("(document.querySelectorAll('.view.on section.block').length>=3||document.querySelectorAll('.view.on .tile').length>=3)"), f"{r} renders sections or tiles")
     chk(pg.evaluate("document.querySelector('.ack p').textContent").startswith("GAMSA acknowledges the Kaurna"), "acknowledgement of country in footer")
     # read-aloud + figure window still work in path mode
-    pg.goto(B+"/monitoring"); pg.wait_for_timeout(600)   # a figure with a drawing (Costs has only words and charts)
-    pg.query_selector_all("#v-monitoring figure .gf-art")[0].click(); pg.wait_for_timeout(300)
+    pg.goto(B+"/monitoring/timing"); pg.wait_for_timeout(600)   # v20.1: the timing drawing moved here; a figure with a drawing (Costs has only words and charts)
+    pg.query_selector_all("#v-monitoring-timing figure .gf-art")[0].click(); pg.wait_for_timeout(300)
     chk(pg.locator("#figZoom").is_visible(), "diagram window opens in path mode")
     wf=pg.evaluate(WHOLE_FIG); chk(wf=="ok", "path mode: the figure window shows the whole figure ("+wf+")")
     inside=[]

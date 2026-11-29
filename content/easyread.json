@@ -126,13 +126,13 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-22",
+      "updated": "2026-11-29",
       "sources": [
         "content/about.json#Who made this site and why",
         "content/about.json#How GAMSA stays current"
       ],
       "synced": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "fp": {
           "content/about.json#Who made this site and why": "1b0b141894f3",
           "content/about.json#How GAMSA stays current": "3c549e5635fe"
@@ -144,7 +144,7 @@
       "title": "Starting hormones",
       "subtitle": "First steps for adults, and how estradiol and testosterone differ",
       "audience": "you",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/wheretostart.json#The steps at a glance",
         "content/wheretostart.json#Do I need a letter from a psychiatrist?",
@@ -246,6 +246,13 @@
             {
               "icon": "people",
               "lines": [
+                "Aboriginal and Torres Strait Islander people can also go to an Aboriginal community controlled health service.",
+                "In Adelaide, **Nunkuwarrin Yunti** has a GP clinic."
+              ]
+            },
+            {
+              "icon": "people",
+              "lines": [
                 "Most people start with a GP.",
                 "You do not have to.",
                 "A sexual health doctor or a hormone specialist can start hormones too.",
@@ -282,7 +289,7 @@
                 "Bring a list of your medicines.",
                 "Tell your GP about any hormones you already take.",
                 "This includes hormones without a **prescription**.",
-                "Our guide Hormones without a prescription can help you stay safer.",
+                "Our guide Harm reduction for DIY hormones can help you stay safer.",
                 "Write down your questions."
               ]
             },
@@ -510,13 +517,13 @@
         }
       ],
       "synced": {
-        "date": "2026-11-25",
+        "date": "2026-11-29",
         "fp": {
           "content/wheretostart.json#The steps at a glance": "9ad14785130b",
           "content/wheretostart.json#Do I need a letter from a psychiatrist?": "526a496fbf14",
-          "content/wheretostart.json#Two main paths, and lower doses": "6ed7d3ebd64c",
+          "content/wheretostart.json#Two main paths, and lower doses": "74b4723140a1",
           "content/wheretostart.json#Where does the path differ by medicine?": "b5a742575491",
-          "content/wheretostart.json#1. Find a GP or another prescriber": "2f4ceac3da9b",
+          "content/wheretostart.json#1. Find a GP or another prescriber": "493ee63db5fe",
           "content/wheretostart.json#If a GP says no, or is not sure": "53657dbf98cb",
           "content/wheretostart.json#Telehealth and living outside Adelaide": "49b6200fb2b1",
           "content/wheretostart.json#2. Book a long appointment": "249c3d115f91",
@@ -524,16 +531,16 @@
           "content/wheretostart.json#Questions you can ask your GP": "696d76eb4f5c",
           "content/wheretostart.json#3. Your first visit": "ba1446f54467",
           "content/wheretostart.json#4. Blood tests before you start": "77b6c30d152a",
-          "content/wheretostart.json#5. Talk through the changes and give consent": "c15ff63404c4",
+          "content/wheretostart.json#5. Talk through the changes and give consent": "0125d620169e",
           "content/wheretostart.json#6. Fertility and contraception": "a6c3851d1960",
           "content/wheretostart.json#7a. Your first script for estradiol-based hormone therapy": "6f6824366c54",
-          "content/wheretostart.json#7b. Your first script for testosterone-based hormone therapy": "7920655d93b6",
+          "content/wheretostart.json#7b. Your first script for testosterone-based hormone therapy": "1d7147f1c209",
           "content/wheretostart.json#8. Your pharmacy": "49f8b5fdef9c",
-          "content/wheretostart.json#9. Check-ups and blood tests in the first year": "adb570b58137",
+          "content/wheretostart.json#9. Check-ups and blood tests in the first year": "3d133b49f9a2",
           "content/wheretostart.json#If your medicine is in short supply": "31bc88918f2b",
           "content/wheretostart.json#What it costs": "26276ebc7d10",
-          "content/wheretostart.json#If you already take hormones": "832e0cfaf880",
-          "content/wheretostart.json#What changes to expect, and when": "a95ce84ff193",
+          "content/wheretostart.json#If you already take hormones": "e8c04a2636c8",
+          "content/wheretostart.json#What changes to expect, and when": "58bfece00a93",
           "content/wheretostart.json#If you are under 18": "4a9089134d54",
           "content/wheretostart.json#What else is useful to know?": "ae0b5d22a8b5",
           "content/wheretostart.json#Support while you start": "ac060a0d604e"
@@ -638,18 +645,18 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-10-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/pharmacy.json#If you live outside Adelaide",
         "content/pharmacy.json#Getting your name right on the label",
         "content/pharmacy.json#What to tell the pharmacist, and what to avoid"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
-          "content/pharmacy.json#If you live outside Adelaide": "b8fcee6717bd",
+          "content/pharmacy.json#If you live outside Adelaide": "ff84e9000fe4",
           "content/pharmacy.json#Getting your name right on the label": "83b34102b9d9",
-          "content/pharmacy.json#What to tell the pharmacist, and what to avoid": "3db0d1359448"
+          "content/pharmacy.json#What to tell the pharmacist, and what to avoid": "2238a0b41d7b"
         }
       }
     },
@@ -731,18 +738,18 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/dosing.json#If your medicine is hard to get",
         "content/pharmacy.json#If you run out and have no script",
         "template.html#renderMeds"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/dosing.json#If your medicine is hard to get": "188c6fe742ff",
           "content/pharmacy.json#If you run out and have no script": "1d12160c4886",
-          "template.html#renderMeds": "60724375e9f2"
+          "template.html#renderMeds": "fce1e5c2cfa5"
         }
       }
     },
@@ -833,7 +840,7 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/costs.json#What the PBS is",
         "content/costs.json#What you pay at the counter",
@@ -843,14 +850,14 @@
         "content/costs.json#If cost is a barrier"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/costs.json#What the PBS is": "7653c096838b",
           "content/costs.json#What you pay at the counter": "369e69633241",
           "content/costs.json#The PBS Safety Net": "0093a943e456",
           "content/costs.json#Closing the Gap: lower costs for Aboriginal and Torres Strait Islander people": "da4250a39469",
           "content/costs.json#Brand premiums: being aware of them": "6b5555020feb",
-          "content/costs.json#If cost is a barrier": "d5db442f1e78"
+          "content/costs.json#If cost is a barrier": "457ec6f0b270"
         }
       }
     },
@@ -927,16 +934,16 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-10-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/administration.json#Putting on and changing a patch",
         "content/administration.json#Applying gel, and keeping it off other people"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
-          "content/administration.json#Putting on and changing a patch": "99492306c919",
-          "content/administration.json#Applying gel, and keeping it off other people": "92aa9de1fcc4"
+          "content/administration.json#Putting on and changing a patch": "0cd0ed915db9",
+          "content/administration.json#Applying gel, and keeping it off other people": "d1c6b22d58e7"
         }
       }
     },
@@ -970,6 +977,7 @@
                 "Tell your doctor about all your other medicines.",
                 "Testosterone can make your blood thicker.",
                 "Some medicines for diabetes, the heart or the kidneys can do this too.",
+                "Do not stop them.",
                 "If you take one of them, you may need more blood tests."
               ]
             },
@@ -1032,7 +1040,9 @@
                 "Some people feel very low.",
                 "A very small number of people have thoughts of suicide.",
                 "Tell your doctor if your mood changes.",
-                "If you feel low or unsafe, ring Lifeline on **13 11 14**, any time."
+                "If you feel low or unsafe, ring Lifeline on **13 11 14**, any time.",
+                "Young people can ring Kids Helpline on **1800 55 1800**, any time.",
+                "Aboriginal and Torres Strait Islander people can ring 13YARN on **13 92 76**, any time."
               ]
             }
           ],
@@ -1053,6 +1063,8 @@
             {
               "icon": "warn",
               "lines": [
+                "Just after an injection, a few people have a rare reaction.",
+                "Ring **000** if you cough a lot, feel short of breath, have chest pain or your face swells.",
                 "Never share needles.",
                 "Put used needles in a sharps bin, not in the rubbish.",
                 "Your pharmacy can tell you where to get a sharps bin.",
@@ -1065,7 +1077,7 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/administration.json#Your long-acting injection: finding the right spot",
         "content/administration.json#What happens at the injection appointment",
@@ -1075,14 +1087,14 @@
         "content/medicines.json#testosterone-undecanoate"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/administration.json#Your long-acting injection: finding the right spot": "da693f991200",
-          "content/administration.json#What happens at the injection appointment": "6e0531e0d613",
-          "content/administration.json#Learning to inject testosterone yourself": "57151cf74d1f",
-          "content/administration.json#Disposing of needles and leftover medicine": "8eeb91ad447f",
-          "content/medicines.json#gnrh-analogues": "a2be7e95abaa",
-          "content/medicines.json#testosterone-undecanoate": "da88c15c0ed4"
+          "content/administration.json#What happens at the injection appointment": "fef94219773d",
+          "content/administration.json#Learning to inject testosterone yourself": "6789945c3226",
+          "content/administration.json#Disposing of needles and leftover medicine": "8e81569e03e1",
+          "content/medicines.json#gnrh-analogues": "5d79b1301bc1",
+          "content/medicines.json#testosterone-undecanoate": "25be3e4f7dfa"
         }
       }
     },
@@ -1127,18 +1139,18 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-10-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/administration.json#Taking tablets and capsules",
         "content/administration.json#When you miss a dose",
         "content/administration.json#Storing your medicine safely at home"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
-          "content/administration.json#Taking tablets and capsules": "0eacc06f925d",
-          "content/administration.json#When you miss a dose": "8a8e55104bdd",
-          "content/administration.json#Storing your medicine safely at home": "7bf34b2e55ce"
+          "content/administration.json#Taking tablets and capsules": "6ae50e7479fb",
+          "content/administration.json#When you miss a dose": "cf598b1e6fc6",
+          "content/administration.json#Storing your medicine safely at home": "6869a03688a7"
         }
       }
     },
@@ -1254,7 +1266,7 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it",
         "content/monitoring.json#Blood tests and reviews",
@@ -1263,12 +1275,12 @@
         "content/administration.json#Dose and symptom logs to print"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
-          "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it": "b985fea6438e",
-          "content/monitoring.json#Blood tests and reviews": "e005baa6dcd3",
-          "content/monitoring.json#Getting the timing of the blood test right": "35398ef53c49",
-          "content/monitoring.json#Reading your results": "04fa6eb32a9b",
+          "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it": "716b953dbe57",
+          "content/monitoring.json#Blood tests and reviews": "36cf219f65cd",
+          "content/monitoring.json#Getting the timing of the blood test right": "8176358b1cde",
+          "content/monitoring.json#Reading your results": "49d5e99028a9",
           "content/administration.json#Dose and symptom logs to print": "342f20ce3253"
         }
       }
@@ -1366,6 +1378,22 @@
               ]
             },
             {
+              "icon": "people",
+              "lines": [
+                "Aboriginal and Torres Strait Islander people can see a doctor at **Nunkuwarrin Yunti** in Adelaide.",
+                "It is an Aboriginal community controlled health service.",
+                "The Aboriginal Health Council of South Australia has a list of other services."
+              ]
+            },
+            {
+              "icon": "phone",
+              "lines": [
+                "Are you Deaf, or is it hard for you to hear or speak?",
+                "You can call **000** through the **National Relay Service**.",
+                "You can use chat, SMS, voice relay or TTY."
+              ]
+            },
+            {
               "icon": "speak",
               "lines": [
                 "You can tell us if something on the website is wrong or missing.",
@@ -1376,13 +1404,13 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-10-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/resources.json#Care and support in South Australia",
         "content/resources.json#National information"
       ],
       "synced": {
-        "date": "2026-11-07",
+        "date": "2026-11-29",
         "fp": {
           "content/resources.json#Care and support in South Australia": "059d6fd56ca0",
           "content/resources.json#National information": "0f0dd6050ba4"
@@ -1391,10 +1419,10 @@
     },
     {
       "id": "diy-hormones",
-      "title": "Hormones without a prescription",
-      "subtitle": "Staying safer, clean needles, and getting help",
+      "title": "Harm reduction for DIY hormones",
+      "subtitle": "Hormones without a prescription: staying safer, clean needles, and getting help",
       "audience": "you",
-      "updated": "2026-11-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/diyhormones.json"
       ],
@@ -1573,7 +1601,7 @@
             {
               "icon": "phone",
               "lines": [
-                "Call 13 11 26 if you took too much medicine."
+                "Call the Poisons Information Centre on 13 11 26 if you took too much medicine."
               ]
             },
             {
@@ -1594,9 +1622,9 @@
         }
       ],
       "synced": {
-        "date": "2026-11-25",
+        "date": "2026-11-29",
         "fp": {
-          "content/diyhormones.json": "fa2eefda0fe6"
+          "content/diyhormones.json": "05ee469608a3"
         }
       }
     },
@@ -1605,7 +1633,7 @@
       "title": "Words and terms",
       "subtitle": "Words about gender and trans people",
       "audience": "you",
-      "updated": "2026-11-22",
+      "updated": "2026-11-29",
       "sources": [
         "content/terminology.json#Where should I start?",
         "content/terminology.json#Are sex, gender and sexual orientation the same thing?",
@@ -1716,14 +1744,14 @@
         }
       ],
       "synced": {
-        "date": "2026-11-22",
+        "date": "2026-11-29",
         "fp": {
           "content/terminology.json#Where should I start?": "243aa0cbea44",
           "content/terminology.json#Are sex, gender and sexual orientation the same thing?": "d15d1c31f3f7",
           "content/terminology.json#Words about gender": "1213cd6bf8d8",
           "content/terminology.json#Pronouns, names and titles": "016b6314d465",
-          "content/terminology.json#Do all cultures use the same words?": "854ba72524b9",
-          "content/terminology.json#How have the words changed?": "cf64cbd3ba88"
+          "content/terminology.json#Do all cultures use the same words?": "7b7f5671d9d7",
+          "content/terminology.json#How have the words changed?": "719b22d67f32"
         }
       }
     },
@@ -1868,18 +1896,18 @@
         }
       ],
       "audience": "allies",
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/allies.json#How to help with their medicines",
         "content/allies.json#Pharmacy visit checklist",
         "template.html#renderMeds"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/allies.json#How to help with their medicines": "e143123bde9b",
           "content/allies.json#Pharmacy visit checklist": "bb98e423b64d",
-          "template.html#renderMeds": "60724375e9f2"
+          "template.html#renderMeds": "fce1e5c2cfa5"
         }
       }
     },
@@ -1966,17 +1994,17 @@
           ]
         }
       ],
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/allies.json#What the medicines are",
         "content/administration.json#What happens at the injection appointment",
         "content/administration.json#Your long-acting injection: finding the right spot"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/allies.json#What the medicines are": "165a1ab52078",
-          "content/administration.json#What happens at the injection appointment": "6e0531e0d613",
+          "content/administration.json#What happens at the injection appointment": "fef94219773d",
           "content/administration.json#Your long-acting injection: finding the right spot": "da693f991200"
         }
       }
@@ -2064,16 +2092,16 @@
           ]
         }
       ],
-      "updated": "2026-11-07",
+      "updated": "2026-11-29",
       "sources": [
         "content/allies.json#What actually goes wrong",
         "content/monitoring.json#Blood tests and reviews"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/allies.json#What actually goes wrong": "952ede01a97c",
-          "content/monitoring.json#Blood tests and reviews": "e005baa6dcd3"
+          "content/monitoring.json#Blood tests and reviews": "36cf219f65cd"
         }
       }
     },
@@ -2155,13 +2183,13 @@
           ]
         }
       ],
-      "updated": "2026-10-24",
+      "updated": "2026-11-29",
       "sources": [
         "content/allies.json#Being an ally more broadly",
         "content/allies.json#Local services"
       ],
       "synced": {
-        "date": "2026-11-23",
+        "date": "2026-11-29",
         "fp": {
           "content/allies.json#Being an ally more broadly": "9ea0c2edb3d4",
           "content/allies.json#Local services": "0068e9e00931"
@@ -2237,21 +2265,28 @@
             {
               "icon": "doc",
               "lines": [
-                "The Australian government is asking for comments on new advice about puberty blockers.",
-                "You can read it on the NHMRC website.",
+                "The Australian government is asking for comments on new advice about **puberty blockers**.",
+                "You can read it on the website of the **NHMRC**, a national health body.",
                 "Comments close on 18 January 2027."
               ]
             },
             {
               "icon": "phone",
               "lines": [
-                "You can call Kids Helpline any time on 1800 55 1800."
+                "Your child can call Kids Helpline any time on 1800 55 1800."
               ]
             },
             {
               "icon": "people",
               "lines": [
                 "Parents can get support from groups like Transcend and PFLAG+."
+              ]
+            },
+            {
+              "icon": "people",
+              "lines": [
+                "Aboriginal and Torres Strait Islander families can go to an Aboriginal community controlled health service.",
+                "In Adelaide, one is **Nunkuwarrin Yunti**."
               ]
             },
             {
@@ -2263,14 +2298,14 @@
           ]
         }
       ],
-      "updated": "2026-11-08",
+      "updated": "2026-11-29",
       "sources": [
         "content/parents.json"
       ],
       "synced": {
-        "date": "2026-11-24",
+        "date": "2026-11-29",
         "fp": {
-          "content/parents.json": "fe06414728b2"
+          "content/parents.json": "2e204c85e6fd"
         }
       }
     }
@@ -2369,6 +2404,10 @@
       "d": "A service that gives out clean needles and syringes, and takes back used ones."
     },
     {
+      "w": "NHMRC",
+      "d": "The National Health and Medical Research Council. It is a national health body. It writes health advice for Australia."
+    },
+    {
       "w": "Oestrogen",
       "d": "A hormone. Some people take it as a medicine."
     },
@@ -2387,6 +2426,10 @@
     {
       "w": "Prescription",
       "d": "A note from your doctor that lets you get a medicine."
+    },
+    {
+      "w": "Puberty blockers",
+      "d": "Medicines that pause the body changes of puberty for a while."
     },
     {
       "w": "Referral",

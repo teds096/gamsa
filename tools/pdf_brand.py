@@ -49,7 +49,7 @@ def brand(path, logo):
 
 # document titles: browser PDF viewers show this in the tab and screen readers announce it (WCAG technique PDF18)
 TU = "Testosterone undecanoate IM injection: "
-TITLES = {"pharmacy-visit-checklist": "Pharmacy visit checklist", "pbs-authority-wording-card": "PBS Authority wording card",
+TITLES = {"my-medicines-wallet-card": "My medicines wallet card", "pharmacy-visit-checklist": "Pharmacy visit checklist", "pbs-authority-wording-card": "PBS Authority wording card",
           "testosterone-undecanoate-im-adverse-event-form": TU + "adverse event form", "testosterone-undecanoate-im-clinic-audit-tool": TU + "clinic audit tool",
           "testosterone-undecanoate-im-competency-checklist": TU + "competency checklist", "testosterone-undecanoate-im-sop-and-training-guide": TU + "SOP and training guide",
           "testosterone-undecanoate-im-treatment-room-card": TU + "treatment-room card"}

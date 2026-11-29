@@ -1,7 +1,7 @@
 {
- "title": "Using hormones without a prescription",
+ "title": "Harm reduction for DIY hormones",
  "kicker": "For trans and gender diverse people",
- "intro": "Some people take hormones they got without a prescription, for example online, from overseas or from a friend. This page is for you, and it is written without judgement. It covers ways to lower the risks, where to get clean needles in South Australia, and how to move to prescribed care when you are ready. It is general information, not medical advice.",
+ "intro": "**Using hormones without a prescription.** Some people take hormones they got without a prescription, for example online, from overseas or from a friend. This page is for you, and it is written without judgement. It covers ways to lower the risks, where to get clean needles in South Australia, and how to move to prescribed care when you are ready. It is general information, not medical advice.",
  "sections": [
   {
    "h": "Who this page is for",
@@ -61,7 +61,7 @@
    "nav": "Blood tests",
    "body": [
     "Blood tests show your hormone levels and whether your body is coping. Routine tests may include a full blood count, kidney function and electrolytes, liver function, and hormone levels [1, p36].",
-    "A GP can order these tests. You can ask for them even before you have a prescription."
+    "A GP can order these tests."
    ],
    "after": [
     "[Blood tests](#/monitoring) explains the tests for each medicine and what the results mean."
@@ -155,10 +155,10 @@
     "[Trans Health SA](https://transhealthsa.com/): support groups, crisis supports, and medical and legal information",
     "[QLife, 1800 184 527, 3pm to 9pm every day](https://qlife.org.au/)",
     "[13YARN](https://www.13yarn.org.au/), 13 92 76: crisis support for Aboriginal and Torres Strait Islander people, any time",
-    "[Hepatitis SA](https://hepatitissa.asn.au/), 1800 437 222",
+    "[Hepatitis SA](https://hepatitissa.asn.au/), 1800 437 222 [24]",
     "Alcohol and Drug Information Service (ADIS), 1300 131 340: confidential phone counselling, information and referral [9]",
     "[Transcend Australia's tip sheet on the risks of DIY hormones](https://transcend.org.au/wp-content/uploads/2026/06/TA-QLD-Understanding-Risks-of-DIY-Hormone-Treatment-tip-sheet.pdf), written for Queensland services",
-    "[Hormones without a prescription in Easy Read](#/easy/diy-hormones): this page in short, simple sentences",
+    "[Harm reduction for DIY hormones in Easy Read](#/easy/diy-hormones): this page in short, simple sentences",
     "In an emergency, call 000"
    ]
   }
@@ -278,6 +278,11 @@
    "n": 23,
    "text": "Canberra Health Services. Management of Occupational Blood and Body Fluid Exposures (BBFE). Procedure CHS25/091. Canberra: ACT Government; complete review 7 February 2025. Section 3.1, Table 1. Accessed 20 November 2026.",
    "url": "https://www.canberrahealthservices.act.gov.au/__data/assets/word_doc/0010/1981441/Management-of-Occupational-Blood-and-Body-Fluid-Exposures-BBFE.docx"
+  },
+  {
+   "n": 24,
+   "text": "Hepatitis SA. Home page (\"Call 1800 437 222\"). Adelaide: Hepatitis SA. Accessed 29 November 2026.",
+   "url": "https://hepatitissa.asn.au/"
   }
  ]
 }

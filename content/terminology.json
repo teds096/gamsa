@@ -169,7 +169,7 @@
         "**Use the word the person uses:** ask respectfully how they would like to be described, and be led by how they talk about themselves, their family and their relationships [16] [18]. Ask them who it is safe to share this with [18].",
         "**Many parts of who someone is:** culture, language, religion, migration and gender all shape a person's life and how they talk about it [18] [15] [1, p14].",
         "**Aboriginal and Torres Strait Islander peoples:** there are hundreds of First Nations languages, and many nations and cultures. So the right words depend on what each community finds respectful [16]. TransHub's Trans Mob page says First Nations cultures have always recognised many ways of understanding gender, and that the words some communities use differ from place to place [3]. Rather than learning these words from a list, learn from community-led sources such as [TransHub's Trans Mob page](https://www.transhub.org.au/social/trans-mob/) and [BlaQ](https://blaq.org.au/), a peak organisation for First Nations LGBTQSB+ people (BlaQ's own term) [3] [22].",
-        "**Aboriginal Community Controlled Health Organisations (ACCHOs):** health services led by local communities, in cities, regional towns and remote areas. Their care looks after social, emotional, physical and cultural wellbeing. NACCHO lists [ACCHO locations](https://www.naccho.org.au/locations/) [21].",
+        "**Aboriginal Community Controlled Health Organisations (ACCHOs):** health services led by local communities, in cities, regional towns and remote areas. Their care looks after social, emotional, physical and cultural wellbeing. NACCHO lists [ACCHO locations](https://www.naccho.org.au/locations/) [21]. In South Australia, the [Aboriginal Health Council of South Australia](https://ahcsa.org.au/our-members/) lists its member services, including [Nunkuwarrin Yunti](https://nunku.org.au/our-services/physical/general-clinic/) in Adelaide [24] [25].",
         "**Interpreters:** GPs and community pharmacies can get a free interpreter for people with limited English who are eligible for Medicare. This is TIS National's Free Interpreting Service, so you can ask for one [19]. Most TIS National interpreting is free for people who do not speak English, as the service being contacted usually pays. TIS National's phone line, 131 450, is open 24 hours a day [20].",
         "**Multicultural and multifaith communities:** [AGMC](https://agmc.org.au/) is a community group for LGBTIQ people who are multicultural or multifaith. It works on how race, culture, religion and LGBTIQ identities meet [23]."
       ]
@@ -239,7 +239,7 @@
           },
           {
             "lead": "2026:",
-            "text": "AusPATH's new standards (version 2, first published in December 2025 and updated in April 2026) say \"estradiol-based\" and \"testosterone-based\" instead of \"feminising\" and \"masculinising\", and the Census asks about gender."
+            "text": "AusPATH's new standards (version 2, first published in December 2025 and updated in April 2026) say \"estradiol-based\" and \"testosterone-based\" instead of \"feminising\" and \"masculinising\", and the 2026 Census has a new topic on sexual orientation and gender [26]."
           }
         ],
         "legend": [
@@ -282,7 +282,7 @@
   "references": [
     {
       "n": 1,
-      "text": "AusPATH (Australian Professional Association for Trans Health). Australian Standards of Care for Informed Consent Gender-Affirming Hormone Therapy, Version 2 (2025), also called AusPATH SOC 2025. PDF released 30 April 2026. Page numbers are the printed page numbers. Accessed 20 and 22 November 2026.",
+      "text": "AusPATH (Australian Professional Association for Trans Health). Australian Standards of Care for Informed Consent Gender-Affirming Hormone Therapy, version 2 (2026; the document's footer reads \"AusPATH SOC 2025\"). PDF released 30 April 2026. Page numbers are the printed page numbers. Accessed 20 and 22 November 2026.",
       "url": "https://auspath.org.au/wp-content/uploads/2026/05/Standards_of_Care_Digital_Final_30_April_2026.pdf"
     },
     {
@@ -394,6 +394,21 @@
       "n": 23,
       "text": "AGMC Inc. Home page (multicultural and multifaith LGBTIQ community). Melbourne: AGMC. Accessed 22 November 2026.",
       "url": "https://agmc.org.au/"
+    },
+    {
+      "n": 24,
+      "text": "Aboriginal Health Council of South Australia. Our members. Adelaide: AHCSA. Accessed 29 November 2026.",
+      "url": "https://ahcsa.org.au/our-members/"
+    },
+    {
+      "n": 25,
+      "text": "Nunkuwarrin Yunti of South Australia. General clinic. Adelaide: Nunkuwarrin Yunti. Accessed 29 November 2026.",
+      "url": "https://nunku.org.au/our-services/physical/general-clinic/"
+    },
+    {
+      "n": 26,
+      "text": "Australian Bureau of Statistics. 2026 Census topics and data release plan (released 25 November 2025; \"Sexual orientation and gender (new topic)\"). Canberra: ABS. Accessed 29 November 2026.",
+      "url": "https://www.abs.gov.au/statistics/research/2026-census-topics-and-data-release-plan"
     }
   ]
 }

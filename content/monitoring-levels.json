@@ -1,5 +1,5 @@
 {
-  "reviewed": "2026-11-07",
+  "reviewed": "2026-11-29",
   "about": "B-34 (v19.5, 7 Nov 2026). One place for blood-test timing, aims and when to talk to the prescriber. build.py draws the tables on /monitoring (sections with \"levels\": group id), the 'Blood tests' box on each medicine page, and the blood-test record printable reads the rows marked printable. 'aim' and 'talkIf' are patient wording; 'clinician' is one line under 'For clinicians'; 'other' shows as 'Other guidance'. Sources are cited by id; build.py turns them into each page's reference numbers (an existing reference with the same URL, and the 'match' words if given, is reused; otherwise the source's own text is added). Research: claude/monitoring-research-2026-11-07.md. v19.5 R2 (7 Nov 2026): 'sheets' = one /monitoring section, one printable (file) and the box on its medicine 'pages' per medicine and route; a /monitoring section names its sheet with \"levels\": sheet id; 'key' is the printable's Key points line.",
   "sources": {
     "AUS26": {

@@ -1,6 +1,6 @@
 {
   "title": "Blood tests and monitoring",
-  "intro": "This page is about the blood tests and reviews that go with gender-affirming hormone therapy. It covers what is checked for each medicine, when the sample is taken, and what it usually aims for. It also explains how to read your results. It is background reading, not a prescription. Fertility, sexual function, PrEP and surgery are on the [Fertility, PrEP and surgery](#/related-care) page. The forms each medicine comes in and the dose ranges are on the [Medicines, doses and formulations](#/doses) page. If you are about to start hormones, the first steps, including the first blood tests, are on [Where to start with hormones](#/where-to-start).",
+  "intro": "This page is about the blood tests and reviews that go with gender-affirming hormone therapy. It covers what is checked for each medicine, when the sample is taken, and what it usually aims for. It also explains how to read your results. It is background reading, not a prescription. Fertility, sexual function, PrEP and surgery are on the [Fertility, PrEP and surgery](#/related-care) page. The forms each medicine comes in and the dose ranges are on the [Medicines, doses and formulations](#/doses) page. If you are about to start hormones, the first steps, including the first blood tests, are on [Where to start with hormones](#/where-to-start). If you take a lower dose by choice, [Low-dose and non-binary goals](#/low-dose) explains how reviews and blood tests work for you.",
   "sections": [
     {
       "h": "Blood tests and reviews",
@@ -9,7 +9,7 @@
         "For estradiol-based therapy, Australia's 2026 standards of care recommend a trough oestradiol above about 250 pmol/L [1]. The trough is the lowest level, just before the next dose. There is no fixed upper limit [1]. For people who want full suppression, they recommend total testosterone below 2 nmol/L [1]. The 2019 position statement suggested 250–600 pmol/L [2].",
         "For testosterone-based therapy, the usual target is a trough total testosterone of about 10–20 nmol/L [1]. This is for the long-acting injection, Testogel and cream [1]. Testavan and the short-acting injections are tested at a different time and read against different numbers. See the testosterone sections below [1]. Other guidance differs. The 2019 position statement and the 2020 Australian GP guides suggest 10–15 nmol/L [2][3][4]. Australia's 2026 standards of care, which this site follows, give about 10–20 [1]. Testosterone also thickens the blood, so haematocrit (the share of the blood that is red cells) is checked [2][3]. If it is 0.50 L/L (50%) or above, the dose or the time between doses is usually reviewed [2][3]. The product information for several testosterone injections now also warns about SGLT-2 inhibitors [5]. These are medicines for diabetes, heart failure or kidney disease, such as empagliflozin or dapagliflozin. Taken with testosterone, they have been linked to too many red blood cells. So the blood count is checked more closely [5]. This warning is not yet in every product information [6]. So tell your prescriber if you take one, whatever form of testosterone you use [6].",
         "Reviews cover more than levels. They also cover blood pressure, weight and smoking [2][7]. And they cover how you are going in yourself: your mood, energy and sleep, and whether the changes match what you hoped for [2][7].",
-        "Screening follows the organs you have, not your gender and not your hormones [2][7]. If you have a cervix, screening is still due every five years [8]. You can collect your own swab. Many people find this far easier than a speculum examination [8]. The same applies to breast or chest tissue [7]. It also applies to prostate tissue, which genital surgery does not remove [7]."
+        "Screening follows the organs you have, not your gender and not your hormones [2][7]. If you have a cervix, screening is still due every five years [8]. You can collect your own swab. Many people find this far easier than a speculum examination [8]. The same applies to breast or chest tissue [7]. It also applies to prostate tissue, which genital surgery does not remove [7]. For cancer screening, bone and heart checks, see [Health checks and screening on hormones](#/health-checks)."
       ],
       "list": [
         "Estradiol-based: oestradiol and total testosterone. Electrolytes (blood salts such as potassium) and kidney function if you take spironolactone. Liver function if you take cyproterone [2][3]",
@@ -99,7 +99,7 @@
           },
           {
             "pic": "calendar",
-            "text": "In the first year, you see your doctor about every 3 months."
+            "text": "In the first year, you see your doctor about every 3 to 4 months."
           },
           {
             "pic": "cycle",
@@ -131,7 +131,7 @@
       "group": "Blood tests for each medicine",
       "body": [],
       "levels": "oestradiol-tablets",
-      "note": "Some things can make an oestradiol result look wrong, such as high-dose biotin: see [Reading your results](#/monitoring#sec-monitoring-18)."
+      "note": "Some things can make an oestradiol result look wrong, such as high-dose biotin: see [Reading your results](#/monitoring/results#sec-monitoring-results-0)."
     },
     {
       "h": "Estradiol patches",
@@ -139,7 +139,7 @@
       "group": "Blood tests for each medicine",
       "body": [],
       "levels": "oestradiol-patches",
-      "note": "Some things can make an oestradiol result look wrong, such as high-dose biotin: see [Reading your results](#/monitoring#sec-monitoring-18)."
+      "note": "Some things can make an oestradiol result look wrong, such as high-dose biotin: see [Reading your results](#/monitoring/results#sec-monitoring-results-0)."
     },
     {
       "h": "Estradiol gel",
@@ -147,7 +147,7 @@
       "group": "Blood tests for each medicine",
       "body": [],
       "levels": "oestradiol-gel",
-      "note": "Gel on the skin where the blood is taken can make the result look far too high: see [Reading your results](#/monitoring#sec-monitoring-18)."
+      "note": "Gel on the skin where the blood is taken can make the result look far too high: see [Reading your results](#/monitoring/results#sec-monitoring-results-0)."
     },
     {
       "h": "Estradiol implants",
@@ -270,7 +270,7 @@
       "body": [
         "When the sample is taken matters as much as what is measured. Most targets in the guidelines are trough levels [2][3]. A trough is the lowest point, just before the next dose is due [2][3].",
         "A sample taken at the wrong time can look far too high or too low, even when nothing is wrong. This can lead to a dose change you did not need.",
-        "For Testogel or testosterone cream, your prescriber will usually want the sample in the morning, before you put on that day's dose [3][1]. For Testavan, it is taken 2 to 4 hours after you put it on [1]. For the long-acting injection, the test is booked just before the next injection is due, not soon after one. For the short-acting injections, the sample is usually taken halfway between injections [1]. Estradiol implants are usually tested every 3 months in the first year [10]."
+        "For Testogel or testosterone cream, your prescriber will usually want the sample in the morning, before you put on that day's dose [3][1]. For Testavan, it is taken 2 to 4 hours after you put it on [1]. For the long-acting injection, the test is booked just before the next injection is due, not soon after one [1]. For the short-acting injections, the sample is usually taken halfway between injections [1]. Estradiol implants are usually tested every 3 months in the first year [10]."
       ],
       "note": "Ask for the right timing to be written on your pathology form. Tell the collection centre when your last dose was. It takes ten seconds, and it saves repeat tests.",
       "nav": "Timing your blood test",
@@ -421,7 +421,7 @@
       "body": [
         "Lab reports mark results as high or low using the sex on your Medicare or lab record. On hormones, that range may not fit your body. In the first year your prescriber may ask the lab for both the male and the female ranges [1].",
         "A single flagged result is a reason to talk with your prescriber, not to change a dose on your own.",
-        "Units: Australian labs report oestradiol in pmol/L, testosterone in nmol/L, and haematocrit as a fraction (0.50 L/L is the same as 50%). Some overseas guidelines and apps use pg/mL and ng/dL instead. For example, 250 pmol/L of oestradiol is about 68 pg/mL. And 10 to 20 nmol/L of testosterone is about 290 to 580 ng/dL. If a number looks very different from the ones on this page, check the unit first. To convert: oestradiol pg/mL × 3.671 = pmol/L, and testosterone ng/dL × 0.0347 = nmol/L."
+        "Units: Australian labs report oestradiol in pmol/L, testosterone in nmol/L, and haematocrit as a fraction (0.50 L/L is the same as 50%). Some overseas guidelines and apps use pg/mL and ng/dL instead. For example, 100 to 200 pg/mL of oestradiol is 367 to 734 pmol/L, and 320 to 1,000 ng/dL of testosterone is 11.1 to 34.7 nmol/L [1]. If a number looks very different from the ones on this page, check the unit first."
       ],
       "listh": "Things that can make a result look wrong",
       "list": [

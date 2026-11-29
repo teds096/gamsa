@@ -7,7 +7,7 @@ import pathlib, json
 url="file://"+str(pathlib.Path("preview.html").resolve())
 B=CHROME
 ROUTES=["#/","#/supply","#/medicines","#/med/spironolactone","#/med/testosterone-undecanoate",
-        "#/doses","#/using","#/using/patches","#/using/gel","#/using/clinic-injection","#/using/injecting-at-home","#/using/tablets-and-implants","#/pharmacy","#/costs","#/easy","#/easy/doses","#/feedback","#/pharmacy-reports","#/sightings"]
+        "#/doses","#/doses/oestrogen","#/doses/testosterone","#/costs/paying-less","#/costs/brands","#/monitoring","#/monitoring/estradiol","#/monitoring/results","#/using","#/using/patches","#/using/gel","#/using/clinic-injection","#/using/injecting-at-home","#/using/tablets-and-implants","#/pharmacy","#/costs","#/easy","#/easy/doses","#/feedback","#/pharmacy-reports","#/sightings","#/health-checks","#/travel","#/low-dose","#/stopping"]
 fails=[]; notes=[]
 WHOLE_FIG = r"""()=>{ const lb=document.getElementById('figZoom'), c=document.querySelector('#lbInner figure.gf'), f=[...document.querySelectorAll('.view.on figure.gf')].find(x=>x.querySelector('.gf-t').textContent===document.getElementById('lbTitle').textContent);
   if(!c||!f) return 'no window copy';
@@ -98,8 +98,8 @@ with sync_playwright() as pw:
     pg.evaluate("document.getElementById('ttsStop').click()")
 
     # figure window on mobile (touch)
-    pg.goto(url+"#/monitoring"); pg.wait_for_timeout(900)   # the Costs figures are words and charts now (no drawing to enlarge)
-    figs=pg.query_selector_all("#v-monitoring figure .gf-art")
+    pg.goto(url+"#/monitoring/timing"); pg.wait_for_timeout(900)   # v20.1: the timing drawing is on /monitoring/timing; the Costs figures are words and charts now (no drawing to enlarge)
+    figs=pg.query_selector_all("#v-monitoring-timing figure .gf-art")
     figs[0].tap(); pg.wait_for_timeout(500)
     chk(pg.locator("#figZoom").is_visible(), "diagram window opens on tap")
     lbb=pg.locator("#figZoom").bounding_box()

@@ -39,7 +39,7 @@
     "**Estradiol-based hormone therapy** uses estradiol. Many people also take an anti-androgen (testosterone blocker), such as spironolactone or cyproterone [1, p25, p30]. **Testosterone-based hormone therapy** uses testosterone [1, p32].",
     "Some people, including some non-binary people, want fewer or slower changes, so they choose a lower dose. That is a valid goal. But a low dose is not no dose, and you cannot pick which changes happen [1, p25]. On testosterone, for example, you cannot have some changes without a deeper voice, and a deeper voice is permanent [1, p32].",
     "[Doses](#/doses) shows the usual dose ranges.",
-    "[TransHub's Hormones 101](https://www.transhub.org.au/medical/hormones-101/) explains hormone therapy in plain language."
+    "[TransHub's Hormones 101](https://www.transhub.org.au/medical/hormones-101/) explains hormone therapy in plain language. [Low-dose and non-binary hormone goals](#/low-dose) explains more."
    ]
   },
   {
@@ -109,7 +109,7 @@
     "[TransHub directory](https://www.transhub.org.au/doctor/): affirming health professionals across Australia; its Treatment filter finds telehealth services, and its Speciality filter finds GPs, endocrinologists and sexual health doctors",
     "[AusPATH provider directory](https://auspath.org.au/providers/): health professionals who are AusPATH members, listed by state",
     "[SHINE SA referral pathways](https://shinesa.org.au/media/2023/09/Referral-Pathways-for-Trans-and-Gender-Diverse-Care.pdf): where to go for trans and gender diverse care in South Australia [4]",
-    "Aboriginal and Torres Strait Islander people can also go to an Aboriginal community controlled health service, such as the [Nunkuwarrin Yunti general clinic](https://nunku.org.au/our-services/physical/general-clinic/) in Adelaide. The [Aboriginal Health Council of South Australia](https://ahcsa.org.au/) lists others. Outside South Australia, see the [NACCHO list of Aboriginal community controlled health services](https://www.naccho.org.au/locations/) in each state and territory. [Closing the Gap](#/costs#sec-costs-3) can lower what you pay for PBS medicines."
+    "Aboriginal and Torres Strait Islander people can also go to an Aboriginal community controlled health service, such as the [Nunkuwarrin Yunti general clinic](https://nunku.org.au/our-services/physical/general-clinic/) in Adelaide. The [Aboriginal Health Council of South Australia](https://ahcsa.org.au/) lists others. Outside South Australia, see the [NACCHO list of Aboriginal community controlled health services](https://www.naccho.org.au/locations/) in each state and territory. [Closing the Gap](#/costs/paying-less#sec-costs-paying-less-1) can lower what you pay for PBS medicines."
    ],
    "after": [
     "**A GP is not the only way in.** A sexual health physician (a specialist doctor in sexual health) or an endocrinologist (a hormone specialist) can also start hormones [4]. Australia's standards of care also apply to nurse practitioners, sexual health clinics and Aboriginal Community Controlled Health Services [1, p9].",
@@ -227,7 +227,7 @@
   {
    "h": "5. Talk through the changes and give consent",
    "body": [
-    "You will talk about the changes to expect and when, which changes are permanent, and the side effects. Stopping hormones is safe unless your ovaries or testes have been removed, and you can start again later [1, p21, p38]. Tell your GP if you want to stop, so they can support you [1, pp46-47].",
+    "You will talk about the changes to expect and when, which changes are permanent, and the side effects. Stopping hormones is usually safe, and you can start again later [1, p21, p38]. If your ovaries or testes have been removed, your body needs some hormone, so talk to your GP before you stop [1, p21, p38]. Tell your GP if you want to stop, so they can support you [1, pp46-47]. [Stopping or pausing hormones](#/stopping) has more.",
     "Hormones mean regular visits and blood tests, and they can cost money over time [1, p21].",
     "Take your time. You can read more on [TransHub](https://www.transhub.org.au/) before you decide [1, p21].",
     "Your GP may ask you to sign a consent form [1, pp71-75]."
@@ -258,7 +258,7 @@
    "body": [
     "Every testosterone product on the PBS needs an Authority script [1, p33]. The PBS rule names the specialists who can do this. For adults, they are an endocrinologist, a urologist and a sexual health physician [13]. What you do next depends on who prescribes for you.",
     "**If one of these specialists prescribes for you,** they can write the PBS script themselves. You do not need to see a second specialist [13].",
-    "**If your GP prescribes for you,** you see one of these specialists once, in person or by telehealth, or your GP prescribes in consultation with one. Ask your GP about this one-time visit. They can help you book it, and they can write the PBS script once the appointment is booked. After that, the specialist's name is used on later scripts [1, p33]. [How the PBS Authority works](#/costs#sec-costs-6).",
+    "**If your GP prescribes for you,** you see one of these specialists once, in person or by telehealth, or your GP prescribes in consultation with one. Ask your GP about this one-time visit. They can help you book it, and they can write the PBS script once the appointment is booked. After that, the specialist's name is used on later scripts [1, p33]. [How the PBS Authority works](#/costs/authority#sec-costs-authority-0).",
     "**Getting a referral.** Ask your GP for a referral to an endocrinologist, urologist or sexual health physician [1, p33]. A nurse practitioner can also refer you [12]. Your GP or the [Trans Health SA directory](https://transhealthsa.com/directory/) can help you find one who sees trans and gender diverse people [4].",
     "**Fees and Medicare.** With a referral, Medicare pays part of the specialist's fee. Without one, Medicare pays a lower rate, so you pay more [12]. A GP referral usually lasts 12 months from your first visit with the specialist [12]. Ask the clinic what you will pay before you book.",
     "If you live more than 100 km from the nearest relevant specialist, the Patient Assistance Transport Scheme (PATS) may help pay to travel to that visit [8].",
@@ -307,7 +307,7 @@
    "after": [
     "Blood levels are a safety guide, not a strict target. How your body is changing matters most [1, p25].",
     "On the long-acting testosterone injection, your level is usually not tested until after the first 3 injections [1, p35].",
-    "When you have the blood test matters. [Getting the timing of the blood test right](#/monitoring#sec-monitoring-17) explains it, and [Blood tests and monitoring](#/monitoring) explains each test.",
+    "When you have the blood test matters. [Getting the timing of the blood test right](#/monitoring/timing#sec-monitoring-timing-0) explains it, and [Blood tests and monitoring](#/monitoring) explains each test.",
     "If you have a cervix, see the Department of Health guide to cervical screening: [Cervical screening for trans and gender diverse people](https://www.health.gov.au/sites/default/files/2025-06/cervical-screening-for-trans-and-gender-diverse-people.pdf)"
    ]
   },
@@ -334,7 +334,7 @@
    "body": [
     "Some people start hormones before they see a doctor, for example with medicine from overseas or interstate, or without a prescription. If that is you, tell your GP what you take and how much, and bring the boxes or a photo of the labels.",
     "It is OK to tell them. GPs are expected to ask about hormones you have taken before, prescribed or not [1, p19], and knowing helps them care for you safely. If you run out, [Working with your pharmacy](#/pharmacy#sec-pharmacy-1) explains what to do.",
-    "If you get hormones without a prescription, [Using hormones without a prescription](#/diy-hormones) has ways to lower the risks, and where to get clean needles."
+    "If you get hormones without a prescription, [Harm reduction for DIY hormones](#/diy-hormones) has ways to lower the risks, and where to get clean needles."
    ]
   },
   {
@@ -349,7 +349,34 @@
    "after": [
     "Hormones do not change your height, your bone structure, or the size of your hands and feet. Estradiol does not raise the voice, but speech therapy can help with how you speak [1, pp23-24].",
     "[TransHub's page on estradiol-based hormones](https://www.transhub.org.au/medical/hormones-feminising/) and [TransHub's page on testosterone-based hormones](https://www.transhub.org.au/medical/hormones-masculinising/) have more on what to expect."
-   ]
+   ],
+   "figTop": true,
+   "figure": {
+    "id": "changes-when",
+    "type": "chart-timeline",
+    "form": "stages",
+    "title": "What changes when",
+    "alt": "Boxes in time order for estradiol-based and testosterone-based hormones",
+    "long": "For each type, the boxes show the changes in the order they usually start.",
+    "lanes": [
+     {"head": "Estradiol-based", "bar": "Changes keep building for about 2 years", "stages": [
+      {"when": "First few months", "items": ["Softer skin", "Lower sex drive", "Fewer erections", "Change in body odour"]},
+      {"when": "Next", "items": ["Breast growth", "Smaller muscles", "Fat moving to new places"]},
+      {"when": "Later on", "items": ["Facial and body hair grow more slowly"]}]},
+     {"head": "Testosterone-based", "bar": "Changes keep building for about 2 years", "stages": [
+      {"when": "First few months", "items": ["Oilier skin", "Higher sex drive", "More hunger", "Genital growth", "Periods slowing, then stopping"]},
+      {"when": "Soon after", "items": ["Voice starts to deepen"]},
+      {"when": "Next", "items": ["Facial and body hair", "More muscle", "Fat moving to new places"]}]}
+    ],
+    "easyTitle": "When changes happen",
+    "easy": [
+     {"pic": "calendar", "text": "Some changes start in the first few months."},
+     {"pic": "clock", "text": "Other changes come later."},
+     {"pic": "curve", "text": "Changes keep building for about 2 years."},
+     {"pic": "people", "text": "Everyone is different."}
+    ],
+    "caption": "A rough guide. Everyone is different [1, p22]."
+   }
   },
   {
    "h": "If you are under 18",

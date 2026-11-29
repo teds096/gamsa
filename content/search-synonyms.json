@@ -1,0 +1,280 @@
+{
+ "whole": {
+  "t": "testosterone",
+  "test": "testosterone",
+  "e": "estradiol",
+  "aa": "blockers",
+  "aas": "blockers"
+ },
+ "words": {
+  "estrogen": "estradiol",
+  "oestrogen": "estradiol",
+  "oestradiol": "estradiol",
+  "estrodial": "estradiol",
+  "estradoil": "estradiol",
+  "estrodiol": "estradiol",
+  "oestrodiol": "estradiol",
+  "testostrone": "testosterone",
+  "testosteron": "testosterone",
+  "testoterone": "testosterone",
+  "testosterome": "testosterone",
+  "testosterene": "testosterone",
+  "testostrerone": "testosterone",
+  "progestrone": "progesterone",
+  "progesteron": "progesterone",
+  "progestorone": "progesterone",
+  "cyproteron": "cyproterone",
+  "cyprotrone": "cyproterone",
+  "cyproterone": "cyproterone",
+  "cyproteronne": "cyproterone",
+  "ciproterone": "cyproterone",
+  "cyprotone": "cyproterone",
+  "spironalactone": "spironolactone",
+  "spirolactone": "spironolactone",
+  "spironolacton": "spironolactone",
+  "spironolactone": "spironolactone",
+  "spirinolactone": "spironolactone",
+  "spiro": "spironolactone",
+  "cypro": "cyproterone",
+  "bica": "bicalutamide",
+  "bicalutamid": "bicalutamide",
+  "bicalutimide": "bicalutamide",
+  "patches": "patch",
+  "jab": "injection",
+  "jabs": "injection",
+  "shot": "injection",
+  "shots": "injection",
+  "needle": "injection",
+  "needles": "injection",
+  "injections": "injection",
+  "script": "prescription",
+  "scripts": "prescription",
+  "repeat": "prescription",
+  "repeats": "prescription"
+ },
+ "pages": {
+  "#/med/estradiol-patches": [
+   "estraderm mx",
+   "estradot"
+  ],
+  "#/med/estradiol-tablets": [
+   "progynova",
+   "zumenon"
+  ],
+  "#/med/estradiol-gel": [
+   "estrogel",
+   "sandrena"
+  ],
+  "#/med/micronised-progesterone": [
+   "progesterone advz",
+   "progesterone advz 100",
+   "progesterone-apx",
+   "prometrium",
+   "utrogestan"
+  ],
+  "#/med/cyproterone-acetate": [
+   "aa",
+   "aas",
+   "androcur",
+   "androcur-100",
+   "androgen blockers",
+   "anterone",
+   "anti androgens",
+   "anti-androgen",
+   "anti-androgens",
+   "antiandrogen",
+   "antiandrogens",
+   "blocker",
+   "blockers",
+   "cyprostat",
+   "cyproterone sandoz"
+  ],
+  "#/med/spironolactone": [
+   "aa",
+   "aas",
+   "aldactone",
+   "androgen blockers",
+   "anti androgens",
+   "anti-androgen",
+   "anti-androgens",
+   "antiandrogen",
+   "antiandrogens",
+   "blocker",
+   "blockers",
+   "spiractin",
+   "spironolactone viatris"
+  ],
+  "#/med/testosterone-undecanoate": [
+   "gonadron",
+   "reandron",
+   "reandron 1000",
+   "rejunon",
+   "rejunon 1000",
+   "testosterone advz",
+   "testosterone advz 1000"
+  ],
+  "#/med/testosterone-esters": [
+   "primoteston depot",
+   "sustanon",
+   "sustanon 250"
+  ],
+  "#/med/testosterone-gel": [
+   "testavan",
+   "testogel"
+  ],
+  "#/med/testosterone-cream": [
+   "androfeme",
+   "androfeme 1",
+   "androforte",
+   "androforte 5"
+  ],
+  "#/med/gnrh-analogues": [
+   "blocker",
+   "blockers",
+   "eligard",
+   "lucrin depot",
+   "puberty blockers",
+   "zoladex"
+  ],
+  "#/med/doxycycline": [
+   "apx-doxycycline",
+   "doryx",
+   "doxsig",
+   "doxycycline sandoz"
+  ],
+  "#/med/topical-retinoid-bpo": [
+   "epiduo",
+   "epiduo forte"
+  ],
+  "#/med/isotretinoin": [
+   "apo-isotretinoin",
+   "isotretinoin gx",
+   "isotretinoin lupin",
+   "isotretinoin-wgr",
+   "oratane"
+  ],
+  "#/med/norethisterone": [
+   "primolut n"
+  ],
+  "#/med/medroxyprogesterone-acetate": [
+   "depo-provera",
+   "provera"
+  ],
+  "#/med/levonorgestrel-iud": [
+   "mirena"
+  ],
+  "#/med/vaginal-oestrogen": [
+   "estro-pess",
+   "vagifem low"
+  ],
+  "#/med/finasteride": [
+   "apo-finasteride",
+   "apo-finasteride 1",
+   "finapen",
+   "finasteride gh",
+   "finasteride gh 1",
+   "propecia"
+  ],
+  "#/med/minoxidil-topical": [
+   "mens regaine extra strength",
+   "womens regaine"
+  ],
+  "#/med/estalis-patches": [
+   "estalis continuous",
+   "estalis sequi"
+  ],
+  "#/med/kliogest-kliovance": [
+   "kliogest",
+   "kliovance"
+  ],
+  "#/med/trisequens": [
+   "trisequens"
+  ],
+  "#/med/femoston": [
+   "femoston 1/10",
+   "femoston 2/10",
+   "femoston-conti"
+  ],
+  "#/med/angeliq": [
+   "angeliq"
+  ],
+  "#/where-to-start": [
+   "gaht",
+   "gender affirming hormone therapy",
+   "gender-affirming hormone therapy"
+  ],
+  "#/using/injecting-at-home": [
+   "jab",
+   "jabs",
+   "needle",
+   "needles",
+   "shot",
+   "shots"
+  ],
+  "#/using/clinic-injection": [
+   "jab",
+   "jabs",
+   "needle",
+   "needles",
+   "shot",
+   "shots"
+  ],
+  "#/health-checks": [
+   "bone density",
+   "bone scan",
+   "breast screen",
+   "breast screening",
+   "cervical",
+   "cervical screening",
+   "dexa",
+   "mammogram",
+   "pap smear",
+   "pap test",
+   "prostate"
+  ],
+  "#/travel": [
+   "airline",
+   "airport",
+   "customs",
+   "flight",
+   "flying",
+   "holiday",
+   "overseas",
+   "plane",
+   "travel",
+   "traveling",
+   "travelling"
+  ],
+  "#/low-dose": [
+   "enby",
+   "low dose",
+   "low-dose",
+   "lowdose",
+   "micro dose",
+   "microdose",
+   "microdosing",
+   "non binary",
+   "non-binary",
+   "nonbinary"
+  ],
+  "#/stopping": [
+   "break",
+   "come off",
+   "coming off",
+   "detransition",
+   "detransitioning",
+   "pause",
+   "pausing",
+   "stop",
+   "stopping"
+  ],
+  "#/costs": [
+   "cost",
+   "costs",
+   "how much",
+   "price",
+   "prices"
+  ]
+ },
+ "note": "Everyday words for the search box (v21.0). whole: only when the whole query is that word. words: one word swapped for the word the site uses. pages: phrases that put that page first in its group. Brand names come from content/medicines.json."
+}

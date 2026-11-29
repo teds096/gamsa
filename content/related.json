@@ -16,7 +16,7 @@
         "Storing eggs and storing sperm differ in cost. They also differ in how invasive they are [1]",
         "Adoption is possible in Australia. It is complex and can take careful planning [1]"
       ],
-      "note": "The [Trans Health SA directory](https://transhealthsa.com/directory/) lists South Australian practitioners. Its listings show which ones offer fertility services.",
+      "note": "The [Trans Health SA directory](https://transhealthsa.com/directory/) lists South Australian practitioners. Its listings show which ones offer fertility services [6].",
       "nav": "Fertility"
     },
     {
@@ -50,7 +50,7 @@
         "Australia's 2026 standards of care say there is not enough evidence to stop estradiol-based therapy as a routine around surgery. They also say that going without gender-affirming hormones can have significant negative effects. Staying on hormones is especially important during and after removal of the testes or ovaries (gonadectomy) [4].",
         "Instead, the plan is made for you. It weighs your risk of bleeding and of clots against the effects of going without hormones. It is made with the surgical team. People at medium to high clot risk are advised to have medicine to prevent clots. Whether to pause hormones is a shared decision, based on your own goals [4].",
         "Older Australian guidance is different. The 2019 position statement says estradiol is usually stopped around the time of surgery to avoid clots. It also says a blocker is not needed after an orchidectomy [5].",
-        "**Where to read more.** TransHub (ACON) has plain-language pages on each [gender-affirming surgery](https://www.transhub.org.au/trans-folk/#surgeries). They cover facial surgery, orchidectomy, genital reconfiguration surgery, top surgery, breast implants, hysterectomy and vocal surgery. Its [genital reconfiguration surgery page](https://www.transhub.org.au/medical/grs/) says some surgeons ask for oestrogen to be lowered for a time before vaginoplasty. It also says people with estradiol implants may time surgery for when blood levels are low. The [Trans Health SA directory](https://transhealthsa.com/directory/) lists South Australian practitioners, including surgeons. It has no pages of surgery information."
+        "**Where to read more.** TransHub (ACON) has plain-language pages on each [gender-affirming surgery](https://www.transhub.org.au/trans-folk/#surgeries). They cover facial surgery, orchidectomy, genital reconfiguration surgery, top surgery, breast implants, hysterectomy and vocal surgery. Its [genital reconfiguration surgery page](https://www.transhub.org.au/medical/grs/) says some surgeons ask for oestrogen to be lowered for a time before vaginoplasty. It also says people with estradiol implants may time surgery for when blood levels are low. The [Trans Health SA directory](https://transhealthsa.com/directory/) lists South Australian practitioners, including surgeons. It has no pages of surgery information. For pausing for other reasons, see [Stopping or pausing hormones](#/stopping)."
       ],
       "list": [
         "Tell your surgeon and your prescriber about every medicine you take. This includes any blocker, progesterone, testosterone injection or implant, and PrEP",
@@ -87,6 +87,11 @@
       "n": 5,
       "text": "Cheung AS, Wynne K, Erasmus J, Murray S, Zajac JD. Position statement on the hormonal management of adult transgender and gender diverse individuals. Med J Aust. 2019;211(3):127-33. Accessed 17 October 2026.",
       "url": "https://www.mja.com.au/journal/2019/211/3/position-statement-hormonal-management-adult-transgender-and-gender-diverse"
+    },
+    {
+      "n": 6,
+      "text": "Trans Health South Australia. Trans Health SA Directory (\"A community-informed list of GPs, specialists, allied health and support services\"). Adelaide: Trans Health SA. Accessed 29 November 2026.",
+      "url": "https://transhealthsa.com/directory/"
     }
   ]
 }

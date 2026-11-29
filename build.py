@@ -23,6 +23,8 @@ else: content["easyread"]["guides"] = [g for g in content["easyread"]["guides"] 
 content["terminology"] = json.loads((R/"content/terminology.json").read_text())   # v19.9: /terminology (Words and terms)
 content["wheretostart"] = json.loads((R/"content/wheretostart.json").read_text())   # v19.9 (Ted, 23 Nov): /where-to-start for people starting hormones
 content["diyhormones"] = json.loads((R/"content/diyhormones.json").read_text())   # v20.0 (Ted, 24 Nov): /diy-hormones harm-reduction page
+content["searchsyn"] = json.loads((R/"content/search-synonyms.json").read_text())   # v21.0 item 14
+for _k in ("healthchecks","travel","lowdose","stopping"): content[_k] = json.loads((R/f"content/{_k}.json").read_text())   # v21.0 (26 Nov): /health-checks /travel /low-dose /stopping
 # v19.9 (22 Nov 2026): /using is a short hub with choice cards; each form of medicine has its own page (/using/<slug>).
 # The sections are moved out of content/administration.json in memory (the file is unchanged, so Easy Read sources still match); references are renumbered per page.
 USPLIT = [("patches", "Estradiol patches", [1], "Estradot, Estraderm MX and other estradiol patches: putting on and changing a patch.", "Using estradiol patches",
@@ -36,12 +38,14 @@ USPLIT = [("patches", "Estradiol patches", [1], "Estradot, Estraderm MX and othe
           ("tablets-and-implants", "Tablets, capsules and implants", [7, 8], "Estradiol, progesterone and spironolactone tablets and capsules, and estradiol or testosterone implants.", "Tablets, capsules and implants",
            "How to take hormone tablets and capsules, and what to expect when an implant is put in, for gender-affirming care in Australia.")]
 _KORD = {"h": 0, "body": 1, "downloads": 2, "listh": 3, "list": 4, "after": 5, "table": 6, "read": 7, "clin": 8, "figure": 9, "note": 10}
-def _renum(secs, refs):
+_CIT = re.compile(r"\[(\d+(?:\s*,[^\]\[<>]*)*)\]")
+def _renum(secs, refs, route="/using"):
     order = []
     def walk(x):
         if isinstance(x, str):
-            for n in re.findall(r"\[(\d+)\]", x):
-                if int(n) not in order: order.append(int(n))
+            for g in _CIT.findall(x):   # [4] and lists such as [13, 14] or [4, p33] (as cite() in template.html reads them)
+                for n in (y.strip() for y in g.split(",")):
+                    if n.isdigit() and int(n) not in order: order.append(int(n))
         elif isinstance(x, dict):
             for k in sorted(x, key=lambda k: _KORD.get(k, 50)): walk(x[k])
         elif isinstance(x, list):
@@ -49,32 +53,39 @@ def _renum(secs, refs):
     walk(secs)
     byn = {r["n"]: r for r in refs}
     missing = [n for n in order if n not in byn]
-    if missing: raise SystemExit(f"FAIL: using split cites missing references {missing}")
+    if missing: raise SystemExit(f"FAIL: {route} split cites missing references {missing}")
     m = {o: i + 1 for i, o in enumerate(order)}
     def sub(x):
-        if isinstance(x, str): return re.sub(r"\[(\d+)\]", lambda g: f"[{m[int(g.group(1))]}]", x)
+        if isinstance(x, str): return _CIT.sub(lambda g: "[" + ",".join((y[:len(y) - len(y.lstrip())] + str(m[int(y.strip())]) + y[len(y.rstrip()):]) if y.strip().isdigit() else y for y in g.group(1).split(",")) + "]", x)
         if isinstance(x, dict): return {k: sub(v) for k, v in x.items()}
         if isinstance(x, list): return [sub(v) for v in x]
         return x
     return sub(secs), [dict(byn[o], n=m[o]) for o in order]
-_ADM = content["administration"]; _AS = _ADM["sections"]
-_LEDE = "Part of [How to use your medicine](#/using). Your prescriber’s and pharmacist’s instructions, and your product leaflet, always come first."
-_MORE = {"h": "More on using your medicine", "nav": "More on using your medicine",
-         "list": ["[Back to How to use your medicine](#/using)",
-                  "[Before anything else: your own instructions win](#/using#sec-using-0)",
-                  "[When you miss a dose](#/using#sec-using-9)",
-                  "[Storing your medicine safely at home](#/using#sec-using-10)",
-                  "[Disposing of needles and leftover medicine](#/using#sec-using-11)",
-                  "[Dose and symptom logs to print](#/using#sec-using-12)"]}
-for _slug, _t, _ix, _d, _pt, _md in USPLIT:
-    _ss, _rr = _renum([_AS[i] for i in _ix], _ADM["references"])
-    content["using_" + _slug.replace("-", "_")] = {"kicker": "How to use your medicine", "title": _pt, "intro": _LEDE, "sections": _ss + [_MORE], "references": _rr}
-_hub = [dict(_AS[0], idx=0),
-        {"h": "Choose your medicine", "nav": "Choose your medicine", "idx": "forms",
-         "tiles": [{"t": _t, "h": "#/using/" + _slug, "d": _d} for _slug, _t, _ix, _d, _pt, _md in USPLIT]}] + \
-       [dict(_AS[i], idx=i) for i in (9, 10, 11, 12)]
-_hs, _hr = _renum(_hub, _ADM["references"])
-content["administration"] = dict(_ADM, title="How to use your medicine", sections=_hs, references=_hr)   # one page name everywhere (Ted, 22 Nov 2026)
+# v20.1 (Ted, 26 Nov 2026): the same "starting page with cards, one page per topic" layout for /doses, /costs and /monitoring.
+# _split() does every split from one table; SPL (passed to the page script as CONTENT.splits) feeds the routes, titles,
+# old-address forwarding, menu highlight, breadcrumbs, Previous/Next and search, so template.html has no per-page lists.
+SPL = {}
+def _split(route, key, name, kids, keep, tiles_h, tiles_id, tiles_at, more_h, lede, label, title=None):
+    """kids: (slug, card title, [section indices], card line, page title, meta description); keep: the sections that stay
+    on the starting page (they keep their old ids); the cards go in at position tiles_at among them."""
+    C = content[key]; S = C["sections"]; v = route[1:]
+    intro = f"Part of [{name}](#{route})." + (" " + lede if lede else "")
+    more = {"h": more_h, "nav": more_h, "list": [f"[Back to {name}](#{route})"] + [f"[{S[i]['h']}](#{route}#sec-{v}-{i})" for i in keep]}
+    fwd, kl = {}, []
+    for slug, t, ix, d, pt, md in kids:
+        ss, rr = _renum([S[i] for i in ix], C["references"], route)
+        ck = v + "_" + slug.replace("-", "_")
+        content[ck] = {"kicker": name, "title": pt, "intro": intro, "sections": ss + [more], "references": rr}
+        for n, i in enumerate(ix): fwd[f"sec-{v}-{i}"] = [f"{route}/{slug}", f"sec-{v}-{slug}-{n}"]
+        kl.append([f"{route}/{slug}", pt, f"v-{v}-{slug}", ck, md])
+    hub = [dict(S[i], idx=i) for i in keep]
+    hub.insert(tiles_at, {"h": tiles_h, "nav": tiles_h, "idx": tiles_id, "tiles": [{"t": t, "h": f"#{route}/{slug}", "d": d} for slug, t, ix, d, pt, md in kids]})
+    hs, hr = _renum(hub, C["references"], route)
+    content[key] = dict(C, title=title or C["title"], sections=hs, references=hr)
+    SPL[route] = {"key": key, "label": label, "kids": [k[:4] for k in kl], "fwd": fwd, "_md": [k[4] for k in kl]}
+_split("/using", "administration", "How to use your medicine", USPLIT, [0, 9, 10, 11, 12], "Choose your medicine", "forms", 1,
+       "More on using your medicine", "Your prescriber’s and pharmacist’s instructions, and your product leaflet, always come first.",
+       "How-to-use guide", title="How to use your medicine")   # one page name everywhere (Ted, 22 Nov 2026)
 medinfo = json.loads((R/"content/medicines.json").read_text())
 # v19.5 R5b (7 Nov 2026): search titles, descriptions and extra FAQ questions per medicine page live in content/seo.json
 # (so medicines.json and the Easy Read sources stay as they are). seoTitle is copied in so the app keeps the same title.
@@ -255,12 +266,92 @@ def _premium_example(costs, prem):
         {"label": r["brand"] + ":", "segs": [{"k": "bar", "v": "$" + cp}, {"k": "acc", "v": "$" + pr}],
          "text": f"${cp} co-payment + **${pr}** brand premium = **{{total}}**."}]
 _premium_example(content["costs"], _prem)
+# v20.1 splits: after levels.apply (monitoring tables and references) and the brand-premium example (costs), before figures render
+_split("/doses", "dosing", "Doses and formulations", [
+    ("oestrogen", "Oestrogen (estradiol)", [1], "Estradiol tablets, patches and gel: the forms, and the dose ranges prescribers work within.", "Oestrogen (estradiol) doses",
+     "Estradiol doses for gender-affirming hormone therapy in Australia: tablets, patches and gel, and the dose ranges prescribers work within."),
+    ("androgen-blockers", "Androgen blockers", [2], "Spironolactone and cyproterone acetate: what they do and how they are dosed.", "Androgen blocker doses",
+     "Androgen blocker doses for gender-affirming care in Australia: spironolactone and cyproterone acetate, what they do and how they are used."),
+    ("progestogens", "Progestogens", [3], "Micronised progesterone and other progestogens some people take with oestrogen.", "Progestogen doses",
+     "Progestogens in gender-affirming hormone therapy in Australia: micronised progesterone, when it is used and what the evidence says."),
+    ("testosterone", "Testosterone", [4], "Long-acting and shorter-acting injections, gel and cream: the forms and dose ranges.", "Testosterone doses and forms",
+     "Testosterone doses for gender-affirming care in Australia: the long-acting injection, shorter-acting injections, daily gel and cream."),
+    ("puberty-blockers", "Puberty blockers", [5], "Medicines that pause puberty, given as an implant or injection under specialist care.", "Puberty blockers (GnRH analogues)",
+     "Puberty blockers (GnRH analogues) in Australia: goserelin, leuprorelin and triptorelin, given under specialist care as an implant or injection.")],
+    [0, 6, 7], "Choose a medicine", "medicines", 1, "More on doses", "The dose is yours, and only your prescriber sets it.", "Doses and formulations")
+_split("/costs", "costs", "Costs and the PBS", [
+    ("at-the-counter", "What you pay at the counter", [1], "PBS co-payments with and without a concession card, and private prices.", "What you pay at the counter",
+     "What gender-affirming hormones cost at the pharmacy counter in South Australia: PBS co-payments for general patients and concession card holders."),
+    ("paying-less", "Ways to pay less", [2, 3, 4], "The PBS Safety Net, Closing the Gap and 60-day prescriptions.", "Ways to pay less for your medicine",
+     "Ways to pay less for medicines in Australia: the PBS Safety Net, Closing the Gap for Aboriginal and Torres Strait Islander people, and 60-day scripts."),
+    ("pbs-medicines", "Which medicines the PBS covers", [5, 8], "Which gender-affirming medicines are subsidised, and what a private script costs.", "Which medicines the PBS covers",
+     "Which gender-affirming medicines the PBS subsidises in Australia, which need a private script, and what a private script costs."),
+    ("authority", "Testosterone and PBS Authority", [6, 7], "The Authority pathway for testosterone, and the wording that does not describe you.", "Testosterone and PBS Authority scripts",
+     "How testosterone is subsidised on the PBS in Australia: the Authority prescription pathway, and the androgen deficiency wording it uses."),
+    ("brands", "Brands, generics and premiums", [9, 10], "What is different between brands, and the brand premiums some of them carry.", "Brands, generics and brand premiums",
+     "Brands and generics of gender-affirming medicines in Australia: what is actually different, and the PBS brand premiums some brands carry.")],
+    [0, 11, 12], "Choose a topic", "topics", 1, "More on costs and the PBS", "", "Costs guide")
+_split("/monitoring", "monitoring", "Blood tests and monitoring", [
+    ("estradiol", "Estradiol", [2, 3, 4, 5, 6], "Blood tests for estradiol tablets, patches, gel, implants and injections.", "Blood tests for estradiol",
+     "Blood tests for estradiol in gender-affirming care in Australia: what is checked for tablets, patches, gel, implants and injections, and when."),
+    ("blockers-and-progesterone", "Androgen blockers and progesterone", [7, 8, 9, 10], "Blood tests for spironolactone, cyproterone acetate, bicalutamide and micronised progesterone.", "Blood tests for blockers and progesterone",
+     "Blood tests for spironolactone, cyproterone acetate, bicalutamide and micronised progesterone in gender-affirming care in Australia."),
+    ("testosterone", "Testosterone", [11, 12, 13, 14], "Blood tests for testosterone injections, gel and cream.", "Blood tests for testosterone",
+     "Blood tests for testosterone in gender-affirming care in Australia: long-acting and short-acting injections, gel and cream, and when to test."),
+    ("other-medicines", "Puberty blockers and other medicines", [15, 16], "Blood tests for GnRH analogues and for medicines used alongside hormones.", "Blood tests for puberty blockers and other medicines",
+     "Blood tests for GnRH analogues (puberty blockers) and for other medicines used alongside gender-affirming hormones in Australia."),
+    ("timing", "Timing your blood test", [17], "When to have the sample taken for your medicine.", "Timing your blood test",
+     "Getting the timing of a blood test right for gender-affirming hormones in Australia: when to have the sample taken for your medicine."),
+    ("results", "Reading your results", [18], "How to read your blood test numbers, and what to check first.", "Reading your blood test results",
+     "Reading blood test results for gender-affirming hormones in Australia: what the numbers mean, and what to check first if one looks wrong.")],
+    [0, 1], "Choose a topic", "topics", 2, "More on blood tests", "", "Blood tests guide")
+# links to a section that moved go straight to its new page (content files are already updated; this also covers links that are
+# made in the build, such as the medicine pages' "Blood tests" box from levels.py). PDFs and old bookmarks use the forwarding in route().
+_FWD = {f"#{r}#{a}": f"#{b[0]}#{b[1]}" for r, x in SPL.items() for a, b in x["fwd"].items()}
+_FWD_RX = re.compile(r"#/(?:using|doses|costs|monitoring)#sec-[a-z-]+-\d+(?![\w-])")
+def _relink(o):
+    if isinstance(o, str): return _FWD_RX.sub(lambda m: _FWD.get(m.group(0), m.group(0)), o)
+    if isinstance(o, list): return [_relink(x) for x in o]
+    if isinstance(o, dict): return {k: _relink(x) for k, x in o.items()}
+    return o
+content = _relink(content); medinfo = _relink(medinfo)
+content["splits"] = {r: {k: x[k] for k in ("key", "label", "kids", "fwd")} for r, x in SPL.items()}
 _FIGS = figures.render_content(content)
+for _pg in content.values():   # v21 (Ted, 26 Nov 2026, look B): "listpics" = one pictogram name per list item -> inline SVG for the page script
+    for _s in (_pg.get("sections", []) if isinstance(_pg, dict) else []):
+        if _s.get("listpics") and not _s["listpics"][0].startswith("<svg"):
+            if len(_s["listpics"]) != len(_s.get("list") or []): raise SystemExit(f"listpics: {_s.get('h')!r} has {len(_s['listpics'])} pictures for {len(_s.get('list') or [])} list items")
+            _s["listpics"] = [figures.picto(_n) for _n in _s["listpics"]]
+# v21.0 item 11: one review line per guide page. "Last reviewed" only where content/review-dates.json holds a dated check for the page (or its starting page);
+# every other page says "Last updated" with the newest content/changes.json entry that names it, never today's date.
+import datetime
+_RD = json.loads((R/"content/review-dates.json").read_text())["reviewed"]
+_KID_PARENT = {_k[0]: _r for _r, _x in SPL.items() for _k in _x["kids"]}
+REVIEW_PAGES = {"/doses", "/monitoring", "/related-care", "/add-on-therapies", "/using", "/pharmacy", "/costs", "/clinician-guide", "/ally-guide", "/parents", "/starting-hormones",
+                "/where-to-start", "/diy-hormones", "/health-checks", "/travel", "/low-dose", "/stopping"}   # v19.7 B4: same foot line as medicine pages; v21.0 adds the patient guides
+REVIEW_PAGES |= set(_KID_PARENT)   # v19.9 using split, v20.1 splits
+REVIEW_TXT, REVIEW_ISO = {}, {}
+for _p in sorted(REVIEW_PAGES):
+    _b = _KID_PARENT.get(_p, _p); _rv = _RD.get(_b)
+    if _rv:
+        REVIEW_ISO[_p] = _rv["date"]
+        REVIEW_TXT[_p] = "Written and reviewed by Theodore South, BPharm (Hons), registered pharmacist. Last reviewed " + datetime.date.fromisoformat(_rv["date"]).strftime("%-d %B %Y") + "."
+    else:
+        _u = max([e["date"] for e in content["changes"] if _p in e["pages"] or _b in e["pages"]] or [""])
+        REVIEW_TXT[_p] = "Written by Theodore South, BPharm (Hons), registered pharmacist." + (" Last updated " + datetime.date.fromisoformat(_u).strftime("%-d %B %Y") + "." if _u else "")
+content["reviewlines"] = {_p[1:].replace("/", "-"): _t for _p, _t in REVIEW_TXT.items()}
 def _jp(x):
     """CWV (9 Nov 2026): data goes into the script as JSON.parse("...") not a JS object literal; V8 parses a JSON string
     several times faster than the same text as code, which was the main-thread cost of every page. Same data, same result."""
     j = json.dumps(x, separators=(",",":"))   # ASCII only (ensure_ascii), so no line separators; single quotes mean the many " need no escape
     return "JSON.parse('" + j.replace("\\", "\\\\").replace("'", "\\'") + "')"
+# sub-pages share their starting page's styles: in the stylesheet lists of view ids (side column reserved from first paint, reading
+# measure, figures), "#v-doses" also names every /doses sub-page, so nothing jumps sideways when the script runs (desktop CLS)
+_tpl = re.sub(r"<style>.*?</style>", lambda m: re.sub(r"#v-(using|doses|costs|monitoring)(?=[,)])", lambda g: ",".join(["#v-" + g.group(1)] + ["#" + k[2] for k in SPL["/" + g.group(1)]["kids"]]), m.group(0)), _tpl, flags=re.S)
+for _r, _x in SPL.items():   # one view element per sub-page, after its starting page's
+    _vd = f'<div class="view" id="v-{_r[1:]}"></div>'
+    if _vd not in _tpl: raise SystemExit(f"build.py: template.html has no {_vd}")
+    _tpl = _tpl.replace(_vd, _vd + "".join(f'\n  <div class="view" id="{_k[2]}"></div>' for _k in _x["kids"]), 1)
 html = _tpl.replace("{{REVIEWED}}", _dates["{{REVIEWED}}"]).replace("__TURNSTILE_SITEKEY__", CFG.get("turnstileSiteKey", "")) \
     .replace("{{COPYRIGHT_SEC}}", COPYRIGHT_SEC).replace("__FILES__", _jp(FILES)) \
     .replace("__MEDS__", _jp(payload)) \
@@ -418,10 +509,15 @@ if NEW_PAGES: VIEWID.update({"/parents": "v-parents", "/starting-hormones": "v-s
 VIEWID["/terminology"] = "v-terminology"
 CVIEW["/where-to-start"] = "wheretostart"; TITLES["/where-to-start"] = "Where to start with hormones"; VIEWID["/where-to-start"] = "v-where-to-start"
 VIEWDESC["/where-to-start"] = "First steps for adults starting gender-affirming hormones in Australia: finding a GP, the first visit, fertility, scripts and check-ups."
-CVIEW["/diy-hormones"] = "diyhormones"; TITLES["/diy-hormones"] = "Using hormones without a prescription"; VIEWID["/diy-hormones"] = "v-diy-hormones"
+CVIEW["/diy-hormones"] = "diyhormones"; TITLES["/diy-hormones"] = "Harm reduction for DIY hormones"; VIEWID["/diy-hormones"] = "v-diy-hormones"
 VIEWDESC["/diy-hormones"] = "Harm reduction for trans people using hormones without a prescription in South Australia: risks, blood tests, clean needles, sharps disposal and support."
-for _slug, _t, _ix, _d, _pt, _md in USPLIT:   # v19.9 using split
-    _pp = "/using/" + _slug; CVIEW[_pp] = "using_" + _slug.replace("-", "_"); TITLES[_pp] = _pt; VIEWID[_pp] = "v-using-" + _slug; VIEWDESC[_pp] = _md
+for _r, _k, _t, _d in (("/health-checks", "healthchecks", "Health checks and screening on hormones", "Which cancer screening, bone and heart checks apply to you on hormones, based on the body parts you have, and how to get them in South Australia."),
+                       ("/travel", "travel", "Travelling with hormones", "How to travel with gender-affirming hormones: doctor's letters, needles and gels on planes, PBS medicine overseas, customs, time zones and storage."),
+                       ("/low-dose", "lowdose", "Low-dose and non-binary hormone goals", "Lower-dose and non-binary hormone goals: what a low dose can and cannot do, permanent changes, bone health and check-ups, and where evidence is thin."),
+                       ("/stopping", "stopping", "Stopping or pausing hormones", "Thinking of stopping or pausing hormones? What goes back and what stays, surgery, fertility, bone health, and planning it with your prescriber.")):   # v21.0
+    CVIEW[_r] = _k; TITLES[_r] = _t; VIEWID[_r] = "v-" + _r[1:]; VIEWDESC[_r] = _d
+for _r, _x in SPL.items():   # v19.9 using split, v20.1 doses, costs and monitoring splits
+    for (_pp, _pt, _vid, _ck), _md in zip(_x["kids"], _x["_md"]): CVIEW[_pp] = _ck; TITLES[_pp] = _pt; VIEWID[_pp] = _vid; VIEWDESC[_pp] = _md
 
 def ld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>\n"
@@ -456,15 +552,19 @@ def _nj_secs(secs):
     o = ""
     for s in secs:
         o += f"<h2>{H.escape(s.get('h', ''))}</h2>"
-        o += "".join(_nj_p(b) for b in (s.get("body") or s.get("paras") or []) if isinstance(b, str))
+        bd = [b for b in (s.get("body") or s.get("paras") or []) if isinstance(b, str)]
+        at = len(bd) if s.get("listAt") is None else s["listAt"]   # v21.0: medicine pages put urgent signs straight under their lead-in
+        li = s.get("list") or s.get("bullets") or []
+        o += "".join(_nj_p(b) for b in bd[:at])
+        if li and s.get("listAt") is not None: o += "<ul>" + "".join(f"<li>{_md(x)}</li>" for x in li if isinstance(x, str)) + "</ul>" + (f"<p>{_md(s['note'])}</p>" if s.get("note") else "")
+        o += "".join(_nj_p(b) for b in bd[at:])
         for x in s.get("downloads", []):   # R4: group cards list each file; a "link" entry is a plain link to another page
             if x.get("u"): o += f'<p><a href="{H.escape(x["u"])}">{H.escape(x["t"])} ({x["u"].rsplit(".", 1)[1].upper()})</a></p>'
             elif x.get("items"):
                 o += f'<p>{H.escape(x["t"])} (PDF):</p><ul>' + "".join(f'<li><a href="{H.escape(y["u"])}">{H.escape(y["t"])}</a></li>' for y in x["items"]) + "</ul>"  # r5c: a pill ends its block
             elif x.get("link"): o += f'<p><a href="{H.escape(_hp(x["link"]))}">{H.escape(x["t"])}</a></p>'
         if s.get("tiles"): o += "<ul>" + "".join(f'<li><a href="{H.escape(_hp(t["h"]))}">{H.escape(t["t"])}</a>: {H.escape(t["d"])}</li>' for t in s["tiles"]) + "</ul>"   # v19.9: the /using choice cards as plain links
-        li = s.get("list") or s.get("bullets") or []
-        if li: o += "<ul>" + "".join(f"<li>{_md(x)}</li>" for x in li if isinstance(x, str)) + "</ul>"
+        if li and s.get("listAt") is None: o += "<ul>" + "".join(f"<li>{_md(x)}</li>" for x in li if isinstance(x, str)) + "</ul>"
         o += "".join(_nj_p(b) for b in (s.get("after") or []) if isinstance(b, str))   # v19.6: paragraphs shown after the list
         tb = s.get("table")
         if tb: o += ("<table><tr>" + "".join(f"<th>{_md(h)}</th>" for h in tb["head"]) + "</tr>" +
@@ -474,7 +574,7 @@ def _nj_secs(secs):
                      (f"<p>{H.escape(rd['listh'])}</p><ul>" + "".join(f"<li>{_md(x)}</li>" for x in rd["wrong"]) + "</ul>" if rd["wrong"] else ""))
         if s.get("clin"): o += "<h3>For clinicians</h3><ul>" + "".join(f"<li><strong>{H.escape(c['t'])}:</strong> {_md(c['x'])}</li>" for c in s["clin"]) + "</ul>"
         if (s.get("fig") or {}).get("cap"): o += f"<p>{_md(s['fig']['cap'])}</p>"
-        if s.get("note"): o += f"<p>{_md(s['note'])}</p>"
+        if s.get("note") and s.get("listAt") is None: o += f"<p>{_md(s['note'])}</p>"
     return o
 def _nj_refs(refs):
     if not refs: return ""
@@ -599,7 +699,7 @@ for _p, _k in CVIEW.items():
     if _k != "about" and not _c.get("kicker"): HEAD[_p] += '<p class="quick pre"><a href="/medicines">Looking for one medicine? See the A\u2013Z \u2192</a></p>'   # as renderContent()
     _C = (lambda t: _ct(t, "")) if _k == "about" else (lambda t, v=_v: _ct(t, v))
     for _i, _s in enumerate((_c.get("sections") or [])[:2]):   # the second section only after a whole first one (nothing above it can still grow)
-        _h, _w = _pre(_v, _s, "paras" if _k == "about" else "body", _C, _i); HEAD[_p] += _h
+        _h, _w = _pre(_v, _s, "paras" if _k == "about" else "body", _C, _s.get("idx", _i) if isinstance(_s, dict) else _i); HEAD[_p] += _h   # v20.1: a starting page keeps its sections' old ids
         if not _w: break
 HEAD["/easy"] = _hd_easy({"title": content["easyread"].get("title", "Easy Read guides")}, "Short guides in easy to read words, with pictures. Pick the one you need.", act=False)
 for _s in re.findall(r"'(<div class=\"page-head\"><p class=\"kicker\">About this site</p><h1 tabindex=\"-1\">What’s changed</h1>[^']*</div>)'", html): HEAD["/changes"] = _ju(_s)
@@ -610,13 +710,11 @@ _al = [re.search(r"'(<div class=\"page-head\"><p class=\"kicker\">Clinicians</p>
 if not all(_al): raise SystemExit("build.py: renderAlerts head/al-how strings not found (alerts prerender)")
 HEAD["/alerts"] = _ju(_al[0].group(1) + (_al[1].group(1) + _al[1].group(2)).replace('class="block"', 'class="block pre"', 1))
 VIEWGRP = json.loads("{" + re.search(r"var VIEWGRP=\{(.*?)\};", html, re.S).group(1) + "}")   # the view's colour group class, as route() adds it
+for _r, _x in SPL.items(): VIEWGRP.update({_k[0]: VIEWGRP[_r] for _k in _x["kids"]})   # sub-pages take their starting page's group, as route() does
 def _nj_trim(nj):   # the head carries the h1 and intro; the noscript copy keeps the rest
     return re.sub(r"^<h1>.*?</h1>(?:<p>(?:(?!<p>).)*?</p>)*", "", nj, count=1, flags=re.S)
 
-REVIEW_PAGES = {"/doses", "/monitoring", "/related-care", "/add-on-therapies", "/using", "/pharmacy", "/costs", "/clinician-guide", "/ally-guide", "/parents", "/starting-hormones"}   # v19.7 B4: same foot line as medicine pages
-REVIEW_PAGES |= {"/using/" + _x[0] for _x in USPLIT}   # v19.9 using split
-REVIEW_LINE = f"<p>Written and reviewed by Theodore South, BPharm (Hons), registered pharmacist. Last reviewed {medinfo.get('reviewed', '')}.</p>"
-NOJS = {p: _nj_content(content[k]) + (REVIEW_LINE if p in REVIEW_PAGES else "") for p, k in CVIEW.items() if k in content}
+NOJS = {p: _nj_content(content[k]) + (f"<p>{H.escape(REVIEW_TXT[p])}</p>" if p in REVIEW_PAGES else "") for p, k in CVIEW.items() if k in content}
 NOJS.update(_nj_hubs())
 NOJS["/changes"] = _nj_changes(content["changes"])
 NOJS["/easy"] = (f"<h1>{H.escape(content['easyread'].get('title', 'Easy Read guides'))}</h1><ul>" +
@@ -740,7 +838,7 @@ for path, title in TITLES.items():
         schema = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title,
                   "url": SITE + path, "description": desc, "inLanguage": "en-AU",
                   "author": AUTHOR, "publisher": ORG}
-        if path in REVIEW_PAGES: schema.update({"reviewedBy": AUTHOR, "lastReviewed": REVIEWED_ISO})   # v19.7 B4
+        if path in REVIEW_ISO: schema.update({"reviewedBy": AUTHOR, "lastReviewed": REVIEW_ISO[path]})   # v19.7 B4
     write(path, title, desc, VIEWID[path], schema, noindex=(path == "/search"), full=SEOT.get(path))
     if path != "/search": urls.append(path)   # /sightings and /feedback indexed too (v18.1.1, Ted 15 Oct); /search stays noindex
 

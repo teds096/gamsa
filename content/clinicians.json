@@ -24,14 +24,14 @@
       ],
       "list": [
         "Brand substitution and Serious Scarcity Substitution Instruments (SSSIs): check the [supply page](#/supply) for the current TGA position on each affected product before telling a patient nothing is available.",
-        "PBS Authority wording for testosterone does not describe gender-affirming use; the prescriber's indication wording is explained in the [costs guide](#/costs#sec-costs-7).",
-        "60-day prescriptions apply to several of these medicines and halve the counter cost; see the [costs guide](#/costs#sec-costs-4).",
-        "Closing the Gap: eligible Aboriginal and Torres Strait Islander patients are registered once, by any PBS prescriber or Aboriginal Health Practitioner. No annotation on the script and no card are needed, and it applies at any pharmacy; see the [costs guide](#/costs#sec-costs-3).",
+        "PBS Authority wording for testosterone does not describe gender-affirming use; the prescriber's indication wording is explained in the [costs guide](#/costs/authority#sec-costs-authority-1).",
+        "60-day prescriptions apply to several of these medicines and halve the counter cost; see the [costs guide](#/costs/paying-less#sec-costs-paying-less-2).",
+        "Closing the Gap: eligible Aboriginal and Torres Strait Islander patients are registered once, by any PBS prescriber or Aboriginal Health Practitioner. No annotation on the script and no card are needed, and it applies at any pharmacy; see the [costs guide](#/costs/paying-less#sec-costs-paying-less-1).",
         "Name and gender on the label: dispense under the name the patient uses where your software allows, and say so; the [pharmacy guide](#/pharmacy) tells patients what to ask for.",
+        "Name or gender on the Medicare record different from the name the person uses: the PBS claim is matched to the Medicare record, and a claim is warned or rejected when the Medicare number cannot be matched with the patient's first name and surname (reason codes 103, 104 and 105) [15]. AusPATH asks services to record a name that differs from the legal or Medicare name accurately in their software, and to explain clearly why the legal name is used for billing and Medicare, including any software limits [1]. The person can update their Medicare name, or their gender without supporting documents, through Services Australia; updating gender does not affect eligibility for PBS medicines [16].",
         "Easy Read guides on [this site](#/easy) can be printed for patients with low literacy or English as a second language; TIS National on 131 450 for interpreters."
       ],
-      "nav": "At the counter",
-      "note": "Bicalutamide is not first-line for gender-affirming care: check liver function regularly, stop it for jaundice or ALT above 2 × the upper limit of normal, and note the new interstitial lung disease precaution [11, 12, 13]. Bicalutamide potentiates warfarin (monitor PT/INR closely and consider anticoagulant dose adjustment) and inhibits CYP3A4 (midazolam levels up to 80% higher): terfenadine, astemizole and cisapride are contraindicated, and use caution with other CYP3A4 substrates such as ciclosporin, calcium channel blockers, HIV antivirals and statins. Photosensitivity reactions are a rare adverse effect [11]. On hormones and PrEP? They do not interact. Australian guidelines suggest that anyone on hormones (including people who have a vagina) should take PrEP daily rather than on-demand; keep up kidney function tests, especially with spironolactone [12]. Patient wording is in the doses guide for [bicalutamide](#/doses#sec-doses-2) and on the Related care page for [PrEP and hormones](#/related-care#sec-related-care-2)."
+      "nav": "At the counter"
     },
     {
       "h": "Monitoring schedule at a glance",
@@ -68,7 +68,25 @@
           ]
         ]
       },
-      "note": "Blood test timing in patient terms is in the [Blood tests and monitoring](#/monitoring#sec-monitoring-17) page. Sources: AusPATH 2026 baseline and review sections and Tables 5 and 7 [1]; position statement sections on baseline investigations, monitoring and polycythaemia [2]. GnRH analogues (puberty suppression, or lowering testosterone in adults): androgen deprivation may prolong the QT interval. Weigh this with congenital long QT, heart failure, frequent electrolyte abnormalities or QT-prolonging medicines, correct electrolytes, and consider periodic ECG and electrolytes (Zoladex PI s4.4/4.5; the same warning is in the Eligard, Lucrin and Diphereline PIs) [5]. Severe cutaneous adverse reactions (SJS/TEN, and DRESS and AGEP with triptorelin) are reported with triptorelin and leuprorelin [6]. Mood changes and depression, sometimes severe (very rare suicidal ideation or attempts), are reported with GnRH agonists; monitor patients with known depression closely. Convulsions are reported, mostly with risk factors [10]. Other interactions that need monitoring: testosterone may increase ciclosporin levels and the risk of nephrotoxicity [7], and Prometrium may raise ciclosporin levels [8]; estradiol lowers lamotrigine levels and may reduce seizure control, so review the lamotrigine dose when estradiol is started, changed or stopped [9]."
+      "note": "Blood test timing in patient terms is in the [Blood tests and monitoring](#/monitoring/timing#sec-monitoring-timing-0) page. Sources: AusPATH 2026 baseline and review sections and Tables 5 and 7 [1]; position statement sections on baseline investigations, monitoring and polycythaemia [2]."
+    },
+    {
+      "h": "Interactions and safety warnings",
+      "nav": "Safety warnings",
+      "body": [
+        "Key warnings and interactions, by medicine. Each comes from the product information or guideline cited."
+      ],
+      "list": [
+        "**GnRH analogues, heart rhythm:** GnRH analogues (puberty suppression, or lowering testosterone in adults): androgen deprivation may prolong the QT interval. Weigh this with congenital long QT, heart failure, frequent electrolyte abnormalities or QT-prolonging medicines, correct electrolytes, and consider periodic ECG and electrolytes (Zoladex PI s4.4/4.5; the same warning is in the Eligard, Lucrin and Diphereline PIs) [5].",
+        "**GnRH analogues, skin:** Severe cutaneous adverse reactions (SJS/TEN, and DRESS and AGEP with triptorelin) are reported with triptorelin and leuprorelin [6].",
+        "**GnRH analogues, mood and seizures:** Mood changes and depression, sometimes severe (very rare suicidal ideation or attempts), are reported with GnRH agonists; monitor patients with known depression closely. Convulsions are reported, mostly with risk factors [10].",
+        "**Testosterone:** may increase ciclosporin levels and the risk of nephrotoxicity [7].",
+        "**Micronised progesterone:** Prometrium may raise ciclosporin levels [8].",
+        "**Estradiol:** lowers lamotrigine levels and may reduce seizure control, so review the lamotrigine dose when estradiol is started, changed or stopped [9].",
+        "**Bicalutamide:** Bicalutamide is not first-line for gender-affirming care: check liver function regularly, stop it for jaundice or ALT above 2 × the upper limit of normal, and note the new interstitial lung disease precaution [11, 12, 13]. Bicalutamide potentiates warfarin (monitor PT/INR closely and consider anticoagulant dose adjustment) and inhibits CYP3A4 (midazolam levels up to 80% higher): terfenadine, astemizole and cisapride are contraindicated, and use caution with other CYP3A4 substrates such as ciclosporin, calcium channel blockers, HIV antivirals and statins. Photosensitivity reactions are a rare adverse effect [11].",
+        "**PrEP:** On hormones and PrEP? They do not interact. Australian guidelines suggest that anyone on hormones (including people who have a vagina) should take PrEP daily rather than on-demand; keep up kidney function tests, especially with spironolactone [12]."
+      ],
+      "note": "Patient wording is in the doses guide for [bicalutamide](#/doses/androgen-blockers#sec-doses-androgen-blockers-0) and on the Related care page for [PrEP and hormones](#/related-care#sec-related-care-2)."
     },
     {
       "h": "Authority wording card",
@@ -76,7 +94,7 @@
       "body": [
         "A printable one-page card on how PBS testosterone prescriptions are worded for gender-affirming care: the indication the Australian position statement tells prescribers to use, who has to be named on the application, and a line to say to the patient at the counter.",
         "[Authority wording card, version 1.7 (7 November 2026): one page to print (PDF)](/clinicians/pbs-authority-wording-card.pdf)",
-        "Patients: the plain-language explanation is in the [costs guide](#/costs#sec-costs-7)."
+        "Patients: the plain-language explanation is in the [costs guide](#/costs/authority#sec-costs-authority-1)."
       ]
     },
     {
@@ -99,7 +117,7 @@
         "[Equinox hormone therapy prescribing guide for GPs (AusPATH-endorsed)](https://equinox.org.au/wp-content/uploads/2021/07/ht-prescribing-guideline-v3-aug-2020.pdf)",
         "[SA Health State-wide Gender Diversity Model of Care](https://www.sahealth.sa.gov.au/wps/wcm/connect/d70c3a24-a054-4f6a-b56c-17152faa9d5c/Model+of+care_Gender+Diversity_Jul2023_FINAL_FOR+PUBLICATION.pdf?MOD=AJPERES)",
         "[SHINE SA referral pathways for trans and gender diverse care](https://shinesa.org.au/media/2023/09/Referral-Pathways-for-Trans-and-Gender-Diverse-Care.pdf)",
-        "[PBS: testosterone items and the Authority wording](#/costs#sec-costs-7)",
+        "[PBS: testosterone items and the Authority wording](#/costs/authority#sec-costs-authority-1)",
         "[TGA Medicine Shortages Information Initiative](https://apps.tga.gov.au/prod/msi/search)",
         "**GPs and prescribers:** [ASHM: Advanced Gender Affirming Hormone Therapy](https://ashm.org.au/education/advanced-gender-affirming-hormone-therapy), a free live online course for prescribers (RACGP and ACRRM CPD)",
         "**GPs and prescribers:** [SHINE SA courses and events for health professionals](https://shinesa.org.au/courses-events/)",
@@ -195,6 +213,16 @@
       "n": 14,
       "text": "Canberra Health Services. MHJHADS Intramuscular Medication Administration Procedure (CHS25/344): needle selection, hand hygiene and the Z-track technique. Canberra: Canberra Health Services. Accessed 20 November 2026.",
       "url": "https://www.canberrahealthservices.act.gov.au/__data/assets/word_doc/0015/3018102/MHJHADS-Intramuscular-Medication-Administration-Procedure.docx"
+    },
+    {
+      "n": 15,
+      "text": "Services Australia. Manage PBS reason and rejection codes (codes 103, 104 and 105: Medicare number not matched with the patient's name) (page last updated 1 November 2026). Canberra: Australian Government. Accessed 29 November 2026.",
+      "url": "https://www.servicesaustralia.gov.au/manage-pbs-reason-and-rejection-codes"
+    },
+    {
+      "n": 16,
+      "text": "Services Australia. How you update your name, date of birth or gender for Medicare (page last updated 2 April 2026). Canberra: Australian Government. Accessed 29 November 2026.",
+      "url": "https://www.servicesaustralia.gov.au/how-you-update-your-name-date-birth-or-gender-for-medicare"
     }
   ],
   "kicker": "For health professionals"

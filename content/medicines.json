@@ -1,5 +1,5 @@
 {
-  "reviewed": "11 November 2026",
+  "reviewed": "29 November 2026",
   "medicines": [
     {
       "id": "estradiol-patches",
@@ -29,7 +29,7 @@
             "Estradiol is the oestrogen used in gender-affirming hormone therapy in Australia. It is chemically the same as the estradiol a body makes naturally [1][2]. So it acts on the body the same way the body's own hormone does [1][2].",
             "It works by attaching to oestrogen receptors (parts of cells that respond to oestrogen) [2][3]. These are in breast or chest tissue, bone, the brain and other tissues [2][3]. Over months to years of use, this brings the changes linked with estradiol-based therapy [1].",
             "A patch delivers it through the skin straight into the bloodstream. So it does not go through the liver first. Australian guidance says patches or gel may be preferred for people at higher risk of blood clots [9]. For example, this includes people over 45 and people who smoke [9]. It also includes people with obesity, diabetes, high blood fats, a clotting disorder or a past clot [9]. This is based on studies in cisgender women [9]. They show transdermal (through the skin) estradiol does not raise clot risk like oral (by mouth) estradiol does [9].",
-            "Two brands are registered here: Estradot, in five strengths, and Estraderm MX, in four [2][3]. Both are labelled by how much estradiol they release each day, so the same labelled strength gives the same daily dose [2][3]. They differ in patch size and adhesive, and not every strength is made in both brands. Your pharmacist can swap you to the same strength of the other brand; say so if one brand has not stayed on well for you.",
+            "Two brands are registered here: Estradot, in five strengths, and Estraderm MX, in four [2][3]. Both are labelled by how much estradiol they release each day, so the same labelled strength gives the same daily dose [2][3]. They differ in patch size and adhesive, and not every strength is made in both brands. While the TGA substitution rule is in force, your pharmacist can supply another brand or strength of patch without a new prescription, if appropriate [7]. Tell them if one brand has not stayed on well for you.",
             "Before starting, a prescriber should take a general medical and family history. Oestrogen reduces sperm production over time [1][2]. If having children who are genetically yours matters to you, discuss fertility before the first dose [1][2]. That includes sperm freezing (cryopreservation) [1][2]."
           ],
           "list": [
@@ -43,7 +43,7 @@
             "Both brands are changed twice a week. The Estradot leaflet says: \"You will apply a new patch twice weekly (every 3 or 4 days)\" [2]. Estraderm MX patches are \"replaced every 3-4 days\" [3]. Most people pick two fixed days and keep to them, such as Monday and Thursday.",
             "The two brands approve different skin sites. So follow the leaflet for the brand you actually have. Estradot goes on \"a clean, dry area of the abdomen\" (belly) [2]. For Estraderm MX, the leaflet names the lower abdomen or buttocks as the best place [3]. It also says: \"Never put ESTRADERM MX patches on your breasts\" [3].",
             "Leave the patch in its pouch until you are ready to use it [2][3]. Change the spot each time, rather than using the same patch of skin twice in a row [2][3]. Neither brand's patch should be cut or torn to change the dose [2][3]. The leaflets say \"the patch must not be cut or torn\" [2][3].",
-            "Bathing, showering and swimming are fine with a patch on. For Estraderm MX, \"the patch might, however, become detached from the skin in very hot water or in the sauna\" [3]. Keep the patch out of direct sunlight and off a solarium [2][3]. Keep the patch out of direct sunlight, and do not wear it in a solarium [2][3].",
+            "Bathing, showering and swimming are fine with a patch on. For Estraderm MX, \"the patch might, however, become detached from the skin in very hot water or in the sauna\" [3]. Keep the patch out of direct sunlight, and do not wear it in a solarium [2][3].",
             "If a patch falls off before its change day, both brands' product information says to put a patch back on [2][3]. Estradot's advice is to put the same patch back on, or a new patch if needed [2]. In either case, keep to your original schedule [2]. Estraderm MX's advice is to \"put a new patch on for the rest of the 3-4 days\" [3]. Either way, keep the same two weekly change days going forward. Do not restart the schedule from the day it fell off."
           ],
           "list": [
@@ -54,7 +54,7 @@
             "Do not cut, trim or fold the patch to adjust the dose [2][3]",
             "Keep it out of direct sunlight, a solarium, and very hot water or saunas where possible [2][3]"
           ],
-          "note": "If a patch falls off early, or will not stick on you at all, tell your prescriber or pharmacist. How well patches stick really does differ between brands and between people."
+          "note": "If a patch falls off early, or will not stick on you at all, tell your prescriber or pharmacist."
         },
         {
           "h": "Doses used in Australia",
@@ -99,6 +99,7 @@
             "The product information for estradiol patches, gel and tablets gives advice about surgery [11]. Where possible, oestrogen should be stopped 4 to 6 weeks before surgery with a higher clot risk [11]. The same applies during long periods of being unable to move about [11]. Other guidance: Australia's 2026 standards of care say there is not enough evidence for routinely stopping estradiol around surgery [9]. They say stopping hormones can cause real harm [9]. They say the decision should be made for each person with the surgical team [9].",
             "Taking too much oestrogen from a patch is unlikely. This is because the skin limits how fast it is absorbed. If it happens, \"the effects of overdosage can be rapidly reversed by removal of the patch\" [2]. Symptoms are usually limited to breast tenderness or unexpected bleeding [2]. The Poisons Information Centre (13 11 26) can advise on any suspected overdose."
           ],
+          "listAt": 2,
           "list": [
             "Sudden shortness of breath, coughing up blood, chest pain, or fainting — possible clot in the lung [2][3]",
             "Unusual pain, heat or swelling in an arm or leg — possible clot in a vein [2][3]",
@@ -146,8 +147,8 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "Estradiol patches have been the long-running shortage in Australian gender-affirming care. The TGA (Australia's medicines regulator) lists Estradot 25, 50, 75 and 100 micrograms as in limited supply [13]. The estimated return to normal supply is now 30 June 2027 [6][13]. Estradot 37.5 micrograms is recorded as resolved [6].",
-            "For Estraderm MX, the TGA records the 25, 50 and 75 microgram strengths as resolved. The 50 microgram strength was resolved on 14 October 2026. Estraderm MX 100 micrograms is still in limited supply, with an estimated return to normal supply of 30 November 2026 (TGA, checked 20 November 2026). These dates have moved before, so check with your pharmacist [6][10].",
+            "Estradiol patches have been the long-running shortage in Australian gender-affirming care. The TGA (Australia's medicines regulator) records shortages of each brand and strength in its shortage database [6][13]. The supply line at the top of this page and [Supply today](#/supply) show the current record for each strength.",
+            "The shortage of Estraderm MX 50 micrograms was resolved on 14 October 2026 [6][10]. Expected return dates have moved before, so check with your pharmacist [6][10].",
             "A Serious Scarcity Substitution Instrument is in force. It lets a pharmacist swap patches without a new prescription. They can supply another brand of estradiol patch at the same strength. Or they can supply two packs of the same brand at half the strength, used together for the same daily amount. The instrument runs to 28 February 2027 [6][7].",
             "A pharmacist using the instrument must get your informed consent before swapping [6][7]. They must explain the brand difference, including how the adhesive and application method differ [6][7]. Afterwards, they must tell the prescriber by phone, fax or email as soon as practical [6][7].",
             "Raise it with your pharmacist before you run out, not on your last day of supply. If no patch brand or strength combination is available at all, talk to your prescriber. Discuss a short-term (interim) tablet or gel dose, rather than going without."
@@ -334,6 +335,7 @@
             "Both leaflets also list reasons to stop taking the tablet straight away and contact your prescriber, even without going to hospital: a first migraine attack or worsening migraines, severe headaches, sudden changes in vision or hearing, whole-body itching, unexplained upper abdominal pain, jaundice, a marked rise in blood pressure, or finding out you are pregnant [2][3].",
             "Taking too much is uncommon but possible with tablets, unlike a patch. \"If you think that you have used too much PROGYNOVA®, you may need urgent medical attention\" — there is no specific antidote, so treatment in hospital is aimed at the symptoms, mainly nausea and vomiting [2]. Call the Poisons Information Centre (13 11 26) for advice on any suspected overdose."
           ],
+          "listAt": 1,
           "list": [
             "Sudden shortness of breath, coughing up blood, chest pain or fainting [2][3]",
             "Unusual pain or swelling in an arm or leg [2][3]",
@@ -377,10 +379,10 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "Progynova has had supply problems. The most recent, affecting the 2 mg tablet, ran from July to August 2026 and the TGA now lists it as resolved [7]. During earlier shortages the TGA issued a substitution instrument so pharmacists could supply an equivalent strength or brand without a new prescription; that instrument has since lapsed.",
+            "Progynova has had supply problems. A shortage of the 2 mg tablet ran from July to August 2026 [7]. During an earlier shortage, in 2021, the TGA made a substitution instrument for estradiol valerate tablets so pharmacists could supply an alternative without a new prescription. That instrument is no longer in force [11].",
             "If supply falters again, your pharmacist can see any current substitution approval, and the medicine's listing on the supply page of this site is refreshed daily from TGA records.",
-            "No current Australian shortage record was located for Zumenon.",
-            "Because tablets are cheap, simple to store and rarely in short supply compared with patches, some prescribers use a short course of tablets as a bridge when a preferred patch or gel brand is temporarily unavailable — raise that option with your prescriber rather than going without oestrogen altogether."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record.",
+            "If your patch or gel is hard to get, ask your prescriber about other options rather than going without oestrogen."
           ]
         },
         {
@@ -450,8 +452,8 @@
         },
         {
           "n": 7,
-          "text": "Therapeutic Goods Administration. Medicine Shortages Information Initiative: estradiol valerate (Progynova). Canberra: TGA. Accessed 2 October 2026.",
-          "url": "https://apps.tga.gov.au/prod/msi/Search/Details/estradiol-valerate"
+          "text": "Therapeutic Goods Administration. Medicine Shortage Reports Database (no current shortage listed for estradiol valerate). Canberra: TGA. Accessed 26 November 2026.",
+          "url": "https://apps.tga.gov.au/prod/msi/search"
         },
         {
           "n": 8,
@@ -467,6 +469,11 @@
           "n": 10,
           "text": "Oestradiol product information, section 4.5 Interactions (lamotrigine): Estradot (date of revision 8 July 2024), Estraderm MX (20 November 2024), Zumenon (8 January 2026), Estrogel (18 December 2023), Sandrena (26 August 2026), Estalis Continuous and Estalis Sequi (14 April 2025), Kliogest, Kliovance and Trisequens (8 January 2024) and Femoston (2 April 2026). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 18 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/estradot?bid=f58a3ab8-d387-4773-941e-a53300fdc01f"
+        },
+        {
+          "n": 11,
+          "text": "Therapeutic Goods (Serious Scarcity and Substitutable Medicine) (Estradiol Valerate) Instrument 2021 (F2021L01102), status: no longer in force. Federal Register of Legislation. Accessed 29 November 2026.",
+          "url": "https://www.legislation.gov.au/Series/F2021L01102"
         }
       ]
     },
@@ -553,6 +560,7 @@
             "The product information for estradiol patches, gel and tablets says that, where feasible, oestrogen should be stopped 4 to 6 weeks before surgery that carries a higher risk of blood clots, or during long periods of being unable to move about [9]. Other guidance: Australia's 2026 standards of care say there is not enough evidence to support routinely stopping estradiol around surgery, that stopping hormones can cause real harm, and that the decision should be made for each person with the surgical team [8].",
             "Genuine overdose from gel is unlikely because the skin limits absorption. Symptoms, if they occur, are usually breast tenderness, nausea or unexpected bleeding, and settle once the dose is reduced or stopped — call the Poisons Information Centre (13 11 26) for advice on any suspected overdose [2][3]."
           ],
+          "listAt": 1,
           "list": [
             "Painful swelling in a leg, or sudden chest pain — possible blood clot [2][3]",
             "Sudden difficulty breathing [3]",
@@ -595,8 +603,8 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA shortage database had no current shortage record for estradiol gel (Sandrena or Estrogel) when checked on 17 October 2026. That is a good sign but not a guarantee of stock, so ask your pharmacist before you get low [6].",
-            "Gel has been one of the alternatives people move to during the long-running estradiol patch shortage, which can put pressure on its own supply. Your pharmacist can tell you what is actually available locally.",
+            "The TGA (Australia's medicines regulator) has a shortage database [6]. The supply line at the top of this page and [Supply today](#/supply) show the current record. Ask your pharmacist before you get low.",
+            "Your pharmacist can tell you what is actually available locally.",
             "Because Sandrena and Estrogel are dosed in different units — sachet strength versus pump actuations — a forced switch between them because of a shortage needs your prescriber to reset the dose, not a straight substitution at the pharmacy counter."
           ]
         },
@@ -759,6 +767,7 @@
             "The product information asks for caution with conditions progesterone may make worse or bring back, including a history of depression, epilepsy, migraine, asthma, diabetes, high blood pressure, and heart or kidney disease (because of fluid retention). Tell your prescriber if any of these apply to you [10].",
             "Overdose symptoms listed in the product information for progesterone 100 mg capsules are drowsiness, dizziness, a feeling of euphoria, or painful periods. Management is observation and supportive care rather than a specific antidote — contact the Poisons Information Centre (13 11 26) for advice on any suspected overdose [8]."
           ],
+          "listAt": 2,
           "list": [
             "Swelling of the face, lips, mouth or throat, difficulty swallowing or breathing, or hives [2][3]",
             "Chest pain, or pain, numbness or swelling in an arm or leg — possible blood clot [2]",
@@ -799,8 +808,8 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA shortage database had no current shortage record for progesterone capsules when checked on 17 October 2026 [5].",
-            "That is a good sign but not a guarantee of stock, so ask your pharmacist before you get low.",
+            "The TGA (Australia's medicines regulator) has a shortage database [5]. The supply line at the top of this page and [Supply today](#/supply) show the current record.",
+            "Ask your pharmacist before you get low.",
             "Because several brands share the same PBS item at the same strength, a pharmacist can usually substitute another progesterone 100 mg brand at the counter if Prometrium specifically is out of stock, without needing to contact your prescriber first [4]."
           ]
         },
@@ -899,8 +908,7 @@
         "Androcur",
         "Androcur-100",
         "Anterone",
-        "Cyproterone Sandoz",
-        "Cyprostat"
+        "Cyproterone Sandoz"
       ],
       "category": "anti-androgen",
       "forms": "Oral tablet, 50 mg and 100 mg",
@@ -929,7 +937,7 @@
             "Australian guidance is explicit about using the lowest effective dose, because the main long-term risk rises with the total amount taken over the years [1][9].",
             "Australian guidance recommends reviewing the dose regularly and lowering it where appropriate, for example to 12.5 mg every second day, or two or three times a week [3][9].",
             "If a dose is missed, the standard advice applies: \"if it is almost time for your next dose, skip the dose you missed and take your next dose when you are meant to\"; otherwise take it as soon as remembered, and never double up [2].",
-            "Alcohol can blunt how well cyproterone works: \"alcohol may prevent Androcur from working as well as it should in reducing abnormal sex drive\" (the leaflet's wording; it was written for a different use of this medicine), and it can also worsen the tiredness and concentration problems the tablet can cause on its own [2].",
+            "The leaflet says alcohol may make cyproterone work less well. Alcohol can also worsen the tiredness and concentration problems the tablet can cause on its own [2].",
             "After an orchidectomy a blocker is no longer needed and is usually stopped [1]."
           ]
         },
@@ -971,6 +979,7 @@
             "The second is the liver. Direct liver toxicity, including jaundice, hepatitis and liver failure, has been reported. The risk rises with the dose: deaths have been reported at doses of 100 mg a day and above, mostly in men treated for advanced prostate cancer [2][10]. Prolactinoma, a benign pituitary tumour, has also been reported [1].",
             "Taking too much is uncommon but the leaflet is clear about what to do: \"if you think that you have used too much Androcur, you may need urgent medical attention\" — no specific antidote exists, so call the Poisons Information Centre (13 11 26) or go to the emergency department [2]."
           ],
+          "listAt": 1,
           "list": [
             "Yellowing of the skin or eyes, pale bowel motions, or dark urine — liver injury [2]",
             "Sudden severe headache, loss of vision, loss of coordination or slurred speech [2]",
@@ -1005,7 +1014,7 @@
           "body": [
             "Cyproterone acetate 50 mg tablets (packs of 50) are PBS-listed with no authority needed. Item 1270W (up to 100 tablets a script) has no restriction. Item 14023C (up to 200 tablets, a two-month supply) is a Restricted Benefit. The 100 mg tablets (packs of 50) are listed the same way: item 8019C (up to 50 tablets) has no restriction and item 14022B (up to 100 tablets, a two-month supply) is a Restricted Benefit [5].",
             "That restriction is about quantity, not about who may have the medicine. The wording is: \"The condition must be stable for the prescriber to consider the listed maximum quantity of this medicine suitable for this patient.\" [5].",
-            "Several brands share these items. Anterone and Cyproterone Sandoz are benchmark-priced; Androcur and Androcur-100 carry a small brand premium (PBS, 5 Nov 2026, Androcur 50 mg $1.90 on a two-pack script and $4.00 on a four-pack script; Androcur-100 $1.17 on a one-pack script and $2.34 on a two-pack script), which you pay on top of your co-payment and which does not count towards the Safety Net [5]. Ask your pharmacist for a brand with no premium if cost matters.",
+            "Several brands share these items. Anterone and Cyproterone Sandoz are benchmark-priced; Androcur and Androcur-100 carry a small brand premium (Androcur 50 mg $1.90 on a two-pack script and $4.00 on a four-pack script; Androcur-100 $1.17 on a one-pack script and $2.34 on a two-pack script), which you pay on top of your co-payment and which does not count towards the Safety Net [5]. Ask your pharmacist for a brand with no premium if cost matters.",
             "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}} [5][8].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 5 November 2026 (brand premiums) and 6 November 2026 (restriction wording)."
           ]
@@ -1013,9 +1022,8 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "Androcur's ARTG registrations remain active and no current shortage notice was located for it [4][7].",
-            "Cyprostat is a different matter: both strengths, 50 mg and 100 mg, were cancelled at the sponsor's request from 16 June 2023 under Section 30(1)(c) of the Therapeutic Goods Act and is not coming back [6]. If you were previously on Cyprostat, your prescriber needs to move you to Androcur, Androcur-100, Anterone or Cyproterone Sandoz — the dose does not necessarily convert one-for-one between brands, so this is not a simple pharmacy swap.",
-            "Because several brands of cyproterone are registered here, a shortage of one is usually covered by another. Your pharmacist can swap brands of the same strength."
+            "Androcur's ARTG registrations remain active [4]. The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record [7].",
+            "Cyprostat is a different matter: both strengths, 50 mg and 100 mg, were cancelled at the sponsor's request from 16 June 2023 under Section 30(1)(c) of the Therapeutic Goods Act and is not coming back [6]. If you were previously on Cyprostat, your prescriber needs to move you to Androcur, Androcur-100, Anterone or Cyproterone Sandoz."
           ]
         },
         {
@@ -1165,10 +1173,10 @@
         {
           "h": "Side effects to expect",
           "body": [
-            "Most of these are mild and often settle. Passing more urine is the effect people notice first."
+            "Most of these are mild and often settle."
           ],
           "list": [
-            "Passing more urine, especially in the first weeks",
+            "Passing more urine and feeling thirsty, which usually settles [8]",
             "Cramping or diarrhoea [2][3]",
             "Nausea or vomiting [2][3]",
             "Drowsiness, lethargy, or generally feeling unwell [2][3]",
@@ -1185,6 +1193,7 @@
             "Severe skin reactions, including Stevens-Johnson syndrome, toxic epidermal necrolysis and DRESS (a drug reaction with rash, fever and inflammation of internal organs), have been reported with spironolactone. They are rare but can be life-threatening. Get medical help straight away [9].",
             "Taking too much can cause \"nausea and vomiting\" and sometimes \"drowsiness, mental confusion, rash, diarrhoea or dehydration\" — contact the Poisons Information Centre (13 11 26) or go to the emergency department for a suspected overdose [2]."
           ],
+          "listAt": 1,
           "list": [
             "Palpitations, an irregular or slow heartbeat, or feeling faint — possible high potassium [2][3]",
             "Muscle weakness, or numbness and tingling [3]",
@@ -1203,7 +1212,7 @@
             "The specific extra checks for spironolactone are electrolytes — particularly potassium — and kidney function, along with your blood pressure [2][4].",
             "The Spiractin leaflet describes the pattern: \"Your doctor may do blood tests to check your sodium and potassium levels and see how your kidneys are working\", potentially weekly at first, then monthly for three months, quarterly for a year, then every six months [2].",
             "Alongside that, the usual monitoring for estradiol-based therapy applies: trough oestradiol above about 250 pmol/L [8]. Spironolactone blocks testosterone at the tissues and may not bring blood testosterone below 2 nmol/L, so Australian guidance says its effect is judged by your physical changes rather than the testosterone result alone [8].",
-            "If you also take PrEP to prevent HIV, it does not interact with your hormones, but the kidney test matters even more. Australian guidelines suggest that anyone on hormones (including people who have a vagina) should take PrEP every day, not on-demand [10]."
+            "If you also take PrEP to prevent HIV, it does not interact with your hormones, but the kidney test matters even more. If you take PrEP, Australian guidelines suggest taking it every day, not on-demand [10]. This includes people who have a vagina [10]."
           ],
           "list": [
             "Weight at each review [1]",
@@ -1222,7 +1231,7 @@
           "h": "Cost and PBS",
           "body": [
             "Spironolactone is PBS-listed on the General Schedule with no restrictions, so no authority is needed and the standard co-payment applies. The 25 mg tablet, 100 pack, is item 2339D, and the 100 mg tablet, 100 pack, is item 2340E [5].",
-            "Three brands share each item, and two of them carry a brand premium you pay on top of your co-payment. At the PBS check on 5 November 2026, Spironolactone Viatris had no premium; on a one-pack script Spiractin carried $4.42 (25 mg) or $4.37 (100 mg) and Aldactone $7.33 (25 mg) or $7.28 (100 mg) [5].",
+            "Three brands share each item, and two of them carry a brand premium you pay on top of your co-payment. Spironolactone Viatris has no premium; on a one-pack script Spiractin carries $4.42 (25 mg) or $4.37 (100 mg) and Aldactone $7.33 (25 mg) or $7.28 (100 mg) [5].",
             "Brand premiums do not count towards the Safety Net and you still pay them after you have passed it. Ask your pharmacist for the benchmark brand if cost matters — swapping brands of the same medicine is routine.",
             "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}}; the yearly Safety Net thresholds are ${{PBS:sn_general}} general and ${{PBS:sn_conc}} concessional [7].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 5 November 2026."
@@ -1231,7 +1240,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA shortage database had no current shortage record for spironolactone when checked on 17 October 2026. An earlier Section 19A approval for an overseas product has lapsed [6].",
+            "The TGA (Australia's medicines regulator) has a shortage database [6]. The supply line at the top of this page and [Supply today](#/supply) show the current record. An earlier Section 19A approval for an overseas product has lapsed [6].",
             "Because three brands are registered here, a shortage of one can usually be covered by another. Ask your pharmacist."
           ]
         },
@@ -1356,13 +1365,13 @@
         {
           "h": "How it is used",
           "body": [
-            "This is not a medicine you inject yourself in Australia. The leaflet says \"the injection will be administered very slowly into your buttock muscle by your doctor\" [2]. Many clinics now give it into the side of the hip. This is the ventrogluteal site, part of the same buttock (gluteal) muscle group. The [How-to-use guide](#/using/clinic-injection#sec-using-clinic-injection-0) describes this.",
+            "This is not a medicine you inject yourself in Australia. The leaflet says \"the injection will be administered very slowly into your buttock muscle by your doctor\" [2]. SA Health describes the side of the hip (the ventrogluteal site) as safer than other injection sites [15]. The [How-to-use guide](#/using/clinic-injection#sec-using-clinic-injection-0) describes this.",
             "The slow injection is on purpose. Oily solutions can rarely enter the bloodstream and reach the lungs [2][14]. So the leaflet says you should be watched during and straight after each injection [2]. This is so any signs of pulmonary oily microembolism (tiny drops of oil reaching the lungs) are noticed early [2].",
             "Expect to be asked to stay at the clinic for at least 30 minutes after the injection. That is standard for this medicine. It is not a sign anything is wrong.",
             "Australian guidance describes a second dose about six weeks after the first [1][3][7]. After that, doses are a steady ten to fourteen weeks apart [1][3][7]. The CMI (Consumer Medicine Information, the leaflet for patients) gives the interval between doses [2]. It gives no specific advice for a late injection [2]. If you are going to run late, contact the clinic rather than guessing. They can advise whether to come in sooner or book the next available appointment [2].",
             "The leaflet says it is very unlikely you will be given too much, because it is given under your doctor’s supervision [2]. The product information says overdose is managed by \"termination of therapy with the drug or dose reduction\" [14]. That means stopping the medicine or lowering the dose. Warning signs of too much include \"irritability, nervousness, weight gain, or prolonged or frequent erections\" [2]."
           ],
-          "note": "Book the next injection before you leave. Letting the gap between doses stretch out can make your levels drop and you may feel worse."
+          "note": "Book the next injection before you leave. The leaflet says the injection is given every 10 to 14 weeks, and to keep all of your doctor's appointments [2]."
         },
         {
           "h": "Doses used in Australia",
@@ -1389,7 +1398,7 @@
             "Weight gain [2]",
             "Hot flushes [2]",
             "Prostate enlargement, for people who have a prostate [2]",
-            "Mood changes",
+            "Mood changes [2][7]",
             "More body and facial hair, a deeper voice, fat moving to new places and more muscle, over months to years [1]"
           ],
           "note": "Testosterone can harm a developing pregnancy. It also does not reliably stop ovulation. If pregnancy is possible for you, have a specific talk about contraception with your prescriber [1]. Do not assume testosterone covers it [1]."
@@ -1402,6 +1411,7 @@
             "A few common medicines interact with testosterone in ways that matter [2]. It can increase the effect of warfarin-type anticoagulants (blood thinners), so a dose change may be needed [2]. With corticosteroids (a type of steroid medicine), it can increase fluid retention (holding on to extra fluid) [2]. It can also improve glucose tolerance (how the body handles sugar) [2]. This sometimes reduces the dose of insulin or other diabetes medicine needed [2]. The product information for Reandron 1000, Gonadron and Rejunon 1000 also warns about SGLT-2 inhibitors. These are medicines for diabetes, heart failure or kidney disease, such as empagliflozin or dapagliflozin. Taken with testosterone, they have been linked to too many red blood cells (erythrocytosis) [9]. So your blood count may be checked more often [9]. This warning is not yet in every product information [10]. The Testosterone ADVZ 1000 one does not have it [10]. So tell your prescriber if you take one, whichever brand you use [10]. Tell your prescriber about any of these before starting or changing dose.",
             "Testosterone can also increase the effect and blood level of ciclosporin. Ciclosporin is a medicine used after an organ transplant and for some immune conditions. This raises the risk of kidney harm. If you take ciclosporin, tell the doctor who prescribes it that you use testosterone [13]."
           ],
+          "listAt": 2,
           "list": [
             "Cough, sudden breathlessness, chest pain, sweating, feeling unwell or dizzy during or soon after the injection [2]. Tell the clinician straight away, before you leave [2]",
             "Swelling of the face, lips, mouth or throat, or trouble breathing [2]",
@@ -1438,12 +1448,12 @@
           "h": "Cost and PBS",
           "body": [
             "It is PBS-listed, but Authority Required (your prescriber must get approval first). The item is 10205D — testosterone undecanoate 1 g/4 mL modified release injection, 4 mL vial [4].",
-            "Your prescriber arranges the authority before you get to the pharmacy. Approval is usually immediate, by phone or online. It is a funding step, not a judgement about you.",
+            "Your prescriber arranges the authority before you get to the pharmacy. Prescribers can ask for it by phone or online, and online requests can get an answer straight away [16][17]. It is a funding step, not a judgement about you.",
             "The item lists these uses: androgen deficiency (low testosterone), micropenis, pubertal induction, and constitutional delay of growth or puberty [4]. Prescribers apply under androgen deficiency [4][1]. Here the PBS clinical criterion reads: \"Patient must have an established pituitary or testicular disorder.\" [4] The PBS treatment criteria read: \"Must be treated by a specialist general paediatrician, specialist paediatric endocrinologist, specialist urologist, specialist endocrinologist or a Fellow of the Australasian Chapter of Sexual Health Medicine; or in consultation with one of these specialists; or have an appointment to be assessed by one of these specialists.\" [4] The prescribing instructions add: \"The name of the specialist must be included in the authority application.\" [4] Australian standards note the specialist consultation only needs to happen once [7]. The same specialist's name can be used on later applications [7].",
             "The PBS also lists testosterone for a second kind of androgen deficiency. This is for people aged 40 or over, confirmed by two morning blood tests. It is not caused by a pituitary or testicular disorder. That is not the pathway used in gender-affirming care [11][7]. So if you see it on the item page, it is not the one your prescriber applies under [11][7].",
             "If the authority is missing or expired, the pharmacy cannot charge you the PBS price. The fix is a phone call to your prescriber, not a private price. Ask before you pay.",
             "In 2026 the PBS general patient co-payment (what you pay) is ${{PBS:general_copay}} per script [4][6]. The concessional co-payment is ${{PBS:conc_copay}} [4][6].",
-            "The [testosterone section of the doses guide](#/doses#sec-doses-4) explains the PBS Authority for testosterone and e-scripts. It also covers the four PBS brands of the long-acting injection, and why there are no testosterone patches.",
+            "The [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0) explains the PBS Authority for testosterone and e-scripts. It also covers the four PBS brands of the long-acting injection, and why there are no testosterone patches.",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 6 November 2026 (listing and prices) and 7 November 2026 (restriction wording)."
           ],
           "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation. So the wording on the screen will not describe you. It is a quirk of a listing written before anyone was thinking about gender-affirming care. It does not change your entitlement or your price."
@@ -1451,7 +1461,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA (Australia's medicines regulator) has a shortage database. When checked on 17 October 2026, it had no current shortage record for testosterone undecanoate [5]. A shortage of the Gonadron brand from May to July 2026 has been resolved [5].",
+            "The TGA (Australia's medicines regulator) has a shortage database [5]. The supply line at the top of this page and [Supply today](#/supply) show the current record. A shortage of the Gonadron brand from May to July 2026 has been resolved [5].",
             "Several brands now share the PBS item, which makes a total outage less likely [4]. If one brand is unavailable, your pharmacist may be able to supply another at the same strength [4].",
             "This medicine is given at a clinic, not self-injected. So running out usually means a booking problem, not a stock problem. Contact the clinic as soon as you know an appointment will be delayed. If the interval runs past fourteen weeks, your level may fall before the next dose [14]."
           ]
@@ -1574,6 +1584,21 @@
           "n": 14,
           "text": "Reandron 1000 (testosterone undecanoate 1000 mg/4 mL) injection, Australian Product Information, sections 4.2 Dose and method of administration, 4.8 Adverse effects and 4.9 Overdose (date of revision 11 December 2025). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 18 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/reandron-1000?bid=80d2b4e9-5872-4a5d-b5c1-a53300fdc619"
+        },
+        {
+          "n": 15,
+          "text": "SA Health. Long Acting Intramuscular Injections (ventrogluteal site) brochure. Adelaide: Government of South Australia. Accessed 29 November 2026.",
+          "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/e185e690-bc60-402f-b264-5ed189fd0390/Long+Acting+Intramuscular+Injections+Brochure+%281%29.pdf?MOD=AJPERES"
+        },
+        {
+          "n": 16,
+          "text": "Services Australia. Accessing Online PBS Authorities system (page last updated 24 June 2024). Canberra: Australian Government. Accessed 29 November 2026.",
+          "url": "https://www.servicesaustralia.gov.au/accessing-online-pharmaceutical-benefits-scheme-pbs-authorities-system-hpos"
+        },
+        {
+          "n": 17,
+          "text": "Services Australia. Apply for PBS Authority (by phone or through the Online PBS Authorities system). Canberra: Australian Government. Accessed 29 November 2026.",
+          "url": "https://www.servicesaustralia.gov.au/apply-for-pbs-authority"
         }
       ]
     },
@@ -1600,14 +1625,13 @@
             "Primoteston Depot contains \"testosterone enantate\" at 250 mg per 1 mL pre-filled syringe [2].",
             "Sustanon 250 contains four esters mixed together: \"testosterone propionate 30 mg, testosterone phenylpropionate 60 mg, testosterone isocaproate 60 mg, testosterone decanoate 100 mg\" per 1 mL ampoule [3].",
             "Both are registered for \"androgen replacement therapy for confirmed testosterone deficiency in males\". Primoteston's product information says it \"must not be used in women\", and Sustanon's says it is not indicated for women (sections 4.1, 4.4 and 4.6) [11]. That is a statement about the registered use, not a bar to gender-affirming care: gender-affirming hormone therapy uses testosterone outside its registered use (off-label), and Australia's 2026 standards of care set out how GPs prescribe it for trans and gender diverse people under informed consent [6]. Both also say they should not be used during pregnancy or while breastfeeding (section 4.6) [11].",
-            "Because they peak and trough more, some people find the mood and energy swing more noticeable than on the long-acting injection. Others prefer the shorter interval because it is easier to adjust.",
             "Both leaflets note that long-term or high-dose treatment can reduce sperm production [2][3]. For people with ovaries, ovulation usually returns after stopping testosterone, but a return of fertility is not guaranteed, so egg (oocyte) or embryo storage is worth discussing with a prescriber before starting if that matters to you [1][6]."
           ]
         },
         {
           "h": "How it is used",
           "body": [
-            "Both leaflets describe the injection being given into muscle by a doctor or nurse, though Australian standards note that short-acting testosterone may be self-administered once you have been taught [6]. Sustanon is injected deeply into the buttock, upper leg or upper arm [3]. Primoteston must be injected \"extremely slowly\" to reduce the risk of the oil reaching the bloodstream [2].",
+            "Both leaflets describe the injection being given into muscle by a doctor or nurse, though Australian standards note that short-acting testosterone may be self-administered once you have been taught [6]. Sustanon is injected deeply into the buttock, upper leg or upper arm [3]. Australian injection guidance no longer treats the buttock as a preferred site, because it sits close to a large nerve and blood vessels [13]. Use the site the person who trains you shows you. Primoteston must be injected \"extremely slowly\" to reduce the risk of the oil reaching the bloodstream [2].",
             "The leaflets describe different intervals from the ones used in gender-affirming care. Primoteston's leaflet gives one syringe every two to three weeks at first, then \"every 3–4 weeks\" for ongoing treatment adjusted to levels [2]. Sustanon's gives \"one injection of SUSTANON '250' every 3 weeks\" [3].",
             "Australian standards give 125 to 250 mg (0.5 to 1 mL) every two to four weeks for both products [6]. If the interval you were given differs from the leaflet, that is expected — ask your prescriber why rather than changing it yourself.",
             "If an injection is missed or delayed, Sustanon's leaflet is explicit: \"talk to your doctor or nurse as soon as possible. No double dose should be injected to make up for forgotten individual doses\" [3]. Primoteston's leaflet says to \"keep your regular appointments to see the doctor\" [2] — in practice, contact the clinic as soon as you know you will be late rather than waiting for the appointment date to pass.",
@@ -1653,6 +1677,7 @@
             "Testosterone can also increase the effect and blood level of ciclosporin (a medicine used after an organ transplant and for some immune conditions), which raises the risk of kidney harm. If you take ciclosporin, tell the doctor who prescribes it that you use testosterone [12].",
             "Chronic overdose can show up as polycythaemia (too many red blood cells) or priapism (a prolonged erection). Sustanon's product information says to stop treatment and, once symptoms settle, restart at a lower dose; Primoteston's says to reduce the dose or stop treatment [2][3]. Contact the Poisons Information Centre (13 11 26) for advice on any suspected overdose."
           ],
+          "listAt": 1,
           "list": [
             "Severe abdominal pain, or fainting [2]",
             "Chest pain, or sudden breathlessness and cough during or just after the injection [2][3]",
@@ -1688,23 +1713,23 @@
           "h": "Cost and PBS",
           "body": [
             "Neither is PBS-subsidised, so both are private prescriptions and you pay the pharmacy's full price [4].",
-            "Primoteston Depot was deleted from the PBS on 1 February 2018 at the manufacturer's request [9]. Sustanon is not PBS-listed either [4].",
+            "Primoteston Depot was deleted from the PBS on 1 February 2018 [9]. Sustanon is not PBS-listed either [4].",
             "Private prices vary between pharmacies and do not count towards the PBS Safety Net. It is entirely reasonable to ring around, and to ask your prescriber whether a PBS-subsidised form of testosterone would suit you.",
-            "The PBS Authority for testosterone, the four PBS brands of the long-acting injection, why there are no testosterone patches, and e-scripts are explained in the [testosterone section of the doses guide](#/doses#sec-doses-4)."
+            "The PBS Authority for testosterone, the four PBS brands of the long-acting injection, why there are no testosterone patches, and e-scripts are explained in the [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0)."
           ]
         },
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA shortage database had no current shortage record for testosterone enantate (Primoteston Depot) or Sustanon when checked on 17 October 2026 [5].",
-            "That is a good sign but not a guarantee of stock, so ask your pharmacist before you get low.",
+            "The TGA (Australia's medicines regulator) has a shortage database [5]. The supply line at the top of this page and [Supply today](#/supply) show the current record.",
+            "Ask your pharmacist before you get low.",
             "Primoteston Depot and Sustanon are different medicines, not brands of the same one, so a pharmacist cannot swap one for the other without your prescriber. If one is unavailable, ask your prescriber whether the other would suit you — Sustanon contains peanut oil — or whether a PBS-subsidised alternative would be better [3]."
           ]
         },
         {
           "h": "Questions worth asking",
           "list": [
-            "What trough testosterone level are we aiming for, and is my current interval based on an actual trough result?",
+            "What level are we aiming for on a midway sample, and when should it be taken?",
             "How is my haematocrit tracking, and at what level would you change my dose or interval?",
             "If I notice a mood or energy dip before my next injection is due, does that mean my interval needs shortening?",
             "Given testosterone's effect on sperm production, do I need to think about fertility preservation before we go any higher?",
@@ -1782,8 +1807,8 @@
         },
         {
           "n": 9,
-          "text": "OUTinPerth. PBS to remove common testosterone hormone replacement therapy (Department of Health: Primoteston Depot \"will be deleted from the Pharmaceutical Benefits Scheme (PBS) on 1 February 2018\"; \"Deletion from the PBS was requested by the manufacturer\"). 15 January 2018. Accessed 17 October 2026.",
-          "url": "https://outinperth.com/?p=71290"
+          "text": "Pharmaceutical Benefits Scheme. Schedule of Pharmaceutical Benefits: Summary of Changes, effective 1 February 2018 (Deletions: item 2114G, testosterone enantate 250 mg/mL injection, 3 x 1 mL syringes, Primoteston Depot). Canberra: Department of Health. Accessed 29 November 2026.",
+          "url": "https://www.pbs.gov.au/publication/schedule/2018/02/2018-02-01-general-soc.pdf?variant=3"
         },
         {
           "n": 10,
@@ -1799,6 +1824,11 @@
           "n": 12,
           "text": "Testosterone product information, section 4.5 Interactions (ciclosporin): Reandron 1000 (date of revision 11 December 2025), Gonadron (25 February 2026), Rejunon 1000 (17 March 2026), Testosterone ADVZ 1000 (first approved 13 December 2023), Primoteston Depot (13 January 2026), Sustanon 250 (23 February 2026), Testogel (7 October 2025), Testavan (22 April 2026), AndroForte 5 (10 August 2023) and AndroFeme 1 (19 August 2026). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 18 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/reandron-1000?bid=80d2b4e9-5872-4a5d-b5c1-a53300fdc619"
+        },
+        {
+          "n": 13,
+          "text": "Royal Children's Hospital Melbourne. Intramuscular injections — clinical guideline (nursing). Accessed September 2026.",
+          "url": "https://www.rch.org.au/rchcpg/hospital_clinical_guideline_index/Intramuscular_Injections/"
         }
       ]
     },
@@ -1886,6 +1916,7 @@
             "Testavan contains propylene glycol, which may irritate the skin [13]. Do not use Testavan if you are allergic to propylene glycol [13].",
             "Testogel's leaflet gives advice if you think you or someone else has used too much [2]. It says to \"immediately telephone your doctor or the Poisons Information Centre on 13 11 26 for advice, or go to Accident and Emergency at the nearest hospital\" [2]. For Testavan, wash the skin with soap and water straight away, then get the same advice [3]."
           ],
+          "listAt": 1,
           "list": [
             "Yellowing of the skin or eyes — liver problems [2][3]",
             "Swelling or colour change in a leg, sudden breathlessness, coughing up blood, chest pain, severe dizziness or sudden vision loss — signs of a blood clot [2][3]",
@@ -1918,12 +1949,12 @@
         {
           "h": "Cost and PBS",
           "body": [
-            "Both are PBS-listed, but Authority Required [5]. Your prescriber arranges the authority (PBS approval) before you get to the pharmacy [5]. Your prescriber arranges the authority before you get to the pharmacy [5].",
+            "Both are PBS-listed, but Authority Required [5]. Your prescriber arranges the authority (PBS approval) before you get to the pharmacy [5].",
             "Testogel is listed as 1% (50 mg/5 g) gel, 30 x 5 g sachets (items 8830R and 13983Y) [5]. It is also listed as 1% (12.5 mg/actuation) gel, 2 x 60 actuations (items 10380H and 13924W) [5]. Testavan is listed as 2% (23 mg/actuation) gel, 56 actuations (items 11740X and 14025E) [5].",
             "The listed indications on these items are androgen deficiency, micropenis, pubertal induction, and constitutional delay of growth or puberty [5].",
             "If the authority is missing or has expired, the pharmacy cannot charge you the PBS price. The fix is a phone call to your prescriber, not paying a private price. Ask before you pay.",
             "In 2026 the PBS general patient co-payment (what you pay) is ${{PBS:general_copay}} per script [5][7]. The concessional co-payment is ${{PBS:conc_copay}} [5][7].",
-            "The [testosterone section of the doses guide](#/doses#sec-doses-4) explains the PBS Authority for testosterone and e-scripts. It also covers the four PBS brands of the long-acting injection, and why there are no testosterone patches.",
+            "The [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0) explains the PBS Authority for testosterone and e-scripts. It also covers the four PBS brands of the long-acting injection, and why there are no testosterone patches.",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ],
           "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation. So the wording on the screen will not describe you. The listing was written before anyone was thinking about gender-affirming care. It does not change your entitlement or your price."
@@ -1931,8 +1962,8 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA shortage database had no current shortage record for Testogel when checked on 17 October 2026 [6]. No substitution instrument (a notice that lets pharmacists swap products) applies to it [6].",
-            "The same check found no record for Testavan. That is a good sign, but it does not guarantee stock. Ask your pharmacist before you run low.",
+            "The TGA (Australia's medicines regulator) has a shortage database [6]. The supply line at the top of this page and [Supply today](#/supply) show the current record. No substitution instrument (a notice that lets pharmacists swap products) applies to Testogel [6].",
+            "Ask your pharmacist before you run low.",
             "Your usual product may be out of stock at one pharmacy for a while. Switching between Testogel and Testavan is then a dose recalculation, not a straight swap, because the strengths differ. Have your prescriber confirm the matching number of pump presses. Do not guess at the pharmacy counter."
           ]
         },
@@ -2128,6 +2159,7 @@
             "AndroFeme 1 contains almond oil, so its product information rules it out for anyone allergic to tree nuts, including almonds [13]. It also contains cetostearyl alcohol and butylated hydroxytoluene, which may cause skin reactions such as contact dermatitis, and hydroxybenzoates, which may cause allergic reactions, sometimes delayed [14].",
             "Taking too much is uncommon but the leaflets are clear: \"if you think that you have used too much ANDROFEME 1, you may need urgent medical attention\" — wash the skin with soap and water and contact the Poisons Information Centre (13 11 26) or go to the emergency department [2][3]."
           ],
+          "listAt": 1,
           "list": [
             "Swelling of the face, lips, mouth or throat, rash, or trouble breathing — severe allergic reaction [2][3]",
             "\"Unwanted, frequent or prolonged and painful erections\" for people who have erections [2]",
@@ -2166,7 +2198,7 @@
             "The listed indications are androgen deficiency, micropenis, pubertal induction, and constitutional delay of growth or puberty [5].",
             "AndroFeme 1 is registered in Australia but is not PBS-subsidised, so it is a private prescription and you pay the pharmacy's full price. The PBAC considered a submission for it in November 2025 and did not recommend listing [6].",
             "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}} — this applies to AndroForte 5, not to the private AndroFeme 1 [5][8].",
-            "The PBS Authority for testosterone, the four PBS brands of the long-acting injection, why there are no testosterone patches, and e-scripts are explained in the [testosterone section of the doses guide](#/doses#sec-doses-4).",
+            "The PBS Authority for testosterone, the four PBS brands of the long-acting injection, why there are no testosterone patches, and e-scripts are explained in the [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0).",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ],
           "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation, so the wording on the screen will not describe you. It is a quirk of a listing written before anyone was thinking about gender-affirming care, and it does not change your entitlement or your price."
@@ -2174,7 +2206,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "No active TGA shortage record was found for AndroForte 5 at last check, and no substitution instrument is in effect for it [7].",
+            "The TGA (Australia's medicines regulator) has a shortage database [7]. The supply line at the top of this page and [Supply today](#/supply) show the current record. No substitution instrument is in effect for AndroForte 5 [7].",
             "Both creams are supplied in Australia by Lawley Pharmaceuticals [2][3]."
           ]
         },
@@ -2318,14 +2350,13 @@
             "The effect is a pause rather than a permanent change, which is why they are described as giving time — time before the physical changes of puberty go further, and time to make decisions. The Zoladex leaflet describes the mechanism in two phases: an \"initial stimulation of pituitary LH secretion and a transient elevation in serum testosterone\" or oestradiol in the first days of treatment, followed by suppression of that same pituitary signal with ongoing use, reaching full hormone suppression within about three weeks [2].",
             "That initial surge, sometimes called a flare, can briefly worsen symptoms the medicine is meant to control before it settles — Eligard's leaflet describes it as a \"transient exacerbation of symptoms and signs\" in the first days [4]. It is a known, expected part of starting treatment rather than a sign it is not working.",
             "Australia's standards of care for trans and gender diverse children and adolescents name three: goserelin, leuprorelin and triptorelin [11]. This page describes goserelin and leuprorelin. Goserelin (Zoladex) is \"a very small pellet\" implanted under the skin of the abdominal wall, given \"every 28 days\" [2]. Leuprorelin comes as Lucrin Depot, an intramuscular injection, and Eligard, a subcutaneous injection, at intervals from one to six months depending on the strength [3][4].",
-            "They are also sometimes used in adults as an adjunct to lower testosterone, not only for puberty suppression. Either way this is specialist prescribing.",
             "Fertility is affected while the medicine is active — Zoladex's product information describes \"profound impairment of fertility\" as an expected effect of treatment [2]. Fertility preservation options are worth discussing with the specialist team before starting."
           ]
         },
         {
           "h": "How it is used",
           "body": [
-            "Always given by a health professional — there is no take-home version.",
+            "Eligard and Lucrin Depot are given by a health professional [3][4].",
             "Zoladex 3.6 mg is injected under the skin of the abdominal wall using a SafeSystem syringe with a protective needle sleeve, and is repeated every 28 days [2].",
             "Eligard is \"injected underneath the skin\" by a health professional, with the site rotated between doses [4]. Its strengths map to different intervals: 7.5 mg monthly, 22.5 mg every three months, 30 mg every four months and 45 mg every six months [4].",
             "Lucrin Depot is given as an intramuscular injection. The paediatric 30 mg presentation, registered for central precocious puberty, is given \"once every three months (12 weeks) as a single intramuscular injection\" [3].",
@@ -2372,6 +2403,7 @@
             "Mood changes and depression, which can be severe, have been reported with these medicines, including very rare reports of suicidal thoughts or suicide attempts. People with known depression are watched closely during treatment. Seizures (fits) have also been reported, mostly in people with risk factors such as epilepsy, but sometimes in people without them [14].",
             "Taking a dose early or a higher dose than intended has not been linked to clinically important harm in the data the leaflet cites, but any suspected overdose or unexpected reaction should still go to the Poisons Information Centre (13 11 26) or the nearest emergency department [2][4]."
           ],
+          "listAt": 1,
           "list": [
             "\"Swelling of the face, lips, mouth, throat which may cause difficulty in swallowing or breathing\" [3]",
             "Severe headache with loss of vision [2][4]",
@@ -2381,7 +2413,7 @@
             "Weakness or numbness in the legs, difficulty passing urine, or new bone pain [2]",
             "Unsteadiness when walking, or blood in the urine [3]",
             "A spreading rash with blisters or peeling skin, sores in the mouth or eyes, or fever with a rash — possible severe skin reaction [13]",
-            "Low mood that is new or getting worse, or thoughts of suicide or self-harm — tell your prescriber promptly, and if you feel unsafe call 000 or Lifeline on 13 11 14 [14]",
+            "Low mood that is new or getting worse, or thoughts of suicide or self-harm — tell your prescriber promptly, and if you feel unsafe call 000 or Lifeline on 13 11 14 [14]. Young people can call Kids Helpline on 1800 55 1800, any time. Aboriginal and Torres Strait Islander people can call 13YARN on 13 92 76, any time",
             "A seizure (fit) [14]"
           ],
           "note": "Call 000 or go to the nearest emergency department for any of these. A severe headache with vision loss needs same-day assessment, not a wait."
@@ -2422,7 +2454,7 @@
           "h": "Supply in Australia",
           "body": [
             "The goserelin change is a funding and access change, not a manufacturing shortage — worth keeping separate in your head, because the two are managed completely differently [6].",
-            "The TGA shortage database had no current shortage record for leuprorelin (Lucrin Depot, Eligard) when checked on 17 October 2026. That is a good sign but not a guarantee of stock [7].",
+            "The TGA (Australia's medicines regulator) has a shortage database [7]. The supply line at the top of this page and [Supply today](#/supply) show the current record.",
             "Because these are clinic-supplied medicines, the clinic usually knows about a supply problem before you do. Ask at your next appointment if you are worried."
           ]
         },
@@ -2656,7 +2688,7 @@
           "h": "Cost and PBS",
           "body": [
             "Doxycycline is PBS-listed as a Restricted Benefit rather than unrestricted: it can be prescribed on the PBS only for the listed conditions, which are bronchiectasis, chronic bronchitis and severe acne. No phone approval is needed [5][8].",
-            "For severe acne the PBS subsidises both strengths: 50 mg plain tablets (item 2711Q, several generic brands, and item 9106G, Doxycycline Sandoz), 50 mg modified-release capsules (item 2707L: Doryx and Mayne Pharma Doxycycline, which both carry a brand premium, $4.74 and $2.41 on a one-pack script, PBS, 17 Oct 2026) and 100 mg tablets (item 10779H). The PBS treats the 50 mg tablets and capsules as interchangeable, so ask for a brand without a premium if cost matters. Other 100 mg listings are for other infections [5].",
+            "For severe acne the PBS subsidises both strengths: 50 mg plain tablets (item 2711Q, several generic brands, and item 9106G, Doxycycline Sandoz), 50 mg modified-release capsules (item 2707L: Doryx and Mayne Pharma Doxycycline, which both carry a brand premium, $4.74 and $2.41 on a one-pack script) and 100 mg tablets (item 10779H). The PBS treats the 50 mg tablets and capsules as interchangeable, so ask for a brand without a premium if cost matters. Other 100 mg listings are for other infections [5].",
             "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}} [5][7].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ]
@@ -2762,7 +2794,7 @@
           "body": [
             "Adapalene is a retinoid — it unblocks pores and reduces inflammation. Benzoyl peroxide adds an antibacterial, oil-reducing effect. Together they treat acne from two directions at once [2].",
             "Testosterone increases oil (sebum) production in the skin, which is why acne is common in the first year or two of testosterone-based therapy [1]. The position statement describes this combination as the first-line topical option: \"topical retinoids or retinoid–benzoyl peroxide combinations are useful for mild to moderate acne\", with oral antibiotics or isotretinoin reserved for what topical treatment alone doesn't control [1].",
-            "Epiduo and Epiduo Forte are the same combination at two strengths: Epiduo Forte has three times the adapalene. Both are for acne that has not responded to first-line treatment. Epiduo Forte is for people aged 12 and over, and its product information does not recommend it for severe nodular or cystic acne [2][7]."
+            "Epiduo and Epiduo Forte are the same combination at two strengths: Epiduo Forte has three times the adapalene. The product information says both are for acne that has not responded to first-line treatment [2][7]. That is narrower than the position statement above, which lists this combination as a first option for mild to moderate acne on testosterone [1]. Epiduo Forte is for people aged 12 and over, and its product information does not recommend it for severe nodular or cystic acne [2][7]."
           ]
         },
         {
@@ -2814,6 +2846,7 @@
             "The Epiduo Forte product information says it contains polysorbate 80. If you have reacted to polysorbate 80 before, tell your prescriber or pharmacist [7].",
             "Adapalene should not be used in pregnancy or while trying to conceive — relevant if pregnancy is possible for you, since testosterone does not reliably prevent it [1][2]."
           ],
+          "listAt": 1,
           "list": [
             "Swelling of the face, lips or throat, or difficulty breathing — severe allergic reaction [2]",
             "Blistering or severe burning of the skin, well beyond the usual early irritation [2]"
@@ -2849,7 +2882,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "No current TGA shortage notice was located for Epiduo or Epiduo Forte in Australia. That is not the same as a confirmed all-clear, so check with your pharmacist if you're having trouble filling a script [6]."
+            "The TGA (Australia's medicines regulator) has a shortage database [6]. The supply line at the top of this page and [Supply today](#/supply) show the current record. Check with your pharmacist if you are having trouble filling a script."
           ]
         },
         {
@@ -2993,7 +3026,7 @@
         {
           "h": "Side effects to expect",
           "body": [
-            "Dryness is near-universal on isotretinoin and usually needs active management — lip balm, moisturiser and eye drops are worth having ready before you start."
+            "Dry lips affect more than 9 in 10 people on isotretinoin, and dry skin is also common [8]. The leaflet suggests a moisturiser or petroleum jelly for dry areas, and an eye lubricant for dry eyes [2]."
           ],
           "list": [
             "Dryness of the lips, mouth, nose and skin [2]",
@@ -3015,7 +3048,7 @@
             "Severe abdominal pain, or blood in stools [2]",
             "Severe skin reaction, blistering or peeling (Stevens-Johnson syndrome) [2]"
           ],
-          "note": "Call 000 or go to the nearest emergency department for a severe skin reaction or thoughts of self-harm needing immediate safety. Otherwise, contact your prescriber promptly — do not wait for the next scheduled review."
+          "note": "Call 000 or go to the nearest emergency department for a severe skin reaction or thoughts of self-harm needing immediate safety. Otherwise, contact your prescriber promptly — do not wait for the next scheduled review. For support any time, call Lifeline on 13 11 14, Kids Helpline on 1800 55 1800 (ages 5 to 25) or 13YARN on 13 92 76 (for Aboriginal and Torres Strait Islander people)."
         },
         {
           "h": "What is monitored",
@@ -3049,8 +3082,8 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "When checked on 24 October 2026, the TGA listed all the generic isotretinoin capsules as unavailable: APO-Isotretinoin, Isotretinoin Gx, Isotretinoin Lupin and Isotretinoin-WGR, in both the 10 mg and 20 mg strengths. They are expected back between 25 December 2026 and 8 October 2027 [6].",
-            "No shortage notice was listed for Oratane. That is not the same as a confirmed all-clear, so ask your pharmacist ahead of time if you're worried about continuity through a course [6].",
+            "The TGA (Australia's medicines regulator) has a shortage database [6]. The supply line at the top of this page and [Supply today](#/supply) show the current record for each brand: APO-Isotretinoin, Isotretinoin Gx, Isotretinoin Lupin, Isotretinoin-WGR and Oratane.",
+            "Ask your pharmacist ahead of time if you are worried about continuity through a course [6].",
             "The [supply page](#/supply) lists each one with its expected return date, checked against TGA records every day."
           ]
         },
@@ -3180,7 +3213,7 @@
         {
           "h": "Side effects to expect",
           "body": [
-            "Breakthrough spotting is common, especially in the first months of continuous use, and doesn't necessarily mean it isn't working."
+            "Irregular bleeding or spotting can happen [2]. The leaflet says side effects are more common in the first month and should settle with time [2]."
           ],
           "list": [
             "Nausea [2]",
@@ -3235,7 +3268,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA has not published a shortage notice for Primolut N. If your pharmacy cannot get it, that is most likely a local stock gap rather than a national shortage: ask them to order it, or to try another supplier, before assuming you will have to go without."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record [10]. If your pharmacy cannot get it, ask them to order it, or to try another supplier, before assuming you will have to go without."
           ]
         },
         {
@@ -3308,6 +3341,11 @@
           "n": 9,
           "text": "Primolut N (norethisterone) 5 mg tablets, Australian Product Information, section 4.4 Special warnings and precautions (depression; glucose tolerance and diabetes) (date of revision 7 January 2019). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 18 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/primolut-n?bid=56bee0ad-25a2-4a34-ae48-a53300fd5fc2"
+        },
+        {
+          "n": 10,
+          "text": "Therapeutic Goods Administration. Medicine Shortage Reports Database (search: norethisterone). Canberra: TGA. Accessed 29 November 2026.",
+          "url": "https://apps.tga.gov.au/prod/msi/search"
         }
       ]
     },
@@ -3410,7 +3448,7 @@
           "h": "Cost and PBS",
           "body": [
             "Depo-Provera is PBS-listed on the General Schedule with no restrictions — medroxyprogesterone acetate 150 mg/mL injection, 1 mL pre-filled syringe, item 14160G [4].",
-            "The tablets are also listed with no restrictions: 5 mg tablet, 56 (item 2323G) and 10 mg tablet, 30 (item 2321E), one pack with two repeats. Two brands share these items: Ralovera is benchmark-priced and Provera carries a brand premium on the 10 mg tablet (PBS, 5 Nov 2026, $6.50 on a one-pack script; none on the 5 mg tablet), which you pay on top of your co-payment and which does not count towards the Safety Net. Ask your pharmacist for a brand with no premium if cost matters [4].",
+            "The tablets are also listed with no restrictions: 5 mg tablet, 56 (item 2323G) and 10 mg tablet, 30 (item 2321E), one pack with two repeats. Two brands share these items: Ralovera is benchmark-priced and Provera carries a brand premium on the 10 mg tablet ($6.50 on a one-pack script; none on the 5 mg tablet), which you pay on top of your co-payment and which does not count towards the Safety Net. Ask your pharmacist for a brand with no premium if cost matters [4].",
             "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}} [4][6].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 5 November 2026."
           ]
@@ -3418,7 +3456,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA shortage database had no record for Depo-Provera when checked on 17 October 2026. It does expect shortages of some Provera and Ralovera tablet strengths from late 2026, with other strengths or brands available. The [supply page](#/supply) shows the current position [5]. Depo-Ralovera, the other brand of this injection, is no longer registered in Australia: the sponsor asked for its registration to be cancelled from 19 June 2026, so Depo-Provera is the injection available. Australia's 2026 standards of care still list Depo-Ralovera [8][7]."
+            "The TGA (Australia's medicines regulator) has a shortage database [5]. The supply line at the top of this page and [Supply today](#/supply) show the current record. Depo-Ralovera, the other brand of this injection, is no longer registered in Australia: the sponsor asked for its registration to be cancelled from 19 June 2026, so Depo-Provera is the injection available. Australia's 2026 standards of care still list Depo-Ralovera [8][7]."
           ]
         },
         {
@@ -3540,7 +3578,7 @@
             "Lasts up to 8 years for contraception; for heavy bleeding the evidence covers 5 years, and it can stay in up to 8 years if the bleeding has not come back [2]",
             "Check the threads after each period, and now and then if your periods stop [2]"
           ],
-          "note": "Insertion itself can be uncomfortable, and testosterone can thin vaginal and cervical tissue over time — it's worth asking your clinician what pain relief or local anaesthetic options are available before the appointment, rather than on the day."
+          "note": "Fitting it needs an internal procedure, and some people prefer sedation [7]. Testosterone can make the vaginal tissue thinner and drier [7]. Ask your clinician about pain relief options before the appointment."
         },
         {
           "h": "Doses used in Australia",
@@ -3563,7 +3601,7 @@
             "Tender breasts or chest [2]",
             "Mood changes [2]",
             "Headache [2]",
-            "Ovarian cysts, in about 7% of users: most cause no symptoms and go away on their own within two to three months, but some cause pelvic pain or pain during sex [7]"
+            "Ovarian cysts, in about 7% of users: most cause no symptoms and go away on their own within two to three months, but some cause pelvic pain or pain during sex [6]"
           ]
         },
         {
@@ -3601,14 +3639,14 @@
           "body": [
             "Mirena is PBS-listed as a Restricted Benefit: item 14705Y for contraception and item 8633J for heavy menstrual bleeding with no known cause (idiopathic menorrhagia). No phone approval is needed, and a doctor or nurse practitioner can prescribe it [4]. Ask the clinic whether to fill the script at a pharmacy and bring the device to your fitting appointment.",
             "The device itself is subsidised on the PBS, but the insertion procedure is usually billed separately by the clinic or through Medicare, so ask about the total cost of the appointment, not just the device [4].",
-            "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}} [4][6].",
+            "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}} [4][5].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ]
         },
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA has not published a device-specific shortage notice for Mirena. Access has been discussed more broadly in Australian media in terms of appointment availability and cost of insertion rather than a stock shortage of the device itself — ask your clinic about wait times for fitting [5]."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record. Ask your clinic about wait times for fitting."
           ]
         },
         {
@@ -3659,18 +3697,18 @@
         },
         {
           "n": 5,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
-          "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
-        },
-        {
-          "n": 6,
           "text": "Pharmaceutical Benefits Scheme. What are the current patient fees and charges? Canberra: Department of Health, Disability and Ageing. Accessed 17 October 2026.",
           "url": "https://www.pbs.gov.au/about/what-is-the-pbs/what-are-the-current-patient-fees-and-charges"
         },
         {
-          "n": 7,
+          "n": 6,
           "text": "Mirena (levonorgestrel 52 mg) intrauterine device, Australian Product Information, sections 4.4 Special warnings and precautions and 4.8 Adverse effects (ovarian cysts) (date of revision 7 June 2024). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 18 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/mirena?bid=c988e464-f75c-4004-8ca2-a53300fda70c"
+        },
+        {
+          "n": 7,
+          "text": "AusPATH (Australian Professional Association for Trans Health). Australian Standards of Care for Informed Consent Gender-Affirming Hormone Therapy, version 2 (2026; the document's footer reads \"AusPATH SOC 2025\"). First published 1 December 2025; this PDF is dated 30 April 2026. Accessed 29 November 2026.",
+          "url": "https://auspath.org.au/wp-content/uploads/2026/05/Standards_of_Care_Digital_Final_30_April_2026.pdf"
         }
       ]
     },
@@ -3711,7 +3749,7 @@
             "Inserted with the applicator provided [2]",
             "Ongoing use, for as long as symptoms need it [1][3]"
           ],
-          "note": "This does not need to be timed around your testosterone dose, and it is not expected to change your testosterone level or the changes from your testosterone — ask your prescriber directly if you're worried about this."
+          "note": "Vagifem Low works locally in the vagina, and the leaflet says the amount absorbed into the blood is low [2]. Ask your prescriber if you are worried about how it fits with your testosterone."
         },
         {
           "h": "Doses used in Australia",
@@ -3780,7 +3818,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA has not published a shortage notice specific to Vagifem Low. This is a separate product from the estradiol patches affected by Australia's long-running HRT patch shortage, so that shortage doesn't directly apply here — but check with your pharmacist if you're having trouble filling a script [7]."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record. This is a separate product from the estradiol patches affected by Australia's long-running HRT patch shortage, so that shortage doesn't directly apply here — but check with your pharmacist if you're having trouble filling a script [7]."
           ]
         },
         {
@@ -3903,7 +3941,7 @@
           "list": [
             "One 1 mg tablet daily, with or without food [2]",
             "At least three months before results are likely to be noticeable [2]",
-            "Ongoing use is needed to keep any benefit — stopping usually reverses the effect over months"
+            "Ongoing use is needed to keep any benefit. In studies, hair gained was lost again within 12 months of stopping [6]"
           ],
           "note": "Anyone who is or might be pregnant must not handle crushed or broken tablets. Finasteride absorbed through the skin this way can affect a male fetus (unborn baby). Whole, uncrushed tablets are not a risk to handle normally [2]."
         },
@@ -3974,7 +4012,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "Several brands of 1 mg finasteride are registered in Australia [4]. This generally means good availability, even if one particular brand is temporarily out of stock [4]. Ask your pharmacist about a generic alternative rather than assuming a shortage [4]."
+            "Several brands of 1 mg finasteride are registered in Australia [4]. So if one brand is short, another brand may still be available [4]. The supply line at the top of this page and [Supply today](#/supply) show the current shortage record. If your brand is short, ask your pharmacist about another brand [4]."
           ]
         },
         {
@@ -4023,6 +4061,11 @@
           "n": 5,
           "text": "APO-Finasteride 1 (finasteride 1 mg) tablets, Australian Product Information, section 4.8 Adverse effects (breast cancer; post-marketing reports) (date of revision 30 March 2026). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 18 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/apo-finasteride-1?bid=3c12bcb0-fc65-4757-b054-a53300fd93dd"
+        },
+        {
+          "n": 6,
+          "text": "Finasteride GH 1 (finasteride 1 mg) tablets, Australian Product Information, section 5.1 Pharmacodynamic properties (change from finasteride to placebo). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 29 November 2026.",
+          "url": "https://www.safetyandquality.gov.au/medicine-finder/finasteride-gh-1?bid=74117bca-9ca3-464f-91b1-a6590080d748"
         }
       ]
     },
@@ -4046,7 +4089,7 @@
           "h": "What it is",
           "body": [
             "Minoxidil widens blood vessels in the scalp and appears to extend the growth phase of hair follicles, though exactly how it works isn't fully settled. Unlike finasteride, it doesn't act on testosterone or DHT directly [2].",
-            "Australia's 2026 standards of care list \"topical and oral minoxidil\" among the \"non-hormonal treatment options\" for hair loss, alongside things like low-level laser therapy and platelet-rich plasma, for people on either testosterone-based or estradiol-based hormone therapy [1]. This page covers the topical form, which has a standard Australian consumer leaflet; oral minoxidil for hair loss is a low, off-label dose of a tablet otherwise used for blood pressure, usually compounded rather than sold as a standard product, and isn't covered here in the same detail.",
+            "Australia's 2026 standards of care list \"topical and oral minoxidil\" among the \"non-hormonal treatment options\" for hair loss, alongside things like low-level laser therapy and platelet-rich plasma, for people on either testosterone-based or estradiol-based hormone therapy [1]. This page covers the topical form, which has a standard Australian consumer leaflet; oral minoxidil is not covered here.",
             "It is bought over the counter at a pharmacy rather than needing a prescription."
           ]
         },
@@ -4123,13 +4166,13 @@
         {
           "h": "Cost and PBS",
           "body": [
-            "Topical minoxidil is a pharmacy medicine, not a prescription item, and is not PBS-subsidised — you pay the pharmacy's own price, which varies by brand and strength."
+            "Topical minoxidil is a pharmacy medicine (Schedule 2), so you can buy it at a pharmacy without a prescription [5]. It is not listed on the PBS, so you pay the pharmacy's own price [5]."
           ]
         },
         {
           "h": "Supply in Australia",
           "body": [
-            "As an over-the-counter pharmacy product with several brands and strengths on Australian shelves, minoxidil is generally easy to source, and the TGA has not published a shortage notice for it [3]."
+            "As an over-the-counter pharmacy product with several brands and strengths on Australian shelves, minoxidil is generally easy to source. The TGA (Australia's medicines regulator) has a shortage database [3]. The supply line at the top of this page and [Supply today](#/supply) show the current record."
           ]
         },
         {
@@ -4173,6 +4216,11 @@
           "n": 4,
           "text": "Regaine (minoxidil) solutions and foams, Australian Product Information, sections 4.3 Contraindications, 4.6 and 6.4 Storage (date of revision 30 June 2025). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 17 October 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/regaine?bid=65b07d7b-2116-4a13-b2aa-a53300fd7655"
+        },
+        {
+          "n": 5,
+          "text": "healthdirect Australia. Regaine Men's Extra Strength (minoxidil): Do I need a prescription? and Is this medicine subsidised? (PBS data last updated 4 November 2026). Accessed 29 November 2026.",
+          "url": "https://www.healthdirect.gov.au/medicines/brand/snomed/45451000168101/regaine-mens-extra-strength"
         }
       ]
     },
@@ -4199,7 +4247,7 @@
             "Both are registered in Australia for menopausal hormone therapy in someone who still has a uterus (womb). The progestogen's job in that setting is to stop the uterine lining (endometrium) building up unopposed under oestrogen, which over years can lead to overgrowth of the lining (endometrial hyperplasia) or cancer. An oestrogen-only patch like Estradot doesn't carry that particular risk for someone without a uterus, which is most people using a patch for estradiol-based hormone therapy [2][3].",
             "The product information says combined hormone therapy like Estalis should not be used after a hysterectomy (an operation to remove the womb): the progestogen is not needed, and it may increase the risk of breast cancer [8].",
             "That's the key thing to know if you've been given this rather than a plain oestrogen patch: it is doing a job — protecting a uterus — that most people on estradiol-based hormone therapy don't need done. The Australian position statement on the hormonal management of transgender and gender diverse adults is direct about the progestogen component itself: \"despite anecdotal reports that progestins increase breast growth, no data support their use.\" It lists thrombosis (blood clots), bloating, nausea and weight gain as added risks and concludes that progestins \"are not recommended\" in estradiol-based therapy [1]. Australia's 2026 standards of care add that progestogens are no longer standard practice in estradiol-based hormone therapy and that, if one is used, micronised progesterone is generally preferred over synthetic progestins such as the one in this product [7].",
-            "None of that means the patch was prescribed in error. There are a few genuine reasons someone might end up on a combined patch instead of a plain oestrogen one. During the long-running shortage of oestrogen-only patches (Estradot and Estraderm MX), some pharmacists and prescribers used a combined patch as one of the few transdermal oestrogen options actually on the shelf, accepting the extra progestogen as a trade-off for staying on a patch rather than switching to tablets or gel. Some prescribers who are more used to writing for menopausal hormone therapy may reach for a familiar combined product out of habit, without separately weighing whether the progestogen is doing anything for that particular patient. And a small number of people — for instance some intersex or non-binary people who do have a uterus — may genuinely need the endometrial protection this product provides [1][2][3]. Worth raising with whoever prescribed it, rather than assuming either that it's wrong or that it's necessary.",
+            "None of that means the patch was prescribed in error. A small number of people — for instance some intersex or non-binary people who do have a uterus — may genuinely need the endometrial protection this product provides [1][2][3]. It is worth raising with whoever prescribed it, rather than assuming that it is wrong or that it is necessary.",
             "Two versions exist. Estalis Continuous delivers the same combined dose of both hormones every day, with no scheduled bleed. Estalis Sequi delivers oestrogen alone for the first two weeks of each four-week cycle, then adds the progestogen for the second two weeks — a pattern designed to produce a monthly withdrawal bleed, the way a natural cycle does [2][3]."
           ],
           "list": [
@@ -4287,8 +4335,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "The TGA's page on the transdermal HRT patch shortages lists all four Estalis products — Continuous 50/140, Continuous 50/250, Sequi 50/140 and Sequi 50/250 — as resolved, with no current shortage recorded [6].",
-            "That's a change since April 2025, when Estalis Continuous had been reported as limited and an overseas alternative was PBS-listed under a special arrangement. Worth double-checking with your pharmacy if your last experience of this product was during that period.",
+            "The TGA's page on the transdermal HRT patch shortages records past shortages of all four Estalis products — Continuous 50/140, Continuous 50/250, Sequi 50/140 and Sequi 50/250 — as resolved [6]. The supply line at the top of this page and [Supply today](#/supply) show the current record.",
             "The separate Serious Scarcity Substitution Instrument that lets a pharmacist substitute between oestrogen-only patch brands (Estradot and Estraderm MX) does not cover this combined product — it applies only to oestrogen-only transdermal patches, not to anything containing norethisterone acetate [6]."
           ]
         },
@@ -4296,7 +4343,7 @@
           "h": "Questions worth asking",
           "list": [
             "If I do not have a uterus, do I need the progestogen in this product?",
-            "Now that the oestrogen-only patch shortage has eased, could I move back to a plain oestrogen patch, and if not, why not?",
+            "When oestrogen-only patches are easier to get again, could I move back to a plain oestrogen patch, and if not, why not?",
             "What bleeding pattern should I expect on this product, and when should I be concerned about it?",
             "Are you tracking my oestradiol and testosterone levels the way you would on a plain oestrogen patch?",
             "Is the strength I'm on (50/140 vs 50/250) the right one for what I'm actually being treated for?"
@@ -4471,7 +4518,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "No current TGA shortage notice was found for either Kliogest or Kliovance at the time of writing. Check the TGA's shortage database directly, or with your pharmacy, before assuming continued supply [5]."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record. You can also check the TGA's shortage database directly, or ask your pharmacy, before assuming continued supply [5]."
           ]
         },
         {
@@ -4632,7 +4679,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "No current TGA shortage notice was found for Trisequens at the time of writing. Check the TGA's shortage database directly, or with your pharmacy, before assuming continued supply [4]."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record. You can also check the TGA's shortage database directly, or ask your pharmacy, before assuming continued supply [4]."
           ]
         },
         {
@@ -4788,7 +4835,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "No current TGA shortage notice was found for Femoston 1/10, 2/10 or Femoston-Conti at the time of writing. Check the TGA's shortage database directly, or with your pharmacy, before assuming continued supply [6]."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current TGA shortage record. You can also check the TGA's shortage database directly, or ask your pharmacy, before assuming continued supply [6]."
           ]
         },
         {
@@ -4969,7 +5016,7 @@
         {
           "h": "Supply in Australia",
           "body": [
-            "No TGA (Australia's medicines regulator) shortage notice was found for Angeliq when the shortage database was checked on 20 November 2026. Check the TGA's shortage database directly, or with your pharmacy, before assuming continued supply [4]."
+            "The supply line at the top of this page and [Supply today](#/supply) show the current record from the shortage database of the TGA (Australia's medicines regulator). You can also check the TGA's shortage database directly, or ask your pharmacy, before assuming continued supply [4]."
           ]
         },
         {

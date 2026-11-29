@@ -1185,7 +1185,7 @@
   @media (min-width:1100px){
     .view.on:has(>.side),.view.on:has(>.onthis){grid-template-columns:var(--x-side,250px) minmax(0,1fr)!important;column-gap:clamp(40px,5vw,72px)!important;}
     /* medicine pages: the side column is reserved from first paint, before the page script adds its contents (desktop CLS, 10 Nov 2026) */
-    /* 11 Nov 2026: every page type that gets a side column reserves it from first paint (was medicine pages only); also stops the intro text being re-measured as a late paint */ :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-supply,#v-trans,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{display:grid;grid-template-columns:var(--x-side,250px) minmax(0,1fr)!important;column-gap:clamp(40px,5vw,72px)!important;align-items:start;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-supply,#v-trans,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>*{grid-column:2;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-supply,#v-trans,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side,:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-supply,#v-trans,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.onthis{grid-column:1;}
+    /* 11 Nov 2026: every page type that gets a side column reserves it from first paint (was medicine pages only); also stops the intro text being re-measured as a late paint */ :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-supply,#v-trans,#v-using).view.on{display:grid;grid-template-columns:var(--x-side,250px) minmax(0,1fr)!important;column-gap:clamp(40px,5vw,72px)!important;align-items:start;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-supply,#v-trans,#v-using).view.on>*{grid-column:2;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-supply,#v-trans,#v-using).view.on>.side,:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-supply,#v-trans,#v-using).view.on>.onthis{grid-column:1;}
     .view.on>.side{top:calc(var(--x-hh) + 20px)!important;max-height:calc(100vh - var(--x-hh) - 36px)!important;margin-top:24px;padding-bottom:16px!important;}
     .side .onthis ol{border-left:2px solid var(--x-line);}
     .side .onthis a{padding:5px 0 5px 14px!important;margin-left:-2px;border-left:2px solid transparent;font-size:14px!important;}
@@ -1471,7 +1471,23 @@
   .gf-sl li::before{content:counter(gs);width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;box-sizing:border-box;border:2px solid var(--g-brand);
     color:var(--g-brand);font-weight:800;font-size:calc(13px * var(--fs,1));line-height:1;margin-top:.1em}
   body:not(.dys) .gf-sl li::before{font-family:var(--x-fh)}
-  .gf-sl .gf-ic{width:2.6em;height:2.6em;display:block} .gf-sl .gf-ic svg{width:100%;height:100%;display:block}
+  .gf-sl .gf-ic,.lpics .gf-ic{width:2.6em;height:2.6em;display:block} .gf-sl .gf-ic svg,.lpics .gf-ic svg{width:100%;height:100%;display:block}
+  /* v21 look B: a small step picture beside each item of a How-to-use list (content "listpics") */
+  .block ul.lpics{list-style:none;padding:0;margin-left:0} .block ul.lpics>li{display:grid;grid-template-columns:3em minmax(0,1fr);gap:14px;align-items:center;margin:0;padding:9px 0;border-bottom:1px solid var(--line)}
+  .block ul.lpics>li:last-child{border-bottom:0} .lpics .gf-ic{width:3em;height:3em} .lpics .gf-ic svg{overflow:visible}
+  /* v21 look A: "stages" timeline, boxes in time order joined by arrows, a bar underneath; stacks on a phone or big text */
+  .gf-lane+.gf-lane{margin-top:18px} .gf-ln{font-weight:700;margin-bottom:8px!important} body:not(.dys) .gf-ln{font-family:var(--x-fh)}
+  html figure.gf .gf-stg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  html figure.gf .gf-stg>li{position:relative;margin:0;padding:10px 12px;border:1.5px solid var(--g-brand);border-radius:10px;background:var(--g-surf)}
+  .gf-stg>li+li::before{content:"\2192";position:absolute;left:-19px;top:50%;transform:translateY(-50%);color:var(--g-brand);font-weight:800;font-size:1.25em;line-height:1}
+  .gf-when{font-weight:700;color:var(--g-brand);font-size:calc(14px * var(--fs,1));margin-bottom:4px!important}
+  html figure.gf .gf-sti{list-style:none;margin:0;padding:0} html figure.gf .gf-sti li{margin:0 0 2px}
+  html figure.gf .gf-kb{max-width:none;margin-top:10px!important;border-radius:999px;background:linear-gradient(90deg,var(--g-brand-s),var(--g-brand) 60%);text-align:right;padding:3px 4px;line-height:1.3}
+  .gf-kb span{display:inline-block;background:var(--g-brand);color:var(--g-on);font-weight:700;font-size:calc(14px * var(--fs,1));border-radius:999px;padding:2px 10px}
+  html.hc .gf-kb{background:var(--g-brand)}
+  @media print{html figure.gf .gf-kb{background:none;border:1.5px solid var(--g-brand)} .gf-kb span{background:none;color:var(--g-brand)}}
+  @container (max-width:520px){html figure.gf .gf-stg{grid-template-columns:1fr;gap:20px} .gf-stg>li+li::before{content:"\2193";left:50%;top:-19px;transform:translateX(-50%)}}
+  html:is(.ts150,.ts175) figure.gf .gf-stg{grid-template-columns:1fr;gap:20px} html:is(.ts150,.ts175) .gf-stg>li+li::before{content:"\2193";left:50%;top:-19px;transform:translateX(-50%)}
   .gf-sl li.gf-warn{border:2px solid var(--g-warn);border-radius:12px;padding:10px 10px}
   .gf-warnw{color:var(--g-warn)}
   @container (max-width:380px){html figure.gf .gf-sl li{grid-template-columns:2.1em minmax(0,1fr)} .gf-sl .gf-ic{display:none}}
@@ -1832,11 +1848,11 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   .logo svg{width:calc(42px * var(--fzd))!important;height:calc(42px * var(--fzd))!important;} .logo-t{font-size:calc(22px * var(--fzd))!important;} .logo-s{font-size:calc(12px * var(--fzd));max-width:calc(162px * var(--fzd));}
   .ng-btn,.x-q{font-size:calc(15px * var(--fzd))!important;} .bar-r .a11y-btn,.bar-r .x-help,.bar-r .top-btn,.bar-r .navbtn,.bar-r .hsb input{font-size:calc(14.5px * var(--fzd))!important;} .bar .bar-r>.hsb{flex:1 1 auto!important;margin-inline:auto;max-width:calc(760px * var(--fzd))!important;} .bar-r:not(:has(>#navbtn))>*{visibility:hidden;}   /* search box fills the room between the logo and the buttons; a half-arrived header is not painted (no sideways jump) */
   /* side column pages: wider gap; figures keep their size relative to the text */
-  .view.on:has(>.side),.view.on:has(>.onthis),:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-supply,#v-trans,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{column-gap:clamp(52px,4.2vw,150px)!important;}
+  .view.on:has(>.side),.view.on:has(>.onthis),:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-allies,#v-ally-guide,#v-clinician-guide,#v-clinicians,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-supply,#v-trans,#v-using).view.on{column-gap:clamp(52px,4.2vw,150px)!important;}
   figure.gf{max-width:calc(680px * var(--fz));}
   /* three columns on reading pages: switched on by the --x3* values below; without them these rules change nothing */
-    :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side{display:var(--x3d,flex);}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side>*{grid-row:1/span 80;align-self:var(--x3as,auto);position:var(--x3p,static);top:calc(var(--x-hh) + 20px);max-height:var(--x3mh,none);overflow:var(--x3o,visible);overscroll-behavior:contain;margin-top:var(--x3mt,0)!important;}
+    :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side{display:var(--x3d,flex);}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side>*{grid-row:1/span 80;align-self:var(--x3as,auto);position:var(--x3p,static);top:calc(var(--x-hh) + 20px);max-height:var(--x3mh,none);overflow:var(--x3o,visible);overscroll-behavior:contain;margin-top:var(--x3mt,0)!important;}
   .view.on>.side>.onthis{grid-column:1;} .view.on>.side>.side-res{grid-column:3;margin-bottom:0;}
   /* home */
   .x-hero{grid-template-columns:minmax(0,1.3fr) minmax(0,.9fr);} .x-hero h1{font-size:clamp(76px,4.6vw,128px)!important;} .x-hero-a svg{max-width:min(100%,34em);}
@@ -1877,7 +1893,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
 /* ----- pass 2 (Ted, 15 Nov 2026: "little to no dead space") ----- */
 /* reading pages from 1100 px: the text column is the reading measure (36em); the side column(s) take all the rest; the menu is a card */
 @media screen and (min-width:1100px){
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{grid-template-columns:var(--x3c,minmax(0,15em) minmax(0,calc(var(--x-meas,38em) * var(--ts,var(--fs,1)))))!important;justify-content:center;column-gap:clamp(36px,3vw,64px)!important;}   /* laptop pass (Ted, 16 Nov 2026: "more of the body visible, navigation thinner"): side columns are fixed and slim, the text gets the measure, what is left is outer margin */
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on{grid-template-columns:var(--x3c,minmax(0,15em) minmax(0,calc(var(--x-meas,38em) * var(--ts,var(--fs,1)))))!important;justify-content:center;column-gap:clamp(36px,3vw,64px)!important;}   /* laptop pass (Ted, 16 Nov 2026: "more of the body visible, navigation thinner"): side columns are fixed and slim, the text gets the measure, what is left is outer margin */
   /* the menu is a card on every page that has one (pass 3: also Supply and the three hub pages, whose menu column had an empty strip) */
   #main .view.on>.onthis,#main .view.on>.side>.onthis{display:block;box-sizing:border-box;padding:16px 18px!important;margin-left:0;}
   #main .view.on>.onthis{margin-top:24px!important;} #main .view.on>.side>.onthis{margin-top:var(--x3mt,0px)!important;}
@@ -1890,21 +1906,21 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
 /* (pass 3: medicine pages get these two columns from first paint, before the script adds their menu, so the heading no longer re-wraps: CLS 0.014 at 1024 px) */
 /* reading pages at 900-1099 px: text on the left, the open contents list and Resources in a right column (was one column with an unused strip) */
 @media screen and (min-width:900px) and (max-width:1099px){
-  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on:has(.onthis),#v-med.view.on){display:grid;grid-template-columns:minmax(0,calc(var(--x-meas,38em) * var(--fs,1))) minmax(11em,15em);justify-content:center;column-gap:clamp(28px,3.4vw,40px);align-items:start;}
-  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on:has(.onthis),#v-med.view.on)>*{grid-column:1;min-width:0;} :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on:has(.onthis),#v-med.view.on)::before{grid-column:1;}
-  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on:has(.onthis),#v-med.view.on)>:is(.side,.onthis){grid-column:2;grid-row:1/span 80;position:sticky;top:calc(var(--x-hh,70px) + 16px);max-height:calc(100vh - var(--x-hh,70px) - 32px);overflow:auto;overscroll-behavior:contain;margin:24px 0 0!important;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side{display:flex;flex-direction:column;gap:14px;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.onthis,:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side>.onthis{display:block;box-sizing:border-box;padding:14px 16px!important;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side>.onthis{margin:0!important;}
-  html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.onthis,html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side>.onthis{background:var(--x-surface);border:1px solid var(--x-line);border-radius:var(--x-r);}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .onthis ol{display:block!important;padding-bottom:0!important;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .onthis .x-ot{display:none;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .onthis .x-otl{display:inline;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .onthis h2{margin:0 0 10px!important;padding:0!important;line-height:1!important;}
-  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on:has(.onthis),#v-med.view.on) .side-res{display:block;}
+  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on:has(.onthis),#v-med.view.on){display:grid;grid-template-columns:minmax(0,calc(var(--x-meas,38em) * var(--fs,1))) minmax(11em,15em);justify-content:center;column-gap:clamp(28px,3.4vw,40px);align-items:start;}
+  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on:has(.onthis),#v-med.view.on)>*{grid-column:1;min-width:0;} :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on:has(.onthis),#v-med.view.on)::before{grid-column:1;}
+  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on:has(.onthis),#v-med.view.on)>:is(.side,.onthis){grid-column:2;grid-row:1/span 80;position:sticky;top:calc(var(--x-hh,70px) + 16px);max-height:calc(100vh - var(--x-hh,70px) - 32px);overflow:auto;overscroll-behavior:contain;margin:24px 0 0!important;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side{display:flex;flex-direction:column;gap:14px;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.onthis,:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side>.onthis{display:block;box-sizing:border-box;padding:14px 16px!important;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side>.onthis{margin:0!important;}
+  html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.onthis,html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side>.onthis{background:var(--x-surface);border:1px solid var(--x-line);border-radius:var(--x-r);}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .onthis ol{display:block!important;padding-bottom:0!important;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .onthis .x-ot{display:none;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .onthis .x-otl{display:inline;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .onthis h2{margin:0 0 10px!important;padding:0!important;line-height:1!important;}
+  :is(:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on:has(.onthis),#v-med.view.on) .side-res{display:block;}
 }
 /* Resources: one card per link, as many per row as the column holds */
 @media screen and (min-width:900px){
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants) .side-res ul{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(11.5em,100%),1fr));gap:8px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants) .side-res li{margin:0!important;}
-  html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants) .side-res{background:none!important;border:0!important;padding:0 3px 3px 6px!important;}
-  html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants) .side-res li>a{background:var(--x-surface);border:1px solid var(--x-line);border-radius:12px;padding:.6em .8em .6em 2.1em!important;height:100%;box-sizing:border-box;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using) .side-res ul{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(11.5em,100%),1fr));gap:8px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using) .side-res li{margin:0!important;}
+  html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using) .side-res{background:none!important;border:0!important;padding:0 3px 3px 6px!important;}
+  html:not(.hc) :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using) .side-res li>a{background:var(--x-surface);border:1px solid var(--x-line);border-radius:12px;padding:.6em .8em .6em 2.1em!important;height:100%;box-sizing:border-box;}
 }
 /* single-column pages (What's changed, alerts, feedback, pharmacy reports, sightings): title on the left, content on the right */
 @media screen and (min-width:1400px){
@@ -1914,25 +1930,25 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   html:not(.ts125):not(.ts150):not(.ts175) :is(#v-alerts,#v-changes,#v-feedback,#v-pharmacy-reports,#v-sightings).view.on>.page-head{grid-column:1;grid-row:2/span 60;position:sticky;top:calc(var(--x-hh) + 20px);} html:not(.ts125):not(.ts150):not(.ts175) :is(#v-alerts,#v-changes,#v-feedback,#v-pharmacy-reports,#v-sightings).view.on>.backlink+.page-head{margin-top:2.6em!important;}
 }
 /* laptop pass: reading text on these pages runs to the wider measure (the screen-wide 36em cap stays everywhere else) */
-@media screen and (min-width:900px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants) :is(.block p,.block li,.block dd,.callout p,.sr p,figure.gf figcaption,.gf-long,.gf-note,.med-say,.med-bl li,.page-head .stamp,p.muted){max-width:var(--x-meas,38em);}}
+@media screen and (min-width:900px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using) :is(.block p,.block li,.block dd,.callout p,.sr p,figure.gf figcaption,.gf-long,.gf-note,.med-say,.med-bl li,.page-head .stamp,p.muted){max-width:var(--x-meas,38em);}}
 /* ----- laptop pass (Ted, 16 Nov 2026): a compact page head from 900 to 1919 px, so the text starts in the first screen ----- */
 @media screen and (min-width:900px) and (max-width:1919px){
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{--x3mt:10px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.side{margin-top:10px!important;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.x-crumb ol{padding-top:10px;}
-  html[data-routing="path"]:not(.ready) #main>:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on::before{height:calc(23.7px + 20.3px * var(--fs,1))!important;}   /* the space kept for the breadcrumb before the script draws it is 12 px shorter too (no layout shift) */
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.page-head{margin:8px 0 12px!important;gap:4px!important;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.page-head h1{font-size:calc((22px + 1.1vw) * var(--fsh,1))!important;line-height:1.08!important;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.page-head .lede{margin-top:2px!important;max-width:var(--x-meas,38em)!important;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.backlink{margin-bottom:4px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.upd-b{padding:7px 14px;margin-bottom:12px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.quick{margin-top:8px;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on{--x3mt:10px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.side{margin-top:10px!important;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.x-crumb ol{padding-top:10px;}
+  html[data-routing="path"]:not(.ready) #main>:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on::before{height:calc(23.7px + 20.3px * var(--fs,1))!important;}   /* the space kept for the breadcrumb before the script draws it is 12 px shorter too (no layout shift) */
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.page-head{margin:8px 0 12px!important;gap:4px!important;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.page-head h1{font-size:calc((22px + 1.1vw) * var(--fsh,1))!important;line-height:1.08!important;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.page-head .lede{margin-top:2px!important;max-width:var(--x-meas,38em)!important;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.backlink{margin-bottom:4px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.upd-b{padding:7px 14px;margin-bottom:12px;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.quick{margin-top:8px;}
 }
 /* ----- wide pass (Ted, 16 Nov 2026: "why is there still dead space on the edges of big screens? widen the body to fit"): from 1280 px the text column takes all the room left by the slim side columns ----- */
 @media screen and (min-width:1280px){
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{grid-template-columns:var(--x3c,minmax(0,17em) minmax(0,1fr))!important;justify-content:normal;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on{grid-template-columns:var(--x3c,minmax(0,17em) minmax(0,1fr))!important;justify-content:normal;}
   :is(#v-about,#v-accessibility,#v-disclaimer,#v-privacy).view.on{grid-template-columns:minmax(0,15em) minmax(0,1fr)!important;justify-content:normal;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.upd{max-width:none;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.page-head .lede{max-width:var(--x-meas,38em)!important;}   /* boxes, tables and figures use the full column; running text keeps its measure */
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants) figure.gf{max-width:calc(900px * var(--fz));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.upd{max-width:none;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.page-head .lede{max-width:var(--x-meas,38em)!important;}   /* boxes, tables and figures use the full column; running text keeps its measure */
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using) figure.gf{max-width:calc(900px * var(--fz));}
 }
 @media screen and (min-width:1600px){:root{--x-meas:41em;}}   /* up to about 90 letters a line on big screens (80 below 1600 px) */
-@media screen and (min-width:2240px){:root{--x-s1:14em;--x-s2:16.5em;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{font-size:min(calc(1em + (100vw - 2240px) * .0045),1.2em);}}   /* past 2240 px the side columns widen a little and reading text keeps growing gently (to 1.2x more at 3440 px) */
+@media screen and (min-width:2240px){:root{--x-s1:14em;--x-s2:16.5em;} :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on{font-size:min(calc(1em + (100vw - 2240px) * .0045),1.2em);}}   /* past 2240 px the side columns widen a little and reading text keeps growing gently (to 1.2x more at 3440 px) */
 /* ----- B and C (Ted, 16 Nov 2026: "B and C, but make sure any boxes or bubbles (like the updated bubble) are the same length as the text") ----- */
 /* very wide screens: reading text keeps growing with the screen (B) and lines run longer, up to about 110 letters (C); side columns keep their size. --x-gx scales the reading column's text, --x-gh its headings */
 @media screen and (min-width:2240px){:root{--x-meas:45em;}}   /* 45em: at 3440 px the longest lines (notes, /pharmacy) stay near 107 letters */
@@ -1947,23 +1963,23 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
 @media screen and (min-width:3168px){:root{--x-gx:1.2827;--x-gh:1.4811;}} @media screen and (min-width:3200px){:root{--x-gx:1.2844;--x-gh:1.4899;}} @media screen and (min-width:3232px){:root{--x-gx:1.2860;--x-gh:1.4987;}} @media screen and (min-width:3264px){:root{--x-gx:1.2876;--x-gh:1.5074;}}
 @media screen and (min-width:3296px){:root{--x-gx:1.2893;--x-gh:1.5162;}} @media screen and (min-width:3328px){:root{--x-gx:1.2908;--x-gh:1.5249;}} @media screen and (min-width:3360px){:root{--x-gx:1.2924;--x-gh:1.5337;}} @media screen and (min-width:3392px){:root{--x-gx:1.2940;--x-gh:1.5424;}}
 @media screen and (min-width:3424px){:root{--x-gx:1.2955;--x-gh:1.5512;}} @media screen and (min-width:3440px){:root{--x-gx:1.2963;--x-gh:1.5556;}}
-@media screen and (min-width:1920px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>:not(.side,.onthis,.x-crumb,.backlink){font-size:calc(1em * var(--x-gx,1));--fsh:calc((.2 + .8 * var(--fz)) * var(--tsh,1) * var(--x-gh,1));}}
+@media screen and (min-width:1920px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>:not(.side,.onthis,.x-crumb,.backlink){font-size:calc(1em * var(--x-gx,1));--fsh:calc((.2 + .8 * var(--fz)) * var(--tsh,1) * var(--x-gh,1));}}
 /* boxes, bubbles, download cards, card grids and tables are exactly as wide as the paragraph text (--x-tw, worked out once at the page's text size); plain small-print lines keep their own measure */
 @property --x-tw{syntax:'<length>';inherits:true;initial-value:0px;}
 @media screen and (min-width:900px){
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on{--x-tw:calc(var(--x-meas,38em) * var(--x-gx,1));}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>:not(.side,.onthis,.x-crumb,.backlink,.page-head,.block,p:not(.quick)),:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.block>:not(figure.gf,p:not(.note)){max-width:min(100%,var(--x-tw))!important;box-sizing:border-box;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on{--x-tw:calc(var(--x-meas,38em) * var(--x-gx,1));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>:not(.side,.onthis,.x-crumb,.backlink,.page-head,.block,p:not(.quick)),:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.block>:not(figure.gf,p:not(.note)){max-width:min(100%,var(--x-tw))!important;box-sizing:border-box;}
 }
 /* figures (Ted, 16 Nov 2026: "grow the diagrams"): the card is exactly the text width; drawings and their labels grow with the text (--fs takes the B factor), never smaller than before and drawings at most about 65% of the screen height */
 @media screen and (min-width:900px){
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on>.block>figure.gf{max-width:min(100%,var(--x-tw))!important;}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .block figure.gf :is(.gf-bod,.gf-v2 .gf-sides){max-width:max(420px,min(calc(420px * var(--fs,1)),60vh));}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .block figure.gf :is(.gf-v1 .gf-bod,.gf-v1 .gf-sides){max-width:max(230px,min(calc(230px * var(--fs,1)),28vh));}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .block figure.gf .gf-hip{max-width:max(340px,min(calc(340px * var(--fs,1)),60vh));}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .block figure.gf .gf-lay{max-width:max(520px,min(calc(520px * var(--fs,1)),90vh));}
-  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .block figure.gf .gf-cv{height:clamp(150px,33cqi,calc(230px * var(--fs,1)));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.block>figure.gf{max-width:min(100%,var(--x-tw))!important;}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .block figure.gf :is(.gf-bod,.gf-v2 .gf-sides){max-width:max(420px,min(calc(420px * var(--fs,1)),60vh));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .block figure.gf :is(.gf-v1 .gf-bod,.gf-v1 .gf-sides){max-width:max(230px,min(calc(230px * var(--fs,1)),28vh));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .block figure.gf .gf-hip{max-width:max(340px,min(calc(340px * var(--fs,1)),60vh));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .block figure.gf .gf-lay{max-width:max(520px,min(calc(520px * var(--fs,1)),90vh));}
+  :is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .block figure.gf .gf-cv{height:clamp(150px,33cqi,calc(230px * var(--fs,1)));}
 }
-@media screen and (min-width:1920px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-using,#v-using-patches,#v-using-gel,#v-using-clinic-injection,#v-using-injecting-at-home,#v-using-tablets-and-implants).view.on .block figure.gf{--fs:calc(var(--fz,1) * var(--ts,1) * var(--x-gh,1));}}
+@media screen and (min-width:1920px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on .block figure.gf{--fs:calc(var(--fz,1) * var(--ts,1) * var(--x-gh,1));}}
 #prStatus{min-height:1.65em;}
 @media screen and (min-width:900px){.bar-r:not(:has(>#navbtn))>*{visibility:hidden;}}   /* the "Loading reports" line keeps its room, so the form below does not move when it fills in */
 @media screen and (min-width:1500px){#v-home>.callout{max-width:none;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 48px;} #v-home>.callout>:is(h2,p){margin:0;}}   /* the prescriber box runs the full width like the bands above it */
@@ -2158,7 +2174,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
             <input id="siteq" name="q" type="search" placeholder="Try “patches”, “Reandron” or “Safety Net”" autocomplete="off">
             <button type="submit">Search</button>
           </form>
-          <p class="hs-pop">Popular: <a href="#/search?q=patches">patches</a> <a href="#/search?q=Reandron">Reandron</a> <a href="#/search?q=safety%20net">Safety Net</a> <a href="#/search?q=60-day">60-day scripts</a></p>
+          <p class="hs-pop">Popular: <a href="#/search?q=patches">patches</a> <a href="#/search?q=testosterone%20injection">testosterone injection</a> <a href="#/search?q=safety%20net">Safety Net</a> <a href="#/search?q=60-day">60-day scripts</a></p>
           <p class="x-ctas"><a href="#/medicines" data-link>Browse medicines A&ndash;Z &rarr;</a><a href="#/supply" data-link class="x-cta-sup">Check supply today</a></p>
         </div>
       </div>
@@ -2196,6 +2212,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     </div>
 
     <ul class="plain" id="affected" aria-live="polite"></ul>
+    <div class="clear-box" id="soonBox" hidden><h2 class="h3">Expected soon</h2><ul id="soon"></ul></div>
     <div class="clear-box" id="clearBox"><h2 class="h3">No supply problems reported</h2><ul id="clear"></ul></div>
 
     <div class="sight" id="prPanel">
@@ -2238,7 +2255,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     <div class="callout" style="margin-top:30px;">
       <h2 class="h3" id="sup-affected" tabindex="-1">If your medicine is affected</h2>
       <ol style="margin:.5em 0 0;padding-left:1.4em;line-height:1.55">
-        <li><strong>Ask your pharmacist.</strong> They can check other suppliers, order it in, and for the estradiol patches can often supply an approved alternative without a new prescription. Fill your script a few days early, rather than on the last day.</li>
+        <li><strong>Ask your pharmacist.</strong> They can check other suppliers and order it in. For estradiol patches, a <a href="https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages/medicine-shortage-alerts/substitution-approval-extended-hrt-patch-shortages" target="_blank" rel="noopener">TGA substitution rule</a> lets them supply another brand or strength without a new prescription, if appropriate, while the rule is in force. Fill your script a few days early, rather than on the last day.</li>
         <li><strong>Ring other pharmacies before you travel.</strong> Sightings of stock on this page are unverified, so call first.</li>
         <li><strong>Talk to your prescriber if there is no alternative.</strong> Do not stop your medicine or change your dose without asking your pharmacist or prescriber first.</li>
         <li><strong>Set up your own alerts.</strong> Get an alert when a medicine goes short: <a href="#/alerts" data-link>Shortage alerts (feed)</a></li>
@@ -2252,11 +2269,6 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   <div class="view" id="v-related-care"></div>
   <div class="view" id="v-add-on-therapies"></div>
   <div class="view" id="v-using"></div>
-  <div class="view" id="v-using-patches"></div>
-  <div class="view" id="v-using-gel"></div>
-  <div class="view" id="v-using-clinic-injection"></div>
-  <div class="view" id="v-using-injecting-at-home"></div>
-  <div class="view" id="v-using-tablets-and-implants"></div>
   <div class="view" id="v-pharmacy"></div>
   <div class="view" id="v-costs"></div>
   <div class="view" id="v-easy"></div>
@@ -2278,6 +2290,10 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   <div class="view" id="v-terminology"></div>
   <div class="view" id="v-where-to-start"></div>
   <div class="view" id="v-diy-hormones"></div>
+  <div class="view" id="v-health-checks"></div>
+  <div class="view" id="v-travel"></div>
+  <div class="view" id="v-low-dose"></div>
+  <div class="view" id="v-stopping"></div>
   <div class="view" id="v-search">
     <div class="page-head"><p class="kicker">Search</p><h1 tabindex="-1">Search this site</h1><p class="lede" id="srLede">Every page, guide and medicine, searched in your browser. Nothing is sent anywhere.</p></div>
     <form class="srch" id="srForm" role="search" action="#/search"><label class="sr-only" for="srq">Search this site</label><input id="srq" name="q" type="search" autocomplete="off" placeholder="e.g. Safety Net, patches, Reandron"><button type="submit">Search</button></form>
@@ -2359,14 +2375,19 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         <ul role="list">
           <li><a href="#/trans" data-link>Start here</a></li>
           <li><a href="#/where-to-start" data-link>Where to start with hormones</a></li>
+          <li><a href="#/low-dose" data-link>Low-dose and non-binary goals</a></li>
           <li><a href="#/medicines" data-link>Medicines A&ndash;Z</a></li>
           <li><a href="#/doses" data-link>Doses and formulations</a></li>
           <li><a href="#/costs" data-link>Costs and the PBS</a></li>
           <li><a href="#/pharmacy" data-link>Working with your pharmacy</a></li>
+          <li><a href="#/travel" data-link>Travelling with hormones</a></li>
           <li><a href="#/using" data-link>How to use your medicine</a></li>
           <li><a href="#/monitoring" data-link>Blood tests</a></li>
-          <li><a href="#/add-on-therapies" data-link>Add-on therapies</a></li>
+          <li><a href="#/health-checks" data-link>Health checks and screening</a></li>
+          <li><a href="#/diy-hormones" data-link>Harm reduction for DIY hormones</a></li>
+          <li><a href="#/stopping" data-link>Stopping or pausing hormones</a></li>
           <li><a href="#/related-care" data-link>Fertility, PrEP and surgery</a></li>
+          <li><a href="#/add-on-therapies" data-link>Add-on therapies</a></li>
           <li><a href="#/easy" data-link>Easy Read guides</a></li>
           <li><a href="#/downloads" data-link>Guides to print</a></li>
         </ul>
@@ -2395,6 +2416,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
           <li><a href="#/clinicians" data-link>Start here</a></li>
           <li><a href="#/starting-hormones" data-link>Starting hormones: a GP guide</a></li>
           <li><a href="#/clinician-guide" data-link>Clinician reference</a></li>
+          <li><a href="#/med/testosterone-undecanoate#injection-training" data-link>Injection training package</a></li>
+          <li><a href="#/clinician-guide#monitoring-schedule" data-link>Monitoring schedule</a></li>
         </ul>
       </div>
       <div>
@@ -2626,7 +2649,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         (nosub.length?' Listed but not marked as substitutable: '+esc(nosub.join(', '))+'.':'')+'</li>';
     }).join('');
     return '<div class="prem"><p class="prem-h">On the PBS Schedule, extracted '+esc(PREMIUMS.checkedAt)+'</p><ul>'+lis+'</ul>'+
-      pbsSrc('the items, listings, prices and brands above.',PREMIUMS.checkedAt)+
+      pbsSrc('the items, listings, prices and brands above, and the item numbers, listings and restriction wording quoted in this section.',PREMIUMS.checkedAt)+
       '<p class="muted small" style="margin:8px 0 0"><b>GAMSA\u2019s explanation:</b> '+(ex.length?ex.join(' ')+' ':'')+'\u201cMarked as substitutable\u201d means the PBS marks these brands as equivalent, so a pharmacist can give you any of them unless your prescriber has written that substitution is not permitted.</p></div>';
   }
   function niceDate(s){ var m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||""); if(!m) return s||""; return (+m[3])+" "+["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2]-1]+" "+m[1]; }
@@ -2662,18 +2685,21 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         newSection(); if(s.idx!=null) i=s.idx;   /* v19.9 using split: the /using hub keeps its sections' old ids */
         return '<section class="block" id="sec-'+v+'-'+i+'" tabindex="-1">'+(ANCH[v+"-"+i]?'<span id="'+ANCH[v+"-"+i]+'"></span>':'')+'<h2>'+esc(s.h)+'</h2>'+
           (s.premiums ? premiumList() : '')+
+          (s.tool?'<div class="tool" id="tool-'+s.tool+'"></div>':'')+
           (s.body||[]).map(function(p){return pbsP(p,C);}).join("")+
           (s.tiles?'<div class="tiles hub x-uc" style="--tc:2">'+s.tiles.map(function(t){ return '<a class="tile" href="'+esc(t.h)+'"><span class="t">'+esc(t.t)+'</span><span class="d">'+esc(t.d)+'</span></a>'; }).join("")+'</div>':'')+
           (s.downloads?dlCards(s.downloads):'')+
+          (s.fig&&s.figTop?gfHTML(s.fig,v,C(s.fig.cap)):'')+   /* v21: figTop puts the figure above the section's list */
           (s.listh&&s.list&&s.list.length?'<h3>'+esc(s.listh)+'</h3>':'')+
-          (s.list&&s.list.length?'<ul>'+s.list.map(function(li){return '<li>'+C(li)+'</li>';}).join("")+'</ul>':'')+
+          (s.list&&s.list.length?(s.listpics?'<ul class="lpics">'+s.list.map(function(li,j){return '<li><span class="gf gf-ic">'+s.listpics[j]+'</span><span>'+C(li)+'</span></li>';}).join("")+'</ul>':   /* v21 look B: a small picture beside each step */
+            '<ul>'+s.list.map(function(li){return '<li>'+C(li)+'</li>';}).join("")+'</ul>'):'')+
           (s.after||[]).map(function(p){return pbsP(p,C);}).join("")+
           (s.table?'<div class="tblwrap'+(s.table.stack?' stk':'')+'" role="region" tabindex="0" aria-label="'+esc((s.nav||s.h||"Table")+(s.table.stack?" (table)":" (table, scrolls sideways on small screens)"))+'"><table class="tbl'+(s.table.stack?' stk':'')+'"><thead><tr>'+s.table.head.map(function(h){return '<th scope="col">'+esc(h)+'</th>';}).join("")+'</tr></thead><tbody>'+
             s.table.rows.map(function(r){return '<tr>'+r.map(function(cell,j){return (j?'<td'+(s.table.stack?' data-label="'+esc(s.table.head[j])+'"':'')+'>':'<th scope="row">')+C(cell)+(j?'</td>':'</th>');}).join("")+'</tr>';}).join("")+'</tbody></table></div>':'')+
           (s.read?'<div class="rd"><h3>Reading your results</h3>'+(s.read.points.length?'<ul>'+s.read.points.map(function(li){return '<li>'+C(li)+'</li>';}).join("")+'</ul>':'')+
             (s.read.wrong.length?'<p class="rd-h">'+esc(s.read.listh)+'</p><ul>'+s.read.wrong.map(function(li){return '<li>'+C(li)+'</li>';}).join("")+'</ul>':'')+'</div>':'')+
           (s.clin?'<details class="clin"><summary>For clinicians: detail and sources</summary><ul>'+s.clin.map(function(x){return '<li><b>'+esc(x.t)+':</b> '+C(x.x)+'</li>';}).join("")+'</ul></details>':'')+
-          (s.fig?gfHTML(s.fig,v,C(s.fig.cap)):'')+
+          (s.fig&&!s.figTop?gfHTML(s.fig,v,C(s.fig.cap)):'')+
           (s.note?'<p class="note">'+C(s.note)+'</p>':'')+
         '</section>';
       }).join("")+
@@ -2687,7 +2713,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         }).join("")+
       '</ol></div>'+
       /* v19.7 (Ted's pick B4): guide and clinician pages end with the same line as medicine pages; the date is the one "reviewed" field in content/medicines.json */
-      (/^(doses|monitoring|related-care|add-on-therapies|using(-[a-z-]+)?|pharmacy|costs|clinician-guide|ally-guide|parents|starting-hormones)$/.test(v)?'<p class="reviewed">Written and reviewed by Theodore South, BPharm (Hons), registered pharmacist. Last reviewed {{REVIEWED}}.</p>':'');
+      (CONTENT.reviewlines&&CONTENT.reviewlines[v]?'<p class="reviewed">'+esc(CONTENT.reviewlines[v])+'</p>':'');
   }
   /* the long guides are built the first time they are opened, not at start-up,
      which keeps the first paint quick on slow phones */
@@ -2893,7 +2919,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     if(!PATHMODE){ st.textContent="Reports load on the hosted site."; return; }
     prFetch(function(list){
       if(list===null){ st.textContent="Reports could not be loaded right now."; return; }
-      if(!list.length){ st.textContent="No reports in the last 14 days. Pharmacists can post the first one."; return; }
+      if(!list.length){ st.innerHTML='No reports in the last 14 days: ring your usual pharmacy or <a href="#/supply#sup-seen">share a sighting</a>.'; return; }   /* v21.0: next steps, not a dead end */
       box.hidden=false;
       box.innerHTML='<ul>'+list.slice(0,6).map(function(r){return prRow(r,true);}).join("")+'</ul>';
       st.textContent=list.length+" reports in the last 14 days"+(list.length>6?", newest six shown.":".");
@@ -2905,7 +2931,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     fetch("/api/pharmacy",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; })
     .then(function(d){
       var list=(d&&d.reports)||[];
-      if(!list.length){ prGroups.innerHTML=""; prStatus.textContent="No reports in the last 14 days."; return; }
+      if(!list.length){ prGroups.innerHTML=""; prStatus.innerHTML='No reports in the last 14 days. Check <a href="#/supply">Supply today</a>, or post what your pharmacy has below.'; return; }
       var groups={}, order=[];
       list.forEach(function(r){ var k=r.medicine; if(!groups[k]){groups[k]=[];order.push(k);} groups[k].push(r); });
       prGroups.innerHTML=order.map(function(k){
@@ -2947,17 +2973,13 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     .then(function(){ btn.disabled=false; if(window.turnstile && prWidget!==null) window.turnstile.reset(prWidget); });
   });
 
+  var SPL = CONTENT.splits || {};   /* v20.1: starting pages with one page per topic (build.py _split): {route: {key, label, kids: [[route, title, view id, content key]], fwd}} */
   var LAZY = {
     "v-doses":    function(){ renderContent("v-doses", CONTENT.dosing); },
     "v-monitoring": function(){ renderContent("v-monitoring", CONTENT.monitoring); },
     "v-related-care": function(){ renderContent("v-related-care", CONTENT.related); },
     "v-add-on-therapies": function(){ renderContent("v-add-on-therapies", CONTENT.addons); },
     "v-using":    function(){ renderContent("v-using", CONTENT.administration); },
-    "v-using-patches": function(){ renderContent("v-using-patches", CONTENT.using_patches); },
-    "v-using-gel": function(){ renderContent("v-using-gel", CONTENT.using_gel); },
-    "v-using-clinic-injection": function(){ renderContent("v-using-clinic-injection", CONTENT.using_clinic_injection); },
-    "v-using-injecting-at-home": function(){ renderContent("v-using-injecting-at-home", CONTENT.using_injecting_at_home); },
-    "v-using-tablets-and-implants": function(){ renderContent("v-using-tablets-and-implants", CONTENT.using_tablets_and_implants); },
     "v-pharmacy": function(){ renderContent("v-pharmacy", CONTENT.pharmacy); },
     "v-costs":    function(){ renderContent("v-costs", CONTENT.costs); },
     "v-easy":     function(){ renderEasyRead(); },
@@ -2968,6 +2990,10 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     "v-terminology": function(){ renderContent("v-terminology", CONTENT.terminology); },
     "v-where-to-start": function(){ renderContent("v-where-to-start", CONTENT.wheretostart); },
     "v-diy-hormones": function(){ renderContent("v-diy-hormones", CONTENT.diyhormones); },
+    "v-health-checks": function(){ renderContent("v-health-checks", CONTENT.healthchecks); },
+    "v-travel": function(){ renderContent("v-travel", CONTENT.travel); },
+    "v-low-dose": function(){ renderContent("v-low-dose", CONTENT.lowdose); },
+    "v-stopping": function(){ renderContent("v-stopping", CONTENT.stopping); },
     "v-trans":    function(){ renderHub("v-trans", HUBS.trans); },
     "v-alerts":   function(){ renderAlerts(); },
     "v-changes":  function(){ renderChanges(); },
@@ -2980,6 +3006,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     "v-resources": function(){ renderContent("v-resources", CONTENT.resources); },
     "v-downloads": function(){ renderContent("v-downloads", CONTENT.downloads); }
   };
+  Object.keys(SPL).forEach(function(r){ SPL[r].kids.forEach(function(k){ LAZY[k[2]]=function(){ renderContent(k[2], CONTENT[k[3]]); }; }); });
+
   var HUBS = {
     trans: {kicker:"Trans and gender diverse people", title:"Your medicines, in plain language", lede:"Everything on this site written for the person taking the medicine: what each one does, what it costs, how to use it, and whether your pharmacy can get it this week.",
       items:[
@@ -2991,8 +3019,12 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         {t:"Working with your pharmacy", h:"#/pharmacy", d:"What to bring, what to say, what to do if you run out, and getting your name right on the label."},
         {t:"How to use your medicine", h:"#/using", d:"Patches, gels, injections, tablets and implants: how to use, store and dispose of them."},
         {t:"Blood tests and monitoring", h:"#/monitoring", d:"The blood tests for each medicine: when the sample is taken, what it aims for, and how to read your results."},
-        {t:"Using hormones without a prescription", h:"#/diy-hormones", d:"No judgement: lowering the risks, clean needles and safe disposal in South Australia, and moving to prescribed care."},
-        {t:"Fertility, PrEP and surgery", h:"#/related-care", d:"Fertility before you start, sexual function,PrEP, and hormones around surgery."},
+        {t:"Health checks and screening", h:"#/health-checks", d:"The checks to keep up with on hormones: cervical, breast, prostate and bowel screening, bone health and heart health."},
+        {t:"Harm reduction for DIY hormones", h:"#/diy-hormones", d:"No judgement: lowering the risks, clean needles and safe disposal in South Australia, and moving to prescribed care."},
+        {t:"Low-dose and non-binary goals", h:"#/low-dose", d:"Wanting some changes but not all of them: what a lower dose can and cannot do."},
+        {t:"Travelling with hormones", h:"#/travel", d:"Flights, customs, letters, storage on the road and what to do if you run out away from home."},
+        {t:"Stopping or pausing hormones", h:"#/stopping", d:"What goes back, what stays, and how to stop or pause safely with your doctor."},
+        {t:"Fertility, PrEP and surgery", h:"#/related-care", d:"Fertility before you start, sexual function, PrEP, and hormones around surgery."},
         {t:"Add-on therapies", h:"#/add-on-therapies", d:"Medicines sometimes used for acne, scalp hair loss, periods that continue on testosterone, and vaginal dryness."},
         {t:"Easy Read guides", h:"#/easy", d:"Short guides in easy words with pictures. Each one prints or saves as a PDF."},
         {t:"Stock seen by the community", h:"#/sightings", d:"What other people have seen in stock at South Australian pharmacies, and where to add your own."}]},
@@ -3006,7 +3038,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         {t:"Monitoring schedule", h:"#/clinician-guide#monitoring-schedule", d:"Baseline, first year and ongoing monitoring for oestrogen- and testosterone-based therapy in one table."},
         {t:"Blood tests and monitoring", h:"#/monitoring", d:"For each medicine and form: the tests, sample timing, aims in pmol/L and nmol/L, and a \u201cFor clinicians\u201d line with source pages. A blood test guide to print for each."},
         {t:"PBS Authority wording card", h:"/clinicians/pbs-authority-wording-card.pdf", d:"One printable page on how PBS testosterone scripts are worded for gender-affirming care, and what to say at the counter.", live:"PDF, 1 page", file:true},
-        {t:"Inclusive environment checklist", h:"/guides/inclusive-environment.pdf", d:"Two pages of practical checks for clinics and pharmacies that want to be welcoming to trans and gender diverse people.", live:"PDF, 2 pages", file:true},
+        {t:"Inclusive environment checklist", h:"/guides/inclusive-environment.pdf", d:"Three pages of practical checks for clinics and pharmacies that want to be welcoming to trans and gender diverse people.", live:"PDF, 3 pages", file:true},
         {t:"Shortage alerts", h:"#/alerts", d:"Every listed medicine under a current TGA shortage notice, and an RSS feed you can subscribe to. Rebuilt each morning.", live:"RSS"}]},
     allies: {kicker:"Family, friends and allies", title:"Supporting someone on hormone therapy", lede:"What the medicines are, what tends to go wrong in practice, and how to help with the medicines side without taking over.",
       items:[
@@ -3097,7 +3129,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   };
   var HIT = {shortage:1,limited:1,delisting:1,discontinued:1};
   var qEl=document.getElementById("q"), aEl=document.getElementById("affected"),
-      cEl=document.getElementById("clear"), boxEl=document.getElementById("clearBox");
+      cEl=document.getElementById("clear"), boxEl=document.getElementById("clearBox"),
+      sEl=document.getElementById("soon"), sBox=document.getElementById("soonBox");
   var filter="all", term="";
   document.getElementById("stamp").textContent="Checked against TGA records on "+DATA.generatedAt+".";
 
@@ -3160,13 +3193,17 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         (m.sourceUrl?'<p class="med-meta"><a href="'+esc(m.sourceUrl)+'" target="_blank" rel="noopener">Official record</a></p>':'')+
       '</li>';
     }).join("") : '<li class="med"><p class="muted">Nothing matches that search.</p></li>';
-    cEl.innerHTML = clear.map(function(m){
+    /* v21.0: a record that says "Shortage expected ..." gets its own "Expected soon" group, above "No supply problems reported" */
+    var soon=clear.filter(expSoon); clear=clear.filter(function(m){ return !expSoon(m); });
+    function clearLi(m){
       var b=(m.brands||[]).length===1 && m.brand && m.brand!==m.brands[0] && m.brand.indexOf(m.brands[0])===0 ? m.brand : (m.brands||[]).join(", ");
       return '<li>'+esc(m.genericName||m.brand)+(b?' <span>'+esc(b)+'</span>':'')+(expSoon(m)?' <b class="exp">'+esc(expSoon(m))+'</b>':'')+'</li>';
-    }).join("");
+    }
+    sEl.innerHTML = soon.map(clearLi).join(""); sBox.hidden = soon.length===0;
+    cEl.innerHTML = clear.map(clearLi).join("");
     boxEl.hidden = clear.length===0;
   }
-  function cardGo(card){ if(card) go(card.getAttribute("data-href").replace(/^#/,"")); }
+  function cardGo(card){ if(card) goSoon(card.getAttribute("data-href").replace(/^#/,"")); }
   aEl.addEventListener("click",function(e){
     if(e.target.closest("a")) return;
     cardGo(e.target.closest(".med[data-href]"));
@@ -3450,23 +3487,23 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   /* figures reused from the guides on medicine pages, keyed by figure id: [heading of the medicine-page section it sits under, medicine ids],
      with the guide caption (citation markers dropped: the numbers belong to the guide's reference list). Hormone medicines show the review
      rhythm under "What is monitored"; the medicines used alongside (adjuncts) have no hormone blood-test rhythm of their own, so they show
-     "What else might be prescribed" under "What it is" instead (17 Oct 2026). B-11 (24 Oct 2026): placed by section heading, not by section
+     "What else might be prescribed" instead, at the end of the page just before Related medicines (heading "__end"; under "What it is" until v21.0 round 3, 29 Nov 2026). B-11 (24 Oct 2026): placed by section heading, not by section
      number, so a figure stays with its section if sections are added or moved; figures in one section keep this order. */
   var FIGS = {
-    "patch-sites":["How it is used",["estradiol-patches","estalis-patches"]],
-    "estradiol-forms":["How it is used",["estradiol-tablets","estradiol-gel","kliogest-kliovance","trisequens","femoston","angeliq"]],
+    "patch-sites":["How it is used",["estradiol-patches"]],
+    "estradiol-forms":["How it is used",["estradiol-tablets","estradiol-gel"]],
     "vg-site":["How it is used",["testosterone-undecanoate"]],
     "injection-appointment":["How it is used",["testosterone-undecanoate"]],
     "sc-vs-im":["How it is used",["testosterone-esters"]],
     "injection-rotation":["How it is used",["testosterone-esters"]],
-    "gel-sites":["How it is used",["testosterone-gel","testosterone-cream"]],
-    "review-rhythm":["What is monitored",["cyproterone-acetate","spironolactone","micronised-progesterone","gnrh-analogues"]],
-    "effects-medicines":["What it is",["vaginal-oestrogen","norethisterone","medroxyprogesterone-acetate","levonorgestrel-iud","isotretinoin","doxycycline","finasteride","minoxidil-topical","topical-retinoid-bpo"]]
+    "gel-sites":["How it is used",["testosterone-gel"]],
+    "review-rhythm":["What is monitored",["cyproterone-acetate","spironolactone","micronised-progesterone"],{"cyproterone-acetate":", two injections later for the long-acting testosterone injection"}],
+    "effects-medicines":["__end",["vaginal-oestrogen","norethisterone","medroxyprogesterone-acetate","levonorgestrel-iud","isotretinoin","doxycycline","finasteride","minoxidil-topical","topical-retinoid-bpo"]]
   };
   function figsFor(medId, heading){
     return Object.keys(FIGS).filter(function(id){ return FIGS[id][0]===heading && FIGS[id][1].indexOf(medId)!==-1; }).map(function(id){
-      var fg=figById(id);
-      return fg ? gfHTML(fg, "m-"+medId, esc(fg.cap.replace(/\s*(\[\d+\])+/g,""))) : "";
+      var fg=figById(id), cut=(FIGS[id][2]||{})[medId];   /* v21.0: [2] drops a line that does not fit that medicine */
+      return fg ? gfHTML(fg, "m-"+medId, esc(fg.cap.replace(/\s*(\[\d+\])+/g,""))).split(cut||"\u0000").join("") : "";
     }).join("");
   }
 
@@ -3510,11 +3547,16 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         seen = {}; seen[m.id]=1;
         return '<section class="block'+(s.pro?' pro':'')+'" id="sec-med-'+i+'" tabindex="-1">'+(/^For health professionals/.test(s.h)?'<span id="injection-training"></span>':'')+'<h2>'+esc(s.h)+'</h2>'+
           (s.h==="What is monitored"&&m.bloodTests?btBox(m.bloodTests,C):'')+
-          (s.body||[]).map(function(x){return pbsP(x,C);}).join("")+
-          (s.h==="Cost and PBS" ? (s.__med=m.id, pbsBlock(s)) : '')+
-          (s.list&&s.list.length?'<ul>'+s.list.map(function(li){return '<li>'+C(li)+'</li>';}).join("")+'</ul>':'')+
+          (function(){   /* v21.0: s.listAt puts the list straight after that many body paragraphs (urgent signs under their lead-in) */
+            var b=s.body||[], at=(s.listAt==null?b.length:s.listAt), P=function(x){return pbsP(x,C);},
+                S0=PBS_SAID, A=(s.h==="Cost and PBS" ? (s.__med=m.id, pbsBlock(s)) : ''),   /* v21.0 round 3: one PBS credit and date per section; with the automatic block, the hand-written credit line is not shown (the no-JS copy keeps it) */
+                L=(s.list&&s.list.length?'<ul>'+s.list.map(function(li){return '<li>'+C(li)+'</li>';}).join("")+'</ul>':'');
+            PBS_SAID=S0; if(A){ b=b.filter(function(x){return !PBSRX.test(x);}); at=Math.min(at,b.length); }   /* A tests for the block; it is drawn again below, after the paragraphs, so "PBS" is spelled out only once */
+            return b.slice(0,at).map(P).join("")+(s.listAt==null?'':L+(s.note?'<p class="note">'+C(s.note)+'</p>':''))+b.slice(at).map(P).join("")+
+              (A?pbsBlock(s):'')+(s.listAt==null?L:'');
+          })()+
           figsFor(m.id, s.h)+
-          (s.note?'<p class="note">'+C(s.note)+'</p>':'')+
+          (s.note&&s.listAt==null?'<p class="note">'+C(s.note)+'</p>':'')+
           '</section>';}).join("")+
       ((m.links||[]).length?'<section class="block" id="sec-med-links" tabindex="-1">'+
         '<h2>Links and resources</h2>'+
@@ -3524,6 +3566,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
           return '<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener">'+esc(l.label)+
             '<span class="sr-only"> on '+esc(host)+', opens in a new tab</span></a></li>';}).join("")+
         '</ul></section>':'')+
+      (function(){ var f=figsFor(m.id,"__end"); return f?'<section class="block" id="sec-med-also" tabindex="-1"><h2 class="sr-only">What else might be prescribed</h2>'+f+'</section>':''; })()+   /* v21.0 round 3: shared add-on table at the end */
       relatedHTML(m)+
       ((m.references||[]).length?'<div class="refs"><h2>References</h2><ol>'+
         m.references.map(function(rf){
@@ -3609,7 +3652,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         return '<section class="sgroup ticker"><h2>'+head+'</h2><ul>'+
           groups[k].map(rowHTML).join("")+'</ul></section>';}).join("");
     sempty.style.display=(!list.length && t)?"block":"none";
-    scount.textContent=list.length+" sightings listed.";
+    if(!list.length&&!t) scount.innerHTML='No sightings listed yet: ring your usual pharmacy or <a href="#/supply#sup-seen">share a sighting</a>.'; else scount.textContent=list.length+" sightings listed.";
   }
   sq.addEventListener("input",renderSightings);
 
@@ -3624,8 +3667,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
 
   /* ---------- routing ---------- */
   var SEOT={"/costs":"Hormone costs and the PBS \u00B7 GAMSA, South Australia","/doses":"Hormone doses and formulations \u00B7 GAMSA, South Australia"};
-  var ANCH={"clinician-guide-0":"injection-training","clinician-guide-3":"monitoring-schedule","clinician-guide-4":"authority-card","clinician-guide-6":"prescribing-references","clinician-guide-7":"data-kept-current"};  /* named anchors for menu links; the numbered #sec-... ids keep working */
-  var VIEWS={"/":"v-home","/changes":"v-changes","/supply":"v-supply","/medicines":"v-medicines","/med":"v-med","/sightings":"v-sightings","/doses":"v-doses","/monitoring":"v-monitoring","/related-care":"v-related-care","/add-on-therapies":"v-add-on-therapies","/using":"v-using","/using/patches":"v-using-patches","/using/gel":"v-using-gel","/using/clinic-injection":"v-using-clinic-injection","/using/injecting-at-home":"v-using-injecting-at-home","/using/tablets-and-implants":"v-using-tablets-and-implants","/pharmacy":"v-pharmacy","/costs":"v-costs","/easy":"v-easy","/easy-guide":"v-easy-guide","/feedback":"v-feedback","/pharmacy-reports":"v-pharmacy-reports","/trans":"v-trans","/clinicians":"v-clinicians","/allies":"v-allies","/clinician-guide":"v-clinician-guide","/ally-guide":"v-ally-guide","/resources":"v-resources","/downloads":"v-downloads","/alerts":"v-alerts","/privacy":"v-privacy","/accessibility":"v-accessibility","/disclaimer":"v-disclaimer","/search":"v-search","/parents":"v-parents","/starting-hormones":"v-starting-hormones","/terminology":"v-terminology","/where-to-start":"v-where-to-start","/diy-hormones":"v-diy-hormones"};
+  var ANCH={"clinician-guide-0":"injection-training","clinician-guide-3":"monitoring-schedule","clinician-guide-4":"safety-warnings","clinician-guide-5":"authority-card","clinician-guide-7":"prescribing-references","clinician-guide-8":"data-kept-current"};  /* named anchors for menu links; the numbered #sec-... ids keep working */
+  var VIEWS={"/":"v-home","/changes":"v-changes","/supply":"v-supply","/medicines":"v-medicines","/med":"v-med","/sightings":"v-sightings","/doses":"v-doses","/monitoring":"v-monitoring","/related-care":"v-related-care","/add-on-therapies":"v-add-on-therapies","/using":"v-using","/pharmacy":"v-pharmacy","/costs":"v-costs","/easy":"v-easy","/easy-guide":"v-easy-guide","/feedback":"v-feedback","/pharmacy-reports":"v-pharmacy-reports","/trans":"v-trans","/clinicians":"v-clinicians","/allies":"v-allies","/clinician-guide":"v-clinician-guide","/ally-guide":"v-ally-guide","/resources":"v-resources","/downloads":"v-downloads","/alerts":"v-alerts","/privacy":"v-privacy","/accessibility":"v-accessibility","/disclaimer":"v-disclaimer","/search":"v-search","/parents":"v-parents","/starting-hormones":"v-starting-hormones","/terminology":"v-terminology","/where-to-start":"v-where-to-start","/diy-hormones":"v-diy-hormones","/health-checks":"v-health-checks","/travel":"v-travel","/low-dose":"v-low-dose","/stopping":"v-stopping"};
   if(CONTENT.about) VIEWS["/about"]="v-about";   /* B-09: only when build.py found content/about.json */
   var nav=document.getElementById("nav"), navbtn=document.getElementById("navbtn");
   /* Routing. The hosted site uses real paths (/costs, /medicines/<id>) so each page
@@ -3635,6 +3678,10 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   function fromPath(p){ p=(p||"/").replace(/\/+$/,"")||"/";
     var m=p.match(/^\/medicines\/([a-z0-9-]+)$/); return m?"/med/"+m[1]:p; }
   function curRoute(){ return PATHMODE ? fromPath(location.pathname) : (location.hash.replace(/^#/,"")||"/"); }
+  /* v20.1 tap response (INP): a tap on an in-site link lets the browser paint the pressed link first, then changes page.
+     On slow phones the page change is one long task; without this the tap looked frozen until it finished. */
+  function goSoon(r, anc){ var dn=0, run=function(){ if(dn) return; dn=1; go(r, anc); };
+    if(window.requestAnimationFrame) requestAnimationFrame(function(){ setTimeout(run,0); }); setTimeout(run,90); }
   function go(r, anc){
     var tail = anc ? "#"+anc : "";
     if(!PATHMODE){ location.hash=r+tail; return; }
@@ -3672,16 +3719,17 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
       e.preventDefault();
       var r=fromPath(h.split("#")[0]), anc=h.split("#")[1]||"";
       if(r==="/" && !anc && curRoute()==="/"){ try{ history.scrollRestoration="manual"; }catch(_){ } document.documentElement.style.scrollBehavior="auto"; scrollTo(0,0); location.reload(); return; }
-      if(r!==curRoute()) go(r, anc);
+      if(r!==curRoute()) goSoon(r, anc);
       else if(anc){ var el=document.getElementById(anc); if(el){ gHist(null,"",h); el.scrollIntoView(); el.focus({preventScroll:true}); } }
     });
   }
   var lastRoute=null;
-  var VIEWGRP={"/trans":"trans","/supply":"sup","/medicines":"trans","/med":"trans","/sightings":"sup","/costs":"trans","/doses":"trans","/monitoring":"trans","/related-care":"trans","/add-on-therapies":"trans","/using":"trans","/using/patches":"trans","/using/gel":"trans","/using/clinic-injection":"trans","/using/injecting-at-home":"trans","/using/tablets-and-implants":"trans","/pharmacy":"trans","/easy":"trans","/easy-guide":"trans",
-    "/clinicians":"clin","/clinician-guide":"clin","/pharmacy-reports":"sup","/alerts":"sup","/allies":"allies","/ally-guide":"allies","/parents":"allies","/terminology":"allies","/where-to-start":"trans","/diy-hormones":"trans","/starting-hormones":"clin",
+  var VIEWGRP={"/trans":"trans","/supply":"sup","/medicines":"trans","/med":"trans","/sightings":"sup","/costs":"trans","/doses":"trans","/monitoring":"trans","/related-care":"trans","/add-on-therapies":"trans","/using":"trans","/pharmacy":"trans","/easy":"trans","/easy-guide":"trans",
+    "/clinicians":"clin","/clinician-guide":"clin","/pharmacy-reports":"sup","/alerts":"sup","/allies":"allies","/ally-guide":"allies","/parents":"allies","/terminology":"allies","/where-to-start":"trans","/diy-hormones":"trans","/health-checks":"trans","/travel":"trans","/low-dose":"trans","/stopping":"trans","/starting-hormones":"clin",
     "/resources":"about","/downloads":"trans","/changes":"about","/about":"about","/search":"about","/privacy":"about","/accessibility":"about","/disclaimer":"about","/feedback":"about"};
   var TITLES={"/":"Gender-Affirming Medicines South Australia","/changes":"What\u2019s changed","/about":(CONTENT.about||{}).title||"About GAMSA","/supply":"Supply & shortages","/doses":"Doses and formulations","/monitoring":"Blood tests and monitoring","/related-care":"Fertility, PrEP and surgery","/add-on-therapies":"Add-on therapies",
-    "/using":"How to use your medicine","/using/patches":"Using estradiol patches","/using/gel":"Using hormone gel and cream","/using/clinic-injection":"Long-acting testosterone injection","/using/injecting-at-home":"Injecting testosterone at home","/using/tablets-and-implants":"Tablets, capsules and implants","/pharmacy":"Working with your pharmacy","/costs":"Costs and the PBS","/easy":"Easy Read guides","/easy-guide":"Easy Read","/feedback":"Contact and feedback","/pharmacy-reports":"Pharmacy stock reports","/trans":"Your medicines: start here","/clinicians":"Clinicians: start here","/allies":"Family & carers: start here","/clinician-guide":"Clinician reference","/ally-guide":"Helping an adult with their medicines","/resources":"Other services and links","/downloads":"Guides to print","/alerts":"Shortage alerts","/privacy":"Privacy","/accessibility":"Accessibility","/disclaimer":"Disclaimer","/search":"Search","/medicines":"Medicines A\u2013Z","/med":"Medicine","/sightings":"Stock seen by the community","/parents":"Parents and carers of under-18s","/starting-hormones":"Starting hormones: a GP guide","/terminology":"Words and terms","/where-to-start":"Where to start with hormones","/diy-hormones":"Using hormones without a prescription"};
+    "/using":"How to use your medicine","/pharmacy":"Working with your pharmacy","/costs":"Costs and the PBS","/easy":"Easy Read guides","/easy-guide":"Easy Read","/feedback":"Contact and feedback","/pharmacy-reports":"Pharmacy stock reports","/trans":"Your medicines: start here","/clinicians":"Clinicians: start here","/allies":"Family & carers: start here","/clinician-guide":"Clinician reference","/ally-guide":"Helping an adult with their medicines","/resources":"Other services and links","/downloads":"Guides to print","/alerts":"Shortage alerts","/privacy":"Privacy","/accessibility":"Accessibility","/disclaimer":"Disclaimer","/search":"Search","/medicines":"Medicines A\u2013Z","/med":"Medicine","/sightings":"Stock seen by the community","/parents":"Parents and carers of under-18s","/starting-hormones":"Starting hormones: a GP guide","/terminology":"Words and terms","/where-to-start":"Where to start with hormones","/diy-hormones":"Harm reduction for DIY hormones","/health-checks":"Health checks and screening on hormones","/travel":"Travelling with hormones","/low-dose":"Low-dose and non-binary hormone goals","/stopping":"Stopping or pausing hormones"};
+  var SPLP={}; Object.keys(SPL).forEach(function(r){ SPL[r].kids.forEach(function(k){ VIEWS[k[0]]=k[2]; VIEWGRP[k[0]]=VIEWGRP[r]; TITLES[k[0]]=k[1]; SPLP[k[0]]=r; }); });   /* sub-page -> its starting page */
   function histY(){ var s=started && history.state; return (s && s.y>0) ? s.y : 0; }   /* a new page has no saved place, so it opens at the top */
   var FUP=0; function fontUp(){ if(FUP===1){ FUP=2; document.documentElement.classList.add("bf"); } }
   (function(){ if(!window.FontFace||!document.fonts||location.protocol==="file:") return; function go(){ try{ Promise.all([["Public Sans L","public-sans","100 900"],["Plus Jakarta Sans L","plus-jakarta-sans","200 800"]].map(function(x){ var f=new FontFace(x[0],'url(/fonts/'+x[1]+'-latin-wght-normal.woff2) format("woff2")',{weight:x[2],style:"normal",display:"swap"}); document.fonts.add(f); return f.load(); })).then(function(){ if(!FUP) FUP=1; },function(){}); }catch(e){} } if(document.readyState==="complete") go(); else addEventListener("load",go); })();
@@ -3690,9 +3738,9 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     if(!PATHMODE){ var ai=h.indexOf("#"); if(ai>-1) h=h.slice(0,ai); }
     var qi=h.indexOf("?"); if(qi>-1){ qs=h.slice(qi+1); h=h.slice(0,qi); }
     if(PATHMODE){ qs=location.search.slice(1); }
-    /* v19.9 using split: old /using#sec-using-1..8 addresses forward to the new page and section (fragments never reach the server, so no _redirects line can do it) */
-    var USF={"sec-using-1":["/using/patches","sec-using-patches-0"],"sec-using-2":["/using/gel","sec-using-gel-0"],"sec-using-3":["/using/clinic-injection","sec-using-clinic-injection-0"],"sec-using-4":["/using/clinic-injection","sec-using-clinic-injection-1"],"sec-using-5":["/using/injecting-at-home","sec-using-injecting-at-home-0"],"sec-using-6":["/using/injecting-at-home","sec-using-injecting-at-home-1"],"sec-using-7":["/using/tablets-and-implants","sec-using-tablets-and-implants-0"],"sec-using-8":["/using/tablets-and-implants","sec-using-tablets-and-implants-1"]}[anchor];
-    if(h==="/using" && USF){ h=USF[0]; anchor=USF[1]; try{ history.replaceState(history.state,"",PATHMODE ? h+"#"+anchor : "#"+h+"#"+anchor); }catch(_){ } }
+    /* v19.9 using split, v20.1 doses, costs and monitoring: an old address of a section that moved (/using#sec-using-1, /doses#sec-doses-4) forwards to its new page and section (fragments never reach the server, so no _redirects line can do it) */
+    var USF=SPL[h] && SPL[h].fwd[anchor];
+    if(USF){ h=USF[0]; anchor=USF[1]; try{ history.replaceState(history.state,"",PATHMODE ? h+"#"+anchor : "#"+h+"#"+anchor); }catch(_){ } }
     if(PATHMODE && h===lastRoute && h!=="/search"){ if(started){ var hs=history.state, ht=anchor && document.getElementById(anchor); if(hs && hs.y>=0) window.scrollTo(0,hs.y); else if(ht) ht.scrollIntoView(); else window.scrollTo(0,0); } return; }   /* in-page #ref links: Back/Forward return to the saved place (or the section, or the top) */
     lastRoute=h; fontUp();
     var notFound=false;
@@ -3707,7 +3755,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
       document.getElementById(VIEWS[k]).classList.toggle("on",k===h);});
     var vEl=document.getElementById(VIEWS[h]), grp=VIEWGRP[h];
     if(vEl && grp && !vEl.classList.contains("c-"+grp)) vEl.classList.add("acc","c-"+grp);
-    var navKey = (h==="/med") ? "/medicines" : (h==="/easy-guide" ? "/easy" : h.indexOf("/using/")===0 ? "/using" : h);
+    var navKey = (h==="/med") ? "/medicines" : (h==="/easy-guide" ? "/easy" : SPLP[h] || h);
     navCurrent(navKey);
     chgNote();   /* B-14: "Updated <date>: ..." under the page heading, drawn before the page is shown */
     // leaving a page clears its search and filters, so it opens fresh next time
@@ -3782,10 +3830,10 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   var ER = function(aud){ return (CONTENT.easyread.guides||[]).filter(function(g){ return (g.audience||"you")===aud; }); };
   var NAVCFG = {
     tgd: [
-      {h:"Start", l:[{t:"Start here", h:"#/trans"}, {t:"Where to start with hormones", h:"#/where-to-start"}, {t:"Medicines A\u2013Z", h:"#/medicines"}, {t:"Doses and formulations", h:"#/doses"}]},
-      {h:"Get it and pay for it", l:[{t:"Costs and the PBS", h:"#/costs"}, {t:"Working with your pharmacy", h:"#/pharmacy"}]},
-      {h:"Use it and check it", l:[{t:"How to use your medicine", h:"#/using"}, {t:"Blood tests", h:"#/monitoring"}, {t:"Using hormones without a prescription", h:"#/diy-hormones"}]},
-      {h:"More", l:[{t:"Add-on therapies", h:"#/add-on-therapies"}, {t:"Fertility, PrEP and surgery", h:"#/related-care"}, {t:"Easy Read guides", h:"#/easy"}, {t:"Guides to print", h:"#/downloads"}]}
+      {h:"Start", l:[{t:"Start here", h:"#/trans"}, {t:"Where to start with hormones", h:"#/where-to-start"}, {t:"Low-dose and non-binary goals", h:"#/low-dose"}, {t:"Medicines A\u2013Z", h:"#/medicines"}, {t:"Doses and formulations", h:"#/doses"}]},
+      {h:"Get it and pay for it", l:[{t:"Costs and the PBS", h:"#/costs"}, {t:"Working with your pharmacy", h:"#/pharmacy"}, {t:"Travelling with hormones", h:"#/travel"}]},
+      {h:"Use it and stay well", l:[{t:"How to use your medicine", h:"#/using"}, {t:"Blood tests", h:"#/monitoring"}, {t:"Health checks and screening", h:"#/health-checks"}, {t:"Harm reduction for DIY hormones", h:"#/diy-hormones"}]},
+      {h:"Changes and more", l:[{t:"Stopping or pausing hormones", h:"#/stopping"}, {t:"Fertility, PrEP and surgery", h:"#/related-care"}, {t:"Add-on therapies", h:"#/add-on-therapies"}, {t:"Easy Read guides", h:"#/easy"}, {t:"Guides to print", h:"#/downloads"}]}
     ],
     sup: [
       {h:"Supply today", l:[{t:"Shortages today", h:"#/supply"}, {t:"Shortage alerts (feed)", h:"#/alerts"}]},
@@ -3876,8 +3924,9 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   function buildIndex(){
     var ix=[];
     function add(kind, title, route, text, sub){ ix.push({k:kind, t:title, h:route, x:plain(text), s:sub||""}); }
-    var GUIDES={dosing:["/doses","Doses and formulations"],monitoring:["/monitoring","Blood tests guide"],related:["/related-care","Fertility, PrEP and surgery"],addons:["/add-on-therapies","Add-on therapies"],administration:["/using","How-to-use guide"],using_patches:["/using/patches","How-to-use guide"],using_gel:["/using/gel","How-to-use guide"],using_clinic_injection:["/using/clinic-injection","How-to-use guide"],using_injecting_at_home:["/using/injecting-at-home","How-to-use guide"],using_tablets_and_implants:["/using/tablets-and-implants","How-to-use guide"],costs:["/costs","Costs guide"],pharmacy:["/pharmacy","Pharmacy guide"],downloads:["/downloads","Guides and printables"],clinicians:["/clinician-guide","Clinicians"],allies:["/ally-guide","Allies"],parents:["/parents","Parents and carers"],startinghormones:["/starting-hormones","Clinicians"],terminology:["/terminology","Words and terms"],wheretostart:["/where-to-start","Where to start with hormones"],diyhormones:["/diy-hormones","Using hormones without a prescription"],privacy:["/privacy","About this site"],accessibility:["/accessibility","About this site"],disclaimer:["/disclaimer","About this site"],resources:["/resources","Resources"]};
-    Object.keys(GUIDES).forEach(function(k){
+    var GUIDES={dosing:["/doses","Doses and formulations"],monitoring:["/monitoring","Blood tests guide"],related:["/related-care","Fertility, PrEP and surgery"],addons:["/add-on-therapies","Add-on therapies"],administration:["/using","How-to-use guide"],costs:["/costs","Costs guide"],pharmacy:["/pharmacy","Pharmacy guide"],downloads:["/downloads","Guides and printables"],clinicians:["/clinician-guide","Clinicians"],allies:["/ally-guide","Allies"],parents:["/parents","Parents and carers"],startinghormones:["/starting-hormones","Clinicians"],terminology:["/terminology","Words and terms"],wheretostart:["/where-to-start","Where to start with hormones"],diyhormones:["/diy-hormones","Harm reduction for DIY hormones"],healthchecks:["/health-checks","Health checks and screening"],travel:["/travel","Travelling with hormones"],lowdose:["/low-dose","Low-dose and non-binary goals"],stopping:["/stopping","Stopping or pausing hormones"],privacy:["/privacy","About this site"],accessibility:["/accessibility","About this site"],disclaimer:["/disclaimer","About this site"],resources:["/resources","Resources"]};
+    var GK=[]; Object.keys(GUIDES).forEach(function(k){ GK.push(k); var sp=SPL[GUIDES[k][0]]; if(sp) sp.kids.forEach(function(x){ GUIDES[x[3]]=[x[0],GUIDES[k][1]]; GK.push(x[3]); }); });   /* sub-pages right after their starting page */
+    GK.forEach(function(k){
       var c=CONTENT[k], r=GUIDES[k][0], v=r.slice(1).replace(/\//g,"-"); if(!c) return;
       add(GUIDES[k][1], c.title, "#"+r, c.intro);
       c.sections.forEach(function(s,i){ add(GUIDES[k][1], s.h, "#"+r+"#sec-"+v+"-"+(s.idx!=null?s.idx:i), (s.body||[]).join(" ")+" "+(s.list||[]).join(" ")+" "+(s.note||"")+" "+(s.downloads||[]).map(function(d){ return d.t+" "+(d.d||"")+" "+(d.items||[]).map(function(y){ return y.t; }).join(" "); }).join(" "), c.title); });
@@ -3911,7 +3960,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     if(!q){ out.innerHTML=""; document.title="Search \u2014 GAMSA"; return; }
     SIDX=SIDX||buildIndex();
     /* v19.7: plain questions ("how much does testosterone cost", "cant find my medicine") drop their filler words; if no page has every word, pages with any of them are shown */
-    var all=q.toLowerCase().replace(/[\u2018\u2019']/g,"").replace(/[?!.,;:"\u201c\u201d]/g," ").split(/\s+/).filter(function(w){ return w.length>1; });
+    var SY=CONTENT.searchsyn||{}, qw=q.toLowerCase().replace(/[\u2018\u2019']/g,"").replace(/[?!.,;:"\u201c\u201d]/g," ").trim().replace(/\s+/g," ");   /* v21.0 item 14: everyday words */
+    var all0=(SY.whole&&SY.whole[qw]?SY.whole[qw]:qw).split(" ").filter(function(w){ return w.length>1; }), all=all0.map(function(w){ return (SY.words&&SY.words[w])||w; });
     var SRSTOP=" a an and are am at be but by can cant cannot could do does dont for from get got have how i if im in is it its me much my need of on or our should so tell the their them there this to want was we what whats when where which who why will with would you your find ";   /* here, not at start-up: a /search address renders before the rest of the script has run */
     var words=all.filter(function(w){ return SRSTOP.indexOf(" "+w+" ")<0; }); if(!words.length) words=all;
     if(/\b(cant|cannot|couldnt|unable to) (find|get)\b|\bout of stock\b/.test(all.join(" ")) && words.indexOf("shortage")<0) words.push("shortage");   /* "cant find my medicine" is a supply question */
@@ -3921,7 +3971,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
       "#/terminology":["terminology","glossary","words","words and terms","pronoun","pronouns"],
       "#/using/patches":["patch","patches"],"#/using/gel":["gel","gels","cream"],
       "#/using/injecting-at-home":["injection at home","injections at home","inject at home","injecting at home","home injection","home injections","self injection","self inject","inject myself","inject yourself"]},
-      qq=" "+all.join(" ")+" ", kwOn={};
+      qq=" "+qw+" "+all0.join(" ")+" "+all.join(" ")+" ", kwOn={};
+    Object.keys(SY.pages||{}).forEach(function(r){ KW[r]=(KW[r]||[]).concat(SY.pages[r]); });
     Object.keys(KW).forEach(function(r){ if(KW[r].some(function(ph){ return qq.indexOf(" "+ph+" ")>-1; })) kwOn[r]=1; });
     var res=[];
     function hunt(every){ SIDX.forEach(function(it){
@@ -5024,11 +5075,11 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
       menu(false); hp.hidden=true;
       var v=document.querySelector("#main .view.on"); if(!v || v.id==="v-home") return;
       var h=cur(), k=-1; ALL.forEach(function(x,i){ if(x.h===h) k=i; }); var me=ALL[k], usp=null;
-      if(!me && /^#\/using\/./.test(h)) ALL.forEach(function(x){ if(x.h==='#/using') usp=x; });   /* v19.9 using split: sub-pages sit under the /using menu entry */
+      if(!me && SPLP[h.slice(1)]) ALL.forEach(function(x){ if(x.h==="#"+SPLP[h.slice(1)]) usp=x; });   /* v19.9 using split, v20.1 splits: sub-pages sit under their starting page's menu entry */
       var ph=v.querySelector(":scope > .page-head, :scope > .er-cover");
       if(ph && !v.querySelector(":scope > .x-crumb")){ var g=(me||usp)&&(me||usp).g, ov=g&&g.cols[0]&&g.cols[0].l[0];
         var bc=document.createElement("nav"); bc.className="x-crumb"; bc.setAttribute("aria-label","Breadcrumb");
-        bc.innerHTML='<ol><li><a href="#/">Home</a></li>'+(ov&&ov.h!==h?'<li><a href="'+ov.h+'">'+esc(g.name)+'</a></li>':'')+(v.id==="v-med"?'<li><a href="#/medicines">Medicines A–Z</a></li>':'')+(v.id==="v-easy-guide"?'<li><a href="#/easy">Easy Read guides</a></li>':'')+(usp?'<li><a href="#/using">'+esc(usp.t)+'</a></li>':'')+'<li aria-current="page">'+esc(me?(ov&&ov.h===h?g.name:me.t):((ph.querySelector("h1")||{}).textContent||"").trim())+'</li></ol>';   /* Ted, 10 Nov 2026 (Fable review): breadcrumb = menu name, so menu, breadcrumb and tab agree */
+        bc.innerHTML='<ol><li><a href="#/">Home</a></li>'+(ov&&ov.h!==h?'<li><a href="'+ov.h+'">'+esc(g.name)+'</a></li>':'')+(v.id==="v-med"?'<li><a href="#/medicines">Medicines A–Z</a></li>':'')+(v.id==="v-easy-guide"?'<li><a href="#/easy">Easy Read guides</a></li>':'')+(usp?'<li><a href="'+usp.h+'">'+esc(usp.t)+'</a></li>':'')+'<li aria-current="page">'+esc(me?(ov&&ov.h===h?g.name:me.t):((ph.querySelector("h1")||{}).textContent||"").trim())+'</li></ol>';   /* Ted, 10 Nov 2026 (Fable review): breadcrumb = menu name, so menu, breadcrumb and tab agree */
         v.querySelectorAll(".backlink").forEach(function(bl){ bl.hidden=true; });
         v.insertBefore(bc,v.firstChild); fixLinks(bc); }
       var ot=v.querySelector(".onthis");
@@ -5047,17 +5098,13 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         if(mi>=0){ var mp=ML[mi-1], mn2=ML[mi+1], mg=document.createElement("nav"); mg.className="x-pager"; mg.setAttribute("aria-label","Previous and next medicine");
           mg.innerHTML=(mp?'<a class="p" href="#/med/'+esc(mp.id)+'">'+IB+'<span><small>Previous medicine</small><b>'+esc(mp.name)+'</b></span></a>':'<i></i>')+(mn2?'<a class="n" href="#/med/'+esc(mn2.id)+'"><span><small>Next medicine</small><b>'+esc(mn2.name)+'</b></span>'+IA+'</a>':'');
           v.appendChild(mg); fixLinks(mg); } }
-      var UL=[["#/using","How to use your medicine"],["#/using/patches","Using estradiol patches"],["#/using/gel","Using hormone gel and cream"],["#/using/clinic-injection","Long-acting testosterone injection"],["#/using/injecting-at-home","Injecting testosterone at home"],["#/using/tablets-and-implants","Tablets, capsules and implants"]];   /* v19.9 (Ted, 22 Nov): previous and next between the How to use pages */
-      if(me && !v.querySelector(".x-pager")){ var p=ALL[k-1], nx=ALL[k+1]; if(p&&p.g!==me.g)p=null; if(nx&&nx.g!==me.g)nx=null;
-        if(h==="#/using") nx={t:UL[1][1],h:UL[1][0],g:me.g}; if(h==="#/monitoring"&&p&&p.h==="#/using") p={t:UL[5][1],h:UL[5][0],g:me.g};   /* v20.0: one chain from How to use through its five pages to Blood tests */
+      /* v19.9 (Ted, 22 Nov), v20.1: previous and next follow the menu, with each starting page's sub-pages straight after it (one chain from How to use through its pages to Blood tests and its pages) */
+      var SEQ=[]; ALL.forEach(function(x){ SEQ.push(x); var sp=SPL[x.h.slice(1)]; if(sp) sp.kids.forEach(function(c){ SEQ.push({t:c[1], h:"#"+c[0], g:x.g}); }); });
+      var mg0=me||usp, si=-1; SEQ.forEach(function(x,i){ if(x.h===h) si=i; });
+      if(mg0 && si>-1 && !v.querySelector(".x-pager")){ var p=SEQ[si-1], nx=SEQ[si+1]; if(p&&p.g!==mg0.g)p=null; if(nx&&nx.g!==mg0.g)nx=null;
         var pg=document.createElement("nav");   /* Ted, 10 Nov 2026: no jumping into another audience */ pg.className="x-pager"; pg.setAttribute("aria-label","Previous and next page");
         pg.innerHTML=(p?'<a class="p" href="'+p.h+'">'+IB+'<span><small>Previous</small><b>'+esc(p.t)+'</b></span></a>':'<i></i>')+(nx?'<a class="n" href="'+nx.h+'"><span><small>Next</small><b>'+esc(nx.t)+'</b></span>'+IA+'</a>':'');
         if(p||nx){ v.appendChild(pg); fixLinks(pg); } }
-      if(usp && !v.querySelector(".x-pager")){ var ui=-1;
-        UL.forEach(function(x,i){ if(x[0]===h) ui=i; });
-        if(ui>0){ var up=UL[ui-1], un=UL[ui+1]||["#/monitoring","Blood tests and monitoring"], ug=document.createElement("nav"); ug.className="x-pager"; ug.setAttribute("aria-label","Previous and next page");
-          ug.innerHTML='<a class="p" href="'+up[0]+'">'+IB+'<span><small>Previous</small><b>'+esc(up[1])+'</b></span></a>'+(un?'<a class="n" href="'+un[0]+'"><span><small>Next</small><b>'+esc(un[1])+'</b></span>'+IA+'</a>':'');
-          v.appendChild(ug); fixLinks(ug); } }
       if(!v.querySelector(".x-fb") && v.id!=="v-feedback"){ var fb=document.createElement("p"); fb.className="x-fb"; fb.innerHTML='Something missing or wrong on this page? <a href="#/feedback">Let us know</a>'; v.appendChild(fb); fixLinks(fb); }
     }
     /* run once straight away (before first paint) so the breadcrumb, folded contents, pager and feedback line do not push the page and footer down later (layout shift); the 60 ms pass catches views drawn after the route event */

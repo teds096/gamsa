@@ -23,6 +23,22 @@
             ]
         },
         {
+            "h": "Harm reduction when hormones are already used without a prescription",
+            "body": [
+                "Ask about any previous gender-affirming hormones, prescribed or otherwise, and discuss the person's experience of them [1, p19].",
+                "In an Australian national survey, a third of trans people said the path to getting hormones was too hard. Some could not find a prescriber, or found the cost of visits or scripts too high [5].",
+                "WPATH, an overseas guideline, names the risks of non-prescribed use: unmonitored, possibly supratherapeutic doses, and blood-borne virus exposure if needles are shared [6].",
+                "WPATH advises a harm-reduction approach to non-prescribed hormone use, so the person is connected with a prescriber who can provide safe, monitored therapy [6].",
+                "Patient pages to share:"
+            ],
+            "list": [
+                "[Harm reduction for DIY hormones](#/diy-hormones)",
+                "[Health checks and screening on hormones](#/health-checks)",
+                "[Stopping or pausing hormones](#/stopping)",
+                "[Low-dose and non-binary hormone goals](#/low-dose)"
+            ]
+        },
+        {
             "h": "Which baseline tests?",
             "body": [
                 "Assess cardiovascular risk in everyone [1, p45].",
@@ -86,7 +102,7 @@
         {
             "h": "How does the PBS Authority for testosterone work?",
             "list": [
-                "Every PBS testosterone item needs an Authority prescription. There is no PBS listing for gender affirmation; the items are listed for androgen deficiency [1, p33] ([Costs](#/costs#sec-costs-7)).",
+                "Every PBS testosterone item needs an Authority prescription. There is no PBS listing for gender affirmation; the items are listed for androgen deficiency [1, p33] ([Costs](#/costs/authority#sec-costs-authority-1)).",
                 "AusPATH: the person needs a second opinion from an endocrinologist, urologist or sexual health physician, face to face or by telehealth, or you can prescribe in consultation with one. **The consultation only needs to happen once**, and that specialist's name can be used on later prescriptions. An Authority can also be given while the person has an appointment booked with one of these specialists [1, p33].",
                 "The [PBS Authority wording card](#/clinician-guide#authority-card) quotes the restriction and gives a checklist; [Costs](#/costs) explains it for patients.",
                 "Estradiol, spironolactone and cyproterone have PBS listings with no restriction on who prescribes them (see [Costs](#/costs))."
@@ -97,7 +113,7 @@
             "list": [
                 "Review clinical progress and blood tests every 3 to 4 months in the first year, then yearly once stable [1, p25]. Hormone levels are safety guides, not strict targets; clinical response matters most [1, p25].",
                 "**Routine tests:** full blood count; electrolytes and kidney function (important with spironolactone, PrEP or renal impairment); liver function; testosterone; estradiol on estradiol-based GAHT. Add vitamin D, prolactin and metabolic tests by risk [1, p36].",
-                "**Estradiol-based:** trough estradiol where feasible. Keep estradiol above 250 pmol/L; AusPATH sets no upper limit, and notes other guidelines' ranges (250–600 pmol/L in the 2019 position statement [2]; 367–734 pmol/L in Endocrine Society and WPATH guidance). Total testosterone below 2 nmol/L if full suppression is wanted [1, pp30-31]. Timing: before the next tablet or gel dose (gel: blood from the arm it was not applied to); for patches, consider testing before a new patch [1, p32 (Table 5)]. If estradiol is high, check timing, contamination and high-dose biotin first [1, p31].",
+                "**Estradiol-based:** trough estradiol where feasible. Keep estradiol above 250 pmol/L; AusPATH sets no upper limit, and notes other guidelines' ranges (250–600 pmol/L in the 2019 position statement [2]; 367–734 pmol/L in Endocrine Society and WPATH guidance [1, p30]). Total testosterone below 2 nmol/L if full suppression is wanted [1, pp30-31]. Timing: before the next tablet or gel dose (gel: blood from the arm it was not applied to); for patches, consider testing before a new patch [1, p32 (Table 5)]. If estradiol is high, check timing, contamination and high-dose biotin first [1, p31].",
                 "**Testosterone-based:** trough about 10–20 nmol/L for undecanoate, 1% gel and cream. Do not test or adjust undecanoate until after the first 3 injections. Testavan is measured 2–4 hours after application: below 17.3 nmol/L add one pump, above 36.4 nmol/L remove one (full-dose therapy). Enantate and mixed esters: midway between injections, or peak and trough, within the male reference range [1, p35 (Table 7)].",
                 "**Haematocrit** should stay below 0.50 L/L. If it stays above, address smoking and sleep apnoea, lengthen the interval, lower the dose or switch to a topical product [1, p35]. Venesection is not recommended for polycythaemia in this setting [1, p55].",
                 "**Reference ranges:** affirmed-gender ranges for haematocrit (after about 3 months on testosterone, 6 on estradiol) and haemoglobin (by about 6 months) [1, p37]; follow eGFR trends, not single results.",
@@ -151,6 +167,16 @@
             "n": 4,
             "text": "SHINE SA. Referral pathways for trans and gender diverse care. 2023. Accessed 8 November 2026.",
             "url": "https://shinesa.org.au/media/2023/09/Referral-Pathways-for-Trans-and-Gender-Diverse-Care.pdf"
+        },
+        {
+            "n": 5,
+            "text": "Bretherton I, Thrower E, Zwickl S, Wong A, Chetcuti D, Grossmann M, Zajac JD, Cheung AS. The health and well-being of transgender Australians: a national community survey. LGBT Health. 2021;8(1):42-49. Accessed 29 November 2026.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7826417/"
+        },
+        {
+            "n": 6,
+            "text": "Coleman E, Radix AE, Bouman WP, et al. Standards of Care for the Health of Transgender and Gender Diverse People, Version 8. Introduction: health care settings (non-prescribed hormone use). Int J Transgend Health. 2022;23(Suppl 1):S1-259. An overseas guideline, used where Australian guidance is silent. Accessed 29 November 2026.",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553112/"
         }
     ],
     "kicker": "For health professionals"

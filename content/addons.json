@@ -6,7 +6,7 @@
       "h": "What add-on therapies are",
       "body": [
         "Hormone therapy changes more than the things you are aiming for. Some effects come up often enough to have their own treatments. Each effect may or may not happen. The medicines used for them are ordinary prescriptions, not hormone therapy in another form [1][2].",
-        "Each medicine named here has its own page in the Medicines A–Z with doses, side effects and cost."
+        "Most medicines named here have their own page in the Medicines A–Z with doses, side effects and cost."
       ],
       "nav": "Overview",
       "figure": {
@@ -88,7 +88,7 @@
       "body": [
         "These four sections are for people taking testosterone.",
         "Acne on testosterone happens the same way as other acne. Androgens (hormones such as testosterone) make the skin's oil (sebaceous) glands bigger, and they make more oil [5]. More oil means more pimples on the face and body [5]. Acne tends to start in the first few weeks of treatment. It is most active in the first one to two years. After that it often settles, even without treatment [4].",
-        "Australian guidance uses the usual steps [4]. The first step is a retinoid and benzoyl peroxide, used together on the skin [4]. If that is not enough, the next step is a tetracycline taken by mouth, such as doxycycline [4]. For severe or scarring acne, the next step is isotretinoin [4]. This is a stronger retinoid taken by mouth. It is usually managed with a dermatologist (skin specialist) [4]. The three work in different ways. The skin treatment clears pores and reduces bacteria on the skin. Doxycycline calms the inflammation (redness and swelling) that follows. Isotretinoin shrinks the oil glands themselves. That is why it is kept for acne the other options have not controlled."
+        "Australian guidance uses the usual steps [4]. The first step is a retinoid and benzoyl peroxide, used together on the skin [4]. If that is not enough, the next step is a tetracycline taken by mouth, such as doxycycline [4]. For severe or scarring acne, the next step is isotretinoin [4]. This is a stronger retinoid taken by mouth. It is usually managed with a dermatologist (skin specialist) [4]."
       ],
       "nav": "Acne",
       "group": "On testosterone"
@@ -117,7 +117,7 @@
     {
       "h": "Vaginal dryness",
       "body": [
-        "Testosterone lowers the oestrogen your ovaries make. The lining of the vagina needs oestrogen to stay thick and moist. With less oestrogen, the tissue can get thinner and drier, as in menopause. This can cause irritation, dryness or pain with penetration [5]. It tends to build up slowly over time on testosterone, rather than appear suddenly.",
+        "Testosterone lowers the oestrogen your ovaries make. The lining of the vagina needs oestrogen to stay thick and moist. With less oestrogen, the tissue can get thinner and drier, as in menopause. This can cause irritation, dryness or pain with penetration [5].",
         "Low-dose vaginal oestrogen treats the tissue directly. It is used daily for the first two weeks, then twice a week [11]. Product information says very little gets into the blood, so blood oestradiol stays within the usual range after menopause [11]. It acts only where it is used. It does not work against the effects of testosterone in the rest of the body [5]. Vaginal moisturisers do not need a prescription. Some people try them first, as an option that is not a hormone [2]."
       ],
       "nav": "Vaginal dryness",
@@ -127,7 +127,7 @@
       "h": "Facial and body hair",
       "group": "On oestrogen or blockers",
       "body": [
-        "These three sections are for people taking oestrogen, an androgen blocker, or both. Micronised progesterone is part of estradiol-based hormone therapy, not an add-on. It is covered in the [doses guide](#/doses#sec-doses-3).",
+        "These three sections are for people taking oestrogen, an androgen blocker, or both. Micronised progesterone is part of estradiol-based hormone therapy, not an add-on. It is covered in the [doses guide](#/doses/progestogens#sec-doses-progestogens-0).",
         "Oestrogen and androgen blockers lower the effect of testosterone on hair roots (follicles). So facial and body hair usually grows more slowly. The change is gradual, and is largest after one to two years [16]. Hormones work on body hair more than on facial hair. They cannot remove hair that has already grown, so many people also use hair removal [17][16].",
         "Two androgen blockers used in Australia are also approved for unwanted hair growth (hirsutism) in women. They are spironolactone [12] and cyproterone acetate [13]. If you already take one as part of estradiol-based therapy, it is already working on hair growth. It is not usually added a second time for hair.",
         "Shaving, waxing and hair-removal creams are temporary. Laser hair removal and electrolysis give longer-lasting results, but need several sessions [17]. They are procedures, not medicines, so they are not on the PBS [17][18]. Medicare has no item for hair removal [17][18]. You pay for them yourself, and Australian guidance says they are costly [17][18]. If you take isotretinoin for acne, the product information says to avoid waxing, dermabrasion and laser treatment [14]. This applies during the course and for five to six months after it [14]."
@@ -155,7 +155,7 @@
         "Finasteride or dutasteride: it is unclear if they add benefit on top of estradiol-based therapy [17]",
         "Finasteride lowers PSA results, by about half in studies of older men and less in younger men. Tell whoever orders a prostate test [6]"
       ],
-      "note": "Each of these medicines has its own page in the Medicines A–Z with doses, side effects and cost.",
+      "note": "Most of these medicines have their own page in the Medicines A–Z with doses, side effects and cost.",
       "nav": "Scalp hair (oestrogen)"
     },
     {

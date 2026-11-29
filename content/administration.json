@@ -18,7 +18,7 @@
         "The two Australian brands approve different sites, so follow the leaflet for the brand you have. Estradot goes on the abdomen [1]. Estraderm MX goes on the buttock or the lower abdomen [2]. Neither may be applied to the breast or chest tissue. Use clean, dry, hair-free skin, avoid the waistline where a belt or waistband rubs the patch off, and avoid broken or irritated skin. Move to a different spot each time, and leave at least a week before reusing one [3][1][2].",
         "Open the pouch by tearing it. Do not cut it with scissors, which can nick the patch. Peel off the backing without touching the sticky side, press the patch down firmly with your palm for about ten seconds, then run your finger around the edges [3][1].",
         "You can shower and swim with a patch on, though water can lift the edges. If yours lifts, a waterproof dressing over the top can help [3].",
-        "Wash your hands before and after handling a patch. Fold an old one in half, sticky sides together, before you bin it. Sticky residue comes off with a little oil or lotion."
+        "Wash your hands before and after handling a patch [3]. Fold an old one in half, sticky sides together, before you bin it [1]."
       ],
       "list": [
         "Choose two set days a week and keep them",
@@ -26,6 +26,13 @@
         "Press firmly for about 10 seconds and seal the edges",
         "Rotate sites, and leave a week before reusing a spot",
         "Fold used patches in half before binning them"
+      ],
+      "listpics": [
+        "days2",
+        "front:patch-nc",
+        "press",
+        "rotate",
+        "foldbin"
       ],
       "note": "If a patch falls off, press it back on, or put on a new one if it will not stick, on a different clean area of skin, and keep your original change days [3][1]. If one comes off repeatedly, tell your pharmacist. The adhesive varies between brands, and that matters more during a shortage, when brands get substituted [4][5].",
       "nav": "About patches",
@@ -149,6 +156,12 @@
         "Let it dry fully (about 3–5 minutes), then cover it with clothing [6][7]",
         "Wash your hands straight afterwards",
         "Wash the site before close skin contact with children, partners or pets [6][7]"
+      ],
+      "listpics": [
+        "clock0",
+        "drycover",
+        "wash",
+        "washnear"
       ],
       "note": "If you are having a blood test to check your level, ask your prescriber when to have it. For estradiol gel, Testogel and testosterone cream, the blood is usually taken just before that day's dose. For estradiol gel, it is best taken from an arm you did not put gel on. For Testavan, it is taken 2 to 4 hours after applying [26].",
       "nav": "About applying gel",
@@ -317,7 +330,7 @@
         "The reason is a rare reaction called pulmonary oil microembolism, or POME. A small amount of the oil can reach the lungs. It usually shows within minutes, and typically within 30 minutes. The signs are a sudden cough, breathlessness, chest tightness, dizziness or feeling faint. A very rare allergic reaction (anaphylaxis) is also possible [9][11][26].",
         "A 2022 review of 29 studies, covering nearly 8,000 patients, found POME to be rare [13]. Australian standards say most episodes settle on their own within 30 minutes to a few hours, often without treatment [26]. Clinics keep you there because it can be managed and they want to be there if it happens, not because it is likely.",
         "If you feel any of those things, tell staff straight away. Do not wait to see if it passes, and do not walk out to the car park. After you leave, ring 000 if any of these happen [11].",
-        "Afterwards the site can ache for a day or two. Walking about helps, and a warm pack and simple pain relief are fine if your pharmacist says they suit you.",
+        "Afterwards the site can be sore. The leaflet lists injection site reactions, such as pain, bruising or redness, as a less serious side effect [9]. Ask your pharmacist whether simple pain relief suits you.",
         "The usual schedule is a second dose about six weeks after the first (your prescriber decides), then one every 10 to 14 weeks [9][11]. Book the next one before you leave. That one habit prevents most gaps.",
         "If your clinic is new to this injection, there is a free training package for health professionals on the [testosterone undecanoate page](#/medicines/testosterone-undecanoate#sec-med-9). It has a procedure and training guide (covering the ventrogluteal site, slow injection and the wait afterwards), a competency checklist and an adverse event form. You are welcome to download it and take it with you."
       ],
@@ -405,6 +418,12 @@
         "Ask for the plan in writing: product, dose, route, site, how often, and who to call",
         "Ask them to choose your needle and syringe sizes and write those down too; needle length in particular depends on your body",
         "Get a script or a supply arrangement for needles, syringes and a sharps container at the same time"
+      ],
+      "listpics": [
+        "people",
+        "doc",
+        "syrnote",
+        "getkit"
       ],
       "nav": "Learning to self-inject",
       "figure": {
@@ -498,20 +517,25 @@
         "2. Draw up. A glass ampoule snaps open; a rubber-topped vial gets wiped with an alcohol swab first. Draw slowly, because thick oil takes its time.",
         "3. Swap needles. Take the drawing-up needle off and put a fresh injecting needle on. A new needle is sharper and has no oil on the outside, so it hurts less [16].",
         "4. Clear the air. Hold the syringe needle-up, tap until the bubbles rise, and press the plunger gently until they are gone and you are on your dose mark [16].",
-        "5. Clean the site with an alcohol swab and let it dry properly. Injecting through wet alcohol is what makes it sting.",
+        "5. Clean the site with an alcohol swab and let it dry properly.",
         "6. Insert. Intramuscular is straight in at ninety degrees. Subcutaneous is shallower: pinch up a fold of skin if you are lean. For an injection into the muscle, the person who trains you may teach you the Z-track technique: pull the skin firmly to one side before the needle goes in, and hold it there until the needle is out [33].",
-        "7. Inject slowly and steadily. Oil needs time to move, and pushing hard causes most of the soreness afterwards.",
+        "7. Inject slowly and steadily [17].",
         "8. If you are using the Z-track technique, keep holding the skin to the side, wait about 10 seconds, take the needle out, then let go of the skin. Otherwise, take the needle out. Then press gently with clean gauze and cover it [33].",
         "9. Drop the whole syringe and needle straight into the sharps container, without recapping.",
         "Rotate your sites so no patch of skin is used twice in a row [16]. Subcutaneous injections generally go into the stomach, keeping clear of the belly button, or the thigh [16]. For intramuscular injections at home, overseas guidance gives the outer thigh as the usual site [16], and Canberra Health Services' intramuscular injection procedure lists the outer thigh as an intramuscular site [33]. Australian injection guidance no longer treats the buttock as a preferred site, because of how close it sits to the sciatic nerve and large blood vessels [17]. Use the sites the person who trains you shows you.",
-        "A bit of redness, some soreness, a small firm lump that softens over a day or two, and occasionally a bead of blood are all ordinary.",
-        "What is not ordinary: redness spreading or streaking away from the site, pain getting worse rather than better, pus, new blisters, or a fever. Any of those, get it looked at the same day [18].",
-        "If you get hormones without a prescription, [Using hormones without a prescription](#/diy-hormones#sec-diy-hormones-6) explains where to get clean needles and syringes."
+        "Some pain at the injection site is a listed side effect [45].",
+        "Signs of a problem: redness spreading or streaking away from the site, pain getting worse rather than better, pus, new blisters, or a fever. Any of those, get it looked at the same day [18]. A sudden cough, breathlessness, chest pain or swelling of the face just after injecting: call 000 [40][45].",
+        "If you get hormones without a prescription, [Harm reduction for DIY hormones](#/diy-hormones#sec-diy-hormones-6) explains where to get clean needles and syringes."
       ],
       "list": [
         "Ask your prescriber or the person who trains you which syringe, drawing-up needle and injecting needle to use, and write it down [16]",
         "Alcohol swabs, clean gauze or cotton, and a plastic bandage",
         "A proper sharps container, within reach before you start"
+      ],
+      "listpics": [
+        "syrnote",
+        "swabs",
+        "sharps"
       ],
       "note": "If you are ever unsure part-way through, stop and ring the clinic or your pharmacist. Nobody minds the question, and it is a much better outcome than guessing.",
       "nav": "Doing the injection",
@@ -572,18 +596,27 @@
             "text": "Under the skin: use the next number each time, so no patch of skin is used twice in a row. Into the muscle: thigh spots 5 and 6 only, swapping sides."
           }
         ],
-        "seq": {
-          "label": "Order:",
-          "order": [
-            "1",
-            "2",
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "then": "then back to 1"
-        },
+        "seq": [
+          {
+            "label": "Under the skin:",
+            "order": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "then": ", then back to 1."
+          },
+          {
+            "label": "Into the muscle:",
+            "order": [
+              "5",
+              "6"
+            ],
+            "join": "and",
+            "then": ", swapping sides."
+          }
+        ],
         "easyTitle": "Where to inject at home",
         "easy": [
           {
@@ -592,7 +625,7 @@
           },
           {
             "pic": "front:thigh",
-            "text": "Or into the outer part of your thigh."
+            "text": "If you inject into the muscle, you can use the outer part of your thigh."
           },
           {
             "pic": "cycle",
@@ -613,7 +646,7 @@
         "Some prescribers direct estradiol tablets to be taken sublingually, dissolved under the tongue or between the cheek and gum [19]. That changes how fast the medicine gets in and how blood levels rise and fall, which affects blood test results, so only do it if you have been told to [26].",
         "Micronised progesterone capsules are usually taken at night [15][26].",
         "Spironolactone is a diuretic, so it can make you pass more urine [15]. Its leaflet says to take it at the same time each day [30]; ask your pharmacist whether earlier in the day would suit you.",
-        "If you use a dose administration aid (a weekly blister pack made up by your pharmacy), ask whether your hormone medicines can be packed in it. Most tablets can."
+        "If you use a dose administration aid (a weekly blister pack made up by your pharmacy), ask whether your hormone medicines can be packed in it."
       ],
       "nav": "Tablets and capsules"
     },
@@ -632,6 +665,7 @@
       "body": [
         "For daily medicines, leaflets usually say to take a missed dose when you remember. If it is nearly time for the next one, skip the missed dose and carry on. Never take a double dose to catch up [29][30].",
         "For patches, put a new one on as soon as you notice and keep your normal change days [3].",
+        "The Sustanon 250 leaflet says that if you miss a scheduled injection, talk to your doctor or nurse as soon as possible. Never inject a double dose to make up for a missed one [45].",
         "For a missed injection appointment, ring the clinic and rebook rather than waiting for the next scheduled slot.",
         "Missing one dose is not an emergency. Missing them repeatedly is worth mentioning, without embarrassment. The fix is usually a different form, a different schedule, or a reminder that works.",
         "If you are ever about to run out because of cost, a shortage, or an appointment you cannot get, talk to your pharmacist before you stop. Hormone therapy is usually meant to be long term. If your ovaries or testes have been removed, your body needs hormone therapy [26]. International guidance says established hormone therapy should be continued, not interrupted, unless there is a medical reason to stop [20]."
@@ -646,7 +680,7 @@
         "Patches stay in their sealed pouches until you use them; gels and creams keep their caps on and stay upright; ampoules and vials stay in their carton, away from light.",
         "A few have a time limit once dispensed or opened: Estalis patches keep for up to one month below 25°C after the pharmacy hands them over, and a Testavan pump for 60 days after it is first opened. Each medicine page gives its brand's rules [31][32].",
         "Keep everything out of reach of children. Testosterone gel in particular should be stored where a child cannot get to it [7].",
-        "Check the expiry date when you pick up a new supply, especially if shortages have you keeping a buffer at home. Your pharmacist can confirm the storage rules for your brand."
+        "Check the expiry date when you pick up a new supply, especially if shortages have you keeping a buffer at home. Your pharmacist can confirm the storage rules for your brand. Going away? [Travelling with hormones](#/travel) covers flights, customs and storage on the road."
       ],
       "nav": "Storing medicine"
     },
@@ -657,7 +691,7 @@
         "If someone else is pricked by a needle you have used, they should let the wound bleed, wash it with soap and water and rinse well, then cover it with a waterproof dressing [34]. If your blood splashes into someone's eyes, they should take out any contact lenses and rinse the eyes with water [34][35]. Then they should get medical advice straight away: a doctor decides whether treatment is needed to prevent hepatitis B or HIV, and it works best when given early [34][36].",
         "When the container is full, take it to a disposal point: a public sharps bin, or a pharmacy, medical centre or hospital that accepts them. Councils provide many of the public bins, and requirements differ between states [21][22]. In South Australia, the Alcohol and Drug Information Service on 1300 131 340 will tell you your nearest sharps disposal outlet [23].",
         "Unused or expired medicines, such as tablets, patches, gels and leftover ampoules, go back to any community pharmacy under the national Return of Unwanted Medicines program. Every PBS-approved pharmacy has a RUM bin, it is free, and you do not need to explain anything [24].",
-        "Hand them in rather than putting them in the rubbish or flushing them: the TGA advises pharmacy return precisely because domestic bins and sinks are dangerous to other people and harmful to the environment [25]."
+        "Hand them in rather than putting them in the rubbish or flushing them: the TGA advises pharmacy return precisely because domestic bins and sinks are dangerous to other people and harmful to the environment [25]. Flying with needles? [Travelling with hormones](#/travel) explains what airport security needs to see."
       ],
       "list": [
         "Sharps container: rigid, puncture-proof, screw top, kept out of reach",
@@ -928,6 +962,11 @@
       "n": 44,
       "text": "AndroForte 5 (testosterone 5%, 50 mg/mL) transdermal cream, Australian Consumer Medicine Information. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 23 November 2026.",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/androforte-5?cid=65834d57-b1c2-4633-97cd-a53300ff763e"
+    },
+    {
+      "n": 45,
+      "text": "Sustanon 250 (testosterone esters 250 mg/1 mL) injection, Australian Consumer Medicine Information. Therapeutic Goods Administration Product Information and Consumer Medicine Information search (sustanon). Accessed September 2026; listing checked 20 November 2026.",
+      "url": "https://www.ebs.tga.gov.au/ebs/picmi/picmirepository.nsf/PICMI?OpenForm&t=&q=sustanon"
     }
   ]
 }

@@ -66,9 +66,9 @@
       "h": "What to tell the pharmacist, and what to avoid",
       "body": [
         "Tell any pharmacist what hormones you take, including ones bought privately, before you buy anything over the counter.",
-        "Spironolactone raises potassium. Some products can push it higher again. These include anti-inflammatories such as ibuprofen and naproxen, salt substitutes made with potassium, potassium supplements, and some antibiotics. Ask before you buy any of these.",
-        "Cyproterone affects the liver and can raise prolactin (a hormone). So liver tests are part of routine monitoring.",
-        "Testosterone is not a contraceptive. Pregnancy is still possible even when periods have stopped. Testosterone must not be taken in pregnancy.",
+        "Spironolactone raises potassium. Do not use potassium supplements or salt substitutes that contain potassium while taking it [24]. Anti-inflammatory medicines and aspirin can also interact with it [24]. Ask before you buy any of these.",
+        "Cyproterone can affect the liver, so liver tests are checked regularly during treatment [25]. At higher doses it can raise prolactin (a hormone) slightly [25].",
+        "Testosterone is not a contraceptive. Pregnancy is still possible while taking it [26]. Testosterone must not be taken in pregnancy.",
         "You can get needles and syringes from participating South Australian pharmacies. They also take back full sharps containers [16].",
         "If English is not your first language, you can ask for a free interpreter. The Translating and Interpreting Service (TIS National) is on 131 450, 24 hours a day. Pharmacies and doctors can use it. You can also ring it yourself and ask to be put through to your pharmacy. The [Easy Read guides](#/easy) on this site also use plain language for people who find reading hard."
       ],
@@ -78,10 +78,10 @@
     {
       "h": "If you live outside Adelaide",
       "body": [
-        "Order early. Regional and rural pharmacies usually keep less stock. A medicine ordered in from a wholesaler can take a few extra days to arrive. Less common products can take longer, and longer again during a shortage.",
+        "Order early, so your pharmacy has time to get your medicine in.",
         "Electronic prescriptions help. You can use an e-script, or an Active Script List held by a pharmacy you choose. Either lets you send your prescription to any pharmacy in Australia, including one that posts medicines to you. [How electronic prescriptions work](https://www.digitalhealth.gov.au/initiatives-and-programs/electronic-prescriptions) [18].",
-        "Some products must stay cold until they are dispensed. For example, Eligard is kept in the fridge at the pharmacy. So a regional pharmacy may need extra time to have it delivered and kept cold the whole way.",
-        "Many prescribers of gender-affirming hormone therapy see people by telehealth. This can save a long trip, and the prescription can be sent to you electronically.",
+        "Some products must be stored cold. For example, Eligard is stored in a fridge, below 8°C [27].",
+        "Appointments for hormone therapy can be by telehealth, and a first appointment does not have to be face to face [26]. The prescription can then be sent to you electronically [18].",
         "Help with travel. You may live more than 100 km from the nearest relevant specialist. If so, South Australia's Patient Assistance Transport Scheme can help pay for travel and accommodation for specialist appointments. From 1 July 2026, it pays 34.4 cents a kilometre by private car. It pays $110 a night for accommodation ($154 with an approved escort). It covers specialist appointments, not visits to a GP or a pharmacy. [PATS: how to apply](https://www.pats.sa.gov.au/) [19]."
       ],
       "nav": "Outside Adelaide"
@@ -91,7 +91,7 @@
       "body": [
         "Aboriginal and Torres Strait Islander peoples are many nations, each with its own language and culture. Gender diversity has been part of those cultures since long before colonisation. Some Aboriginal and Torres Strait Islander trans and gender diverse people use the words Sistergirl and Brotherboy. These are community identities with their own cultural meaning, not simply translations of trans woman or trans man, and not everyone uses them. The right word is always the one a person uses for themselves. It is fine to ask respectfully.",
         "Aboriginal Community Controlled Health Services are run by and for community. They offer GP care in a culturally safe setting. In Adelaide, [Nunkuwarrin Yunti](https://nunku.org.au/our-services/physical/general-clinic/) runs a general clinic [20]. The [Aboriginal Health Council of South Australia](https://ahcsa.org.au/) lists member services across the state [21]. You can also take a mainstream prescription to any pharmacy. Where a script comes from does not change how it is dispensed.",
-        "If cost is a barrier, ask about the Closing the Gap PBS Co-payment Program. A GP at an Aboriginal health service, or any PBS prescriber, can register you. It lowers or removes the co-payment (the amount you pay) on PBS medicines. The costs guide explains [how Closing the Gap works](#/costs#sec-costs-3).",
+        "If cost is a barrier, ask about the Closing the Gap PBS Co-payment Program. A GP at an Aboriginal health service, or any PBS prescriber, can register you. It lowers or removes the co-payment (the amount you pay) on PBS medicines. The costs guide explains [how Closing the Gap works](#/costs/paying-less#sec-costs-paying-less-1).",
         "There is still little information about gender-affirming medicines written by and for Aboriginal and Torres Strait Islander people. [TransHub's Trans Mob page](https://www.transhub.org.au/social/trans-mob/) connects to Sistergirl and Brotherboy community networks [22], and [Indigenous HealthInfoNet](https://healthinfonet.ecu.edu.au/learn/population-groups/lgbtqisb/) gathers research and resources for LGBTQIA+SB Aboriginal and Torres Strait Islander people [23].",
         "This section is short because reliable information written by community is still scarce. It is not because it matters less. If you know of a resource that should be here, please send it through the [feedback page](#/feedback), which is preferred. Or email gamsaenquiries@gmail.com."
       ],
@@ -230,6 +230,26 @@
       "n": 23,
       "text": "Indigenous HealthInfoNet. LGBTQIA+SB population group resources. Accessed 1 October 2026.",
       "url": "https://healthinfonet.ecu.edu.au/learn/population-groups/lgbtqisb/"
+    },
+    {
+      "n": 24,
+      "text": "Aldactone (spironolactone) tablets, Australian Consumer Medicine Information (sections 2 and 3: potassium supplements, salt substitutes containing potassium, aspirin and non-steroidal anti-inflammatory medicines). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 29 November 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/aldactone?bid=823cb014-8838-4adc-81d7-a53300fd61f9"
+    },
+    {
+      "n": 25,
+      "text": "Androcur (cyproterone acetate) Australian Product Information, sections 4.4 Special warnings and precautions (liver function) and 5.1 Pharmacodynamic properties (prolactin). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 29 November 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/androcur?bid=382f617c-ba3b-4c71-b611-a53300fd619f"
+    },
+    {
+      "n": 26,
+      "text": "AusPATH (Australian Professional Association for Trans Health). Australian Standards of Care for Informed Consent Gender-Affirming Hormone Therapy, version 2 (2026; the document's footer reads \"AusPATH SOC 2025\"). First published 1 December 2025; this PDF is dated 30 April 2026. Accessed 29 November 2026.",
+      "url": "https://auspath.org.au/wp-content/uploads/2026/05/Standards_of_Care_Digital_Final_30_April_2026.pdf"
+    },
+    {
+      "n": 27,
+      "text": "Eligard (leuprorelin acetate) injection, Australian Product Information, sections 4.2 Dose and method of administration and 6.4 Special precautions for storage. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 29 November 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/eligard?cid=51bc673d-b178-4280-b873-a53300ff2ce3"
     }
   ]
 }

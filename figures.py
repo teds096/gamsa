@@ -314,7 +314,9 @@ def _bodypic(view, mode):
     if mode == "patch":
         sp = [(27, 43.5), (37, 43.5)] if view == "front" else [(25.5, 46), (38.5, 46)]   # lower belly / buttocks, as F01 (17 Oct)
         o += [f'<circle class="k-pf" cx="{x}" cy="{y}" r="3"/>' for x, y in sp]
-    elif mode == "not-chest":
+    if mode in ("not-chest", "patch-nc"):   # patch-nc (v21): lower-abdomen patch spots and the crossed-out chest together
+        if mode == "patch-nc":
+            o += [f'<circle class="k-pf" cx="{x}" cy="43.5" r="3"/>' for x in (27, 37)]
         o.append('<g class="k-pn"><rect x="22" y="20" width="20" height="13" rx="4"/><path d="M28 23l8 8m0-8-8 8"/></g>')
     elif mode == "not-gel":
         o.append('<g class="k-pn"><rect x="23" y="19" width="18" height="10" rx="4"/><path d="M29 21l6 6m0-6-6 6"/>'
@@ -399,12 +401,16 @@ def r_body_map(d, U):
     sides = "".join(f'<p class="gf-side"><b>{E(v["label"])}</b>' + (f'<span>{E(v["note"])}</span>' if v.get("note") else "") + "</p>"
                     for v in d["views"])
     seq = ""
-    if d.get("seq"):
-        s = d["seq"]
+    # seq: one order, or a list of orders (v21.0: under the skin and into the muscle); "join" swaps the arrow for a word
+    for s in (d["seq"] if isinstance(d.get("seq"), list) else [d["seq"]] if d.get("seq") else []):
         # inline chips (so Read aloud hears "Order: 1 2 3 ..."), each arrow kept with the number after it
         ch = [f'<b class="gf-chip">{E(x)}</b>' for x in s["order"]]
-        chips = ch[0] + "".join(f' <span class="gf-nw"><span class="gf-arr" aria-hidden="true">→</span> {c}</span>' for c in ch[1:])
-        seq = f'<p class="gf-seq"><b>{E(s["label"])}</b> {chips} {E(s["then"])}</p>'
+        if s.get("join"):
+            chips = f' {E(s["join"])} '.join(ch)
+        else:
+            chips = ch[0] + "".join(f' <span class="gf-nw"><span class="gf-arr" aria-hidden="true">→</span> {c}</span>' for c in ch[1:])
+        th = s.get("then", "")
+        seq += f'<p class="gf-seq"><b>{E(s["label"])}</b> {chips}{"" if th[:1] in ",." else " "}{E(th)}</p>'
     words = key_list(d, U) + seq + notes(d)
     pic = f'<div class="gf-art gf-bod">{art}{pins}</div><div class="gf-sides">{sides}</div>' + long_p(d, U)
     if n == 1:
@@ -463,6 +469,32 @@ PICS.update({
     "doc": '<path class="k-p" d="M14 6h25l11 11v41H14z"/><path class="k-pl" d="M39 6v11h11M21 29h22M21 38h22M21 47h13"/>',
     "curve": '<path class="k-pl" d="M8 6v48h50"/><path class="k-pl" d="M12 46C15 20 19 12 24 14S38 38 47 44"/><circle class="k-pf" cx="47" cy="44" r="4.5"/>',
     "pills": '<g transform="rotate(-35 22 22)"><rect class="k-p" x="6" y="14" width="32" height="16" rx="8"/><path class="k-pl" d="M22 14v16"/></g><path class="k-p" d="M25 42v7c0 4.4 7.7 8 17 8s17 -3.6 17 -8v-7"/><ellipse class="k-p" cx="42" cy="42" rx="17" ry="8"/><path class="k-pl" d="M34.4 39.2L49.6 44.8"/>',
+})
+# v21 (Ted, 26 Nov 2026, look B): step pictures beside the How-to-use lists (content "listpics"); each shows only its step's words
+PICS.update({
+    "days2": '<rect class="k-p" x="8" y="12" width="48" height="44" rx="6"/><path class="k-pl" d="M8 24h48M20 6v12M44 6v12M13 34h4M33 34h4M43 34h4M23 46h4M33 46h4"/>'
+             '<circle class="k-pf" cx="25" cy="34" r="4.5"/><circle class="k-pf" cx="15" cy="46" r="4.5"/>',
+    "press": '<path class="k-pl" d="M4 56h56M20 6v24M13 23l7 7 7-7M44 6v24M37 23l7 7 7-7"/><rect class="k-p" x="10" y="38" width="44" height="14" rx="5"/>'
+             '<rect class="k-za" x="21" y="42" width="22" height="6" rx="2"/>',
+    "rotate": '<circle class="k-pf" cx="16" cy="16" r="7"/><circle class="k-p" cx="48" cy="16" r="7"/><circle class="k-p" cx="48" cy="48" r="7"/><circle class="k-p" cx="16" cy="48" r="7"/>'
+              '<path class="k-pl" d="M26 16h12M34 12l4 4-4 4M48 26v12M44 34l4 4 4-4M38 48H26M30 44l-4 4 4 4"/>',
+    "foldbin": '<rect class="k-p" x="4" y="30" width="28" height="24" rx="4"/><path class="k-pl" d="M18 30v24" stroke-dasharray="3 3"/>'
+               '<path class="k-pl" d="M27 25c-2-9-16-9-18 0M5 21l4 4 4-3"/>'
+               '<path class="k-p" d="M39 26h20l-3 30H42z"/><path class="k-pl" d="M36 22h26M45 18h8M46 32v18M52 32v18"/>',
+    "clock0": '<circle class="k-p" cx="32" cy="32" r="25"/><path class="k-pl" d="M32 32V15M32 32l11 7M32 9v4M55 32h-4M32 55v-4M9 32h4"/>',
+    "drycover": '<circle class="k-p" cx="15" cy="18" r="11"/><path class="k-za" d="M15 18V7A11 11 0 0 1 26 18Z"/><path class="k-pl" d="M15 18V10M12 3h6"/>'
+                '<path class="k-p" d="M33 20l-9 5-4 9 6 3 3-5v22h20V32l3 5 6-3-4-9-9-5c-1.5 3-3.5 4.5-6 4.5s-4.5-1.5-6-4.5z"/>',
+    "washnear": '<path class="k-za" d="M14 6c-3 4-4 6.5-4 8a4 4 0 0 0 8 0c0-1.5-1-4-4-8z"/><path class="k-za" d="M26 14c-3 4-4 6.5-4 8a4 4 0 0 0 8 0c0-1.5-1-4-4-8z"/>'
+                '<circle class="k-p" cx="44" cy="20" r="8"/><path class="k-p" d="M29 58c0-12 7-20 15-20s15 8 15 20z"/>'
+                '<circle class="k-p" cx="18" cy="38" r="6"/><path class="k-p" d="M6 58c0-9 5-14 12-14s12 5 12 14z"/>',
+    "syrnote": '<path class="k-p" d="M6 22h22l8 8v28H6z"/><path class="k-pl" d="M12 36h16M12 44h16M12 52h10"/>'
+               '<g transform="rotate(-45 44 22)"><rect class="k-p" x="30" y="16" width="24" height="12" rx="2"/><path class="k-pl" d="M54 22h10M22 22h8M22 16v12M38 16v5M45 16v5"/></g>',
+    "sharps": '<path class="k-p" d="M16 24h32l-3 34H19z"/><rect class="k-p" x="12" y="14" width="40" height="10" rx="3"/><path class="k-pl" d="M25 19h14"/>'
+              '<rect class="k-za" x="20" y="34" width="24" height="12" rx="2"/>',
+    "getkit": '<g transform="rotate(-45 18 22)"><rect class="k-p" x="6" y="17" width="22" height="10" rx="2"/><path class="k-pl" d="M28 22h9M0 22h6M0 17v10M14 17v4"/></g>'
+              '<path class="k-p" d="M34 34h24l-2 24H36z"/><rect class="k-p" x="31" y="27" width="30" height="7" rx="2.5"/><rect class="k-za" x="39" y="41" width="14" height="8" rx="2"/>',
+    "swabs": '<rect class="k-p" x="6" y="8" width="28" height="28" rx="4"/><path class="k-pl" d="M6 16h28" stroke-dasharray="3 3"/><circle class="k-za" cx="20" cy="26" r="5"/>'
+             '<g transform="rotate(-30 44 46)"><rect class="k-p" x="24" y="38" width="40" height="16" rx="8"/><rect class="k-pl" x="38" y="41" width="12" height="10" rx="2"/></g>',
 })
 
 
@@ -606,6 +638,15 @@ def r_chart_timeline(d, U):
     """time on one proportional axis. form "rows": one track per row with dose dots, due windows or a daily line;
     form "milestones": one track with events and a dotted carry-on, words in an ordered list; form "curve": a level
     over time (SVG) with numbered pins and a key"""
+    if d["form"] == "stages":   # v21 (Ted, 26 Nov 2026, look A): per lane, boxes in time order joined by arrows, a bar underneath; all words, no Enlarge
+        lanes = []
+        for i, ln in enumerate(d["lanes"]):
+            st = "".join(f'<li><p class="gf-when">{E(s["when"])}</p><ul class="gf-sti" role="list">'
+                         + "".join(f"<li>{E(x)}</li>" for x in s["items"]) + "</ul></li>" for s in ln["stages"])
+            lanes.append(f'<div class="gf-lane"><p class="gf-ln" id="{U}-l{i}">{E(ln["head"])}</p>'
+                         f'<ol class="gf-stg" aria-labelledby="{U}-l{i}">{st}</ol><div class="gf-kb"><span>{E(ln["bar"])}</span></div></div>')
+        return wrap(d, U, head(d, U, d["long"]).replace('class="gf-s"', f'class="gf-s" id="{U}-d"')
+                    + f'<div class="gf-bd" role="group" aria-label="{A(d["alt"])}">{"".join(lanes)}</div>')
     ax = d.get("axis", {})
     lo, hi = ax.get("from", 0), ax.get("to", 1)
     if d["form"] == "rows":
@@ -751,8 +792,10 @@ def problems(d):
     for k in need.get(d.get("type"), ()):
         if not d.get(k):
             p.append(f"missing {k}")
-    if d.get("type") == "chart-timeline" and d.get("form") not in ("rows", "milestones", "curve"):
-        p.append("chart-timeline needs form rows, milestones or curve")
+    if d.get("type") == "chart-timeline" and d.get("form") not in ("rows", "milestones", "curve", "stages"):
+        p.append("chart-timeline needs form rows, milestones, curve or stages")
+    if d.get("form") == "stages" and not d.get("lanes"):
+        p.append("missing lanes")
     for e in d.get("easy", []):
         if e.get("pic") not in PICS and ":" not in e.get("pic", ""):
             p.append(f"unknown pictogram {e.get('pic')!r}")

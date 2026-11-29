@@ -3,7 +3,7 @@
   "intro": [
     "Who made this site and why, what is on it, how the pages are written, checked and kept up to date, and what to do if something is wrong."
   ],
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "sections": [
     {
       "h": "Who made this site and why",
@@ -13,6 +13,13 @@
         "GAMSA was established by Theodore South, a registered pharmacist in Adelaide, in response to two recurring problems: a lack of clear, accessible information on gender-affirming hormone therapy, and repeated shortages of the medicines used for it and alongside it. It exists to fill those gaps for trans and gender diverse people in South Australia, and for the families, friends and clinicians who support them. It brings reliable information together in one place, written in plain language and referenced to the Australian standards of care, the Product Information, the PBS and the TGA. GAMSA is independent, non-commercial and free to use. Built for the community, by a member of the community.",
         "With special thanks to Theodore's brother, Tobin, for providing the software tools that help build and check this site."
       ]
+    },
+    {
+      "h": "Conflicts of interest",
+      "paras": [
+        "Theodore South writes and maintains GAMSA in his own time. It is independent of his employer. He receives no payment, gifts or sponsorship from any pharmacy, clinic or medicine company. Family and friends read the site and gave feedback before it was published. This is not a formal clinical review, and no independent clinical reviewer has been appointed yet."
+      ],
+      "bullets": []
     },
     {
       "h": "Who this site is for",
@@ -135,7 +142,7 @@
     {
       "h": "Complaints",
       "paras": [
-        "Please send any complaint about this site through the [feedback form](#/feedback). It is the only way to make a complaint to GAMSA, so that every complaint is recorded and answered. If you are not satisfied with the reply, you can go to:"
+        "Please send any complaint about this site through the [feedback form](#/feedback), or email gamsaenquiries@gmail.com if the form does not work for you. Both are recorded and answered. If you are not satisfied with the reply, you can go to:"
       ],
       "bullets": [
         "**Health and Community Services Complaints Commissioner (HCSCC SA)**: independent complaints about health services in South Australia, including pharmacists. [HCSCC website](https://www.hcscc.sa.gov.au/).",
@@ -157,5 +164,6 @@
         "**Spam check on forms:** the feedback and report forms use Cloudflare Turnstile to stop spam. It is outside our control. It may not work with some screen readers, voice control, switch access, older browsers or strict privacy settings. If it blocks you, email gamsaenquiries@gmail.com instead."
       ]
     }
-  ]
+  ],
+  "references": []
 }

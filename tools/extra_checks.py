@@ -294,7 +294,7 @@ def figures():
         import socket; s_ = socket.socket(); up = s_.connect_ex(("127.0.0.1", 8767)) == 0; s_.close()
         if not up: raise RuntimeError("local server not running")
         from playwright.sync_api import sync_playwright
-        routes = sorted({"/using", "/using/clinic-injection", "/using/patches", "/costs", "/doses", "/monitoring", "/terminology", "/where-to-start", "/diy-hormones"} | {"/easy/" + g["id"] for g in c["easyread"]["guides"] for s in g["sections"] if s.get("figure")}
+        routes = sorted({"/using", "/using/clinic-injection", "/using/patches", "/costs", "/doses", "/monitoring", "/doses/oestrogen", "/doses/testosterone", "/costs/at-the-counter", "/costs/paying-less", "/costs/brands", "/monitoring/timing", "/terminology", "/where-to-start", "/diy-hormones", "/health-checks", "/travel", "/low-dose", "/stopping"} | {"/easy/" + g["id"] for g in c["easyread"]["guides"] for s in g["sections"] if s.get("figure")}
                         | {"/medicines/estradiol-patches", "/medicines/estradiol-tablets", "/medicines/cyproterone-acetate"})
         with sync_playwright() as p:
             b = p.chromium.launch(**({"executable_path": CHROME} if CHROME else {}))
@@ -339,7 +339,10 @@ def browser_checks():
                  "how much does testosterone cost": "cost", "cant find my medicine": "supply",   # v19.7: plain questions
                  "start hormones": "where to start with hormones", "starting hormones": "where to start with hormones", "HRT": "where to start with hormones",
                  "first appointment": "where to start with hormones", "informed consent": "where to start with hormones",   # v20.0: patient page before the GP guide
-                 "terminology": "words and terms", "pronouns": "words and terms", "injection at home": "injecting testosterone at home"}
+                 "terminology": "words and terms", "pronouns": "words and terms", "injection at home": "injecting testosterone at home",
+                 "pap smear": "health checks and screening", "mammogram": "health checks and screening", "airport": "travelling with hormones",   # v21.0 item 14: everyday words
+                 "microdose": "low-dose and non-binary", "enby": "low-dose and non-binary", "coming off": "stopping or pausing", "detransition": "stopping or pausing",
+                 "testostrone": "testosterone", "spiro": "spironolactone", "estrodial": "estradiol", "jab": "inject"}
         bad = []
         for q, want in cases.items():
             pg.goto(f"{B}/search?q={q}"); pg.wait_for_timeout(300)
@@ -636,9 +639,9 @@ def hc_sweep(routes=None, limit=None):
     out(not bad, "high contrast sweep", "; ".join(bad[:8]) + (f" (+{len(bad)-8} more)" if len(bad) > 8 else "") if bad else
         f"{n} page loads (HC light and dark, 1280 and 390 px), menus and Accessibility panel open: no contrast failures")
 
-KEY_PAGES = ("/", "/about", "/costs", "/doses", "/using", "/using/clinic-injection", "/pharmacy", "/supply", "/parents", "/starting-hormones", "/terminology", "/where-to-start", "/diy-hormones", "/easy/getting", "/easy/shortage")
-READ_PATIENT = {"wheretostart": "/where-to-start", "diyhormones": "/diy-hormones", "terminology": "/terminology", "parents": "/parents", "costs": "/costs", "dosing": "/doses",
-                "pharmacy": "/pharmacy", "monitoring": "/monitoring", "related": "/related-care", "addons": "/add-on-therapies", "administration": "/using (all six pages)", "allies": "/ally-guide"}
+KEY_PAGES = ("/", "/about", "/costs", "/costs/paying-less", "/doses", "/doses/testosterone", "/monitoring/estradiol", "/using", "/using/clinic-injection", "/pharmacy", "/supply", "/parents", "/starting-hormones", "/terminology", "/where-to-start", "/diy-hormones", "/health-checks", "/travel", "/low-dose", "/stopping", "/easy/getting", "/easy/shortage")
+READ_PATIENT = {"wheretostart": "/where-to-start", "diyhormones": "/diy-hormones", "healthchecks": "/health-checks", "travel": "/travel", "lowdose": "/low-dose", "stopping": "/stopping", "terminology": "/terminology", "parents": "/parents", "costs": "/costs (all six pages)", "dosing": "/doses (all six pages)",
+                "pharmacy": "/pharmacy", "monitoring": "/monitoring (all seven pages)", "related": "/related-care", "addons": "/add-on-therapies", "administration": "/using (all six pages)", "allies": "/ally-guide"}
 READ_CLIN = {"startinghormones": "/starting-hormones", "clinicians": "/clinician-guide"}
 def _rtext(x):
     """All reader-facing strings in a content block (headings, paragraphs, lists, notes, table cells, Easy Read lines), without citations or link targets."""
