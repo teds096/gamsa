@@ -748,8 +748,8 @@ def _upd_static(body, view, path, hd=None):
     c = L[0]; y, mo, d = c["date"].split("-")
     short = f'{int(d)} {["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][int(mo)-1]} {y}'
     _us = " upd-s" if hd and body.startswith('<div class="page-head"', ph) else ""
-    note = (f'<aside class="upd upd-b{_us}" aria-label="Recent change"><span class="upd-tag">Updated</span><p><b>{short}:</b> '
-            f'{H.escape(c["text"])} <a href="/changes">What’s changed</a></p></aside>')
+    note = (f'<aside class="upd upd-b{_us}" aria-label="Recent change">Updated {short} · '   # Ted, 30 Nov 2026: small pill, date and link only
+            f'<a href="/changes">What’s changed</a></aside>')
     return body[:i] + note + body[i:]
 
 

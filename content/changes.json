@@ -1,6 +1,12 @@
 [
   {
     "date": "2026-11-30",
+    "version": "v21.0.4",
+    "pages": [],
+    "text": "The Updated note at the top of pages is now a small line with the date and a link to what changed."
+  },
+  {
+    "date": "2026-11-30",
     "version": "v21.0.3",
     "pages": [
       "/downloads"

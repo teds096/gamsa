@@ -1697,12 +1697,12 @@
   .chg-list .chg-pg{margin:0 0 4px;font:700 16.5px/1.4 var(--x-fh);} .chg-list .chg-pg a{color:var(--x-brand);}
   .foot-copy{margin-top:10px;} .foot-copy a{display:inline-block;min-height:24px;padding:4px 0;color:inherit;text-decoration:underline;text-underline-offset:3px;}
   .upd a{font-weight:700;}
-  .upd-b{display:flex;gap:12px;align-items:flex-start;margin:20px 0 28px;padding:12px 16px;border-radius:14px;background:var(--x-surface);border:1px solid var(--x-line);border-left:5px solid var(--green);}
+  .upd-b{display:flex;flex-wrap:wrap;width:fit-content;max-width:100%;gap:4px 8px;align-items:center;margin:20px 0 28px;padding:6px 14px 6px 12px;border-radius:999px;background:var(--x-surface);border:1px solid var(--x-line);border-left:4px solid var(--green);font:600 .85em/1.3 var(--x-fb);color:var(--x-ink);}   /* Ted, 30 Nov 2026, option A "small pill": just the date and a link to What's changed */
   .upd-b .upd-tag,.er-upd{flex:none;font:800 12px/1 var(--x-fb);letter-spacing:.06em;text-transform:uppercase;color:var(--green);background:var(--green-soft);border-radius:999px;padding:6px 10px;margin-top:1px;}
   .er-upd{display:inline-block;margin:14px 0 0;font-size:15px;}
   .upd-b p{margin:0;font-size:15.5px;line-height:1.5;color:var(--x-ink);}
   html.dark .upd-b{border-left-color:#7FCFA0;} html.dark .upd-b .upd-tag,html.dark .er-upd{color:#9FE0B8;background:#173326;}
-  @media (max-width:560px){.upd-b{flex-direction:column;gap:8px;}}
+  @media (max-width:560px){.upd-b{gap:4px 6px;}}
   /* v19.5 R2 (Ted, 7 Nov 2026: "remove some of the spacing between text and boxes, but still keep a small margin"): one small, even gap at the top of pages */
   html .view.view .page-head{margin-bottom:18px!important;row-gap:8px;}
   .page-head .stamp,.page-head .statusline{margin:0;}
@@ -5153,7 +5153,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     var L=chgAll().filter(function(c){ return (c.pages||[]).indexOf(r)>-1 && now-Date.parse(c.date+"T00:00:00")<=92*864e5; }); if(!L.length) return gone();
     var c=L[0], ph=v.querySelector(":scope > .page-head, :scope > .er-cover"); if(!ph) return gone();
     var x=document.createElement("aside"); x.className="upd upd-b"; x.setAttribute("aria-label","Recent change");
-    x.innerHTML='<span class="upd-tag">Updated</span><p><b>'+chgShort(c.date)+':</b> '+esc(c.text)+' <a href="#/changes">What’s changed</a></p>';
+    x.innerHTML='Updated '+chgShort(c.date)+' · <a href="#/changes">What’s changed</a>';   /* Ted, 30 Nov 2026: small pill, date and link only (build.py _upd_static writes the same text) */
     if(old && old.textContent===x.textContent && ph.nextElementSibling===old){ old.className=x.className; fixLinks(old); return; }   /* the note build.py wrote: keep it (no late repaint) */
     gone(); ph.parentNode.insertBefore(x, ph.nextSibling);
     fixLinks(x);
