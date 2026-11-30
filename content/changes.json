@@ -1,5 +1,21 @@
 [
- {
+  {
+    "date": "2026-11-30",
+    "version": "v21.0.2",
+    "pages": [
+      "/downloads"
+    ],
+    "text": "Printables now name GAMSA as the author and show the date they were last reviewed. Card page counts corrected."
+  },
+  {
+    "date": "2026-11-30",
+    "version": "v21.0.2",
+    "pages": [
+      "/feedback"
+    ],
+    "text": "After you send feedback, the page now says a reply may take some time."
+  },
+  {
   "date": "2026-11-29",
   "version": "v21.0.1",
   "pages": [],

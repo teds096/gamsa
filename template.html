@@ -2837,7 +2837,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
       email:document.getElementById("fbEmail").value.trim(), page:fbFrom,
       website:document.getElementById("fbSite").value, token:token})})
     .then(function(r){ return r.ok ? r.json() : Promise.reject(r.status); })
-    .then(function(){ fbForm.reset(); fbSay("Thank you \u2014 your feedback has been sent.","ok"); })
+    .then(function(){ fbForm.reset(); fbSay("Thank you. Your feedback has been sent. If you asked for a reply, it may take some time.","ok"); })
     .catch(function(){ fbSay("Sorry, that did not send. Please try again in a moment.","err"); })
     .then(function(){ btn.disabled=false; if(window.turnstile && fbWidget!==null) window.turnstile.reset(fbWidget); });
   });
