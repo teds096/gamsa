@@ -2,35 +2,20 @@
   "about": "Weekly totals from Cloudflare Web Analytics for gamsa.au, newest week first. Estimates (Cloudflare samples). Totals only: no IP addresses or visitor-level data; entries under 3 page views are folded into (other). Written by tools/analytics.py.",
   "site": "gamsa.au and www.gamsa.au",
   "weekStarts": "Monday 00:00 Adelaide time",
-  "updated": "2026-11-23T11:16:24Z",
+  "updated": "2026-11-30T12:19:40Z",
   "weeks": [
     {
-      "week": "2026-11-16",
-      "from": "2026-11-15T13:30:00Z",
-      "to": "2026-11-22T13:30:00Z",
-      "pageViews": 108,
-      "visits": 65,
+      "week": "2026-11-23",
+      "from": "2026-11-22T13:30:00Z",
+      "to": "2026-11-29T13:30:00Z",
+      "pageViews": 70,
+      "visits": 58,
       "botsExcluded": true,
       "topPages": [
         {
           "path": "/",
-          "views": 37,
-          "visits": 31
-        },
-        {
-          "path": "/admin",
-          "views": 11,
-          "visits": 5
-        },
-        {
-          "path": "/medicines/testosterone-undecanoate",
-          "views": 6,
-          "visits": 3
-        },
-        {
-          "path": "/medicines",
-          "views": 5,
-          "visits": 0
+          "views": 34,
+          "visits": 32
         },
         {
           "path": "/medicines/estradiol-patches",
@@ -38,73 +23,122 @@
           "visits": 5
         },
         {
-          "path": "/starting-hormones",
-          "views": 5,
-          "visits": 4
-        },
-        {
-          "path": "/costs",
+          "path": "/using/injecting-at-home",
           "views": 4,
           "visits": 3
         },
         {
-          "path": "/supply",
-          "views": 3,
-          "visits": 0
-        },
-        {
-          "path": "/medicines/estradiol-gel",
-          "views": 3,
-          "visits": 2
-        },
-        {
-          "path": "/about",
-          "views": 3,
-          "visits": 2
-        },
-        {
           "path": "(other)",
-          "views": 26,
-          "visits": 10
+          "views": 27,
+          "visits": 18
         }
       ],
       "topReferrers": [
         {
           "host": "(none or direct)",
-          "views": 47,
-          "visits": 47
+          "views": 45,
+          "visits": 45
         },
         {
           "host": "(inside gamsa.au)",
-          "views": 43,
+          "views": 12,
           "visits": 0
         },
         {
           "host": "www.bing.com",
-          "views": 4,
-          "visits": 4
-        },
-        {
-          "host": "duckduckgo.com",
-          "views": 4,
-          "visits": 4
+          "views": 8,
+          "visits": 8
         },
         {
           "host": "(other)",
-          "views": 10,
-          "visits": 10
+          "views": 5,
+          "visits": 5
         }
       ],
       "topCountries": [
         {
           "country": "AU",
-          "views": 89,
-          "visits": 46
+          "views": 37,
+          "visits": 25
         },
         {
           "country": "US",
-          "views": 19,
-          "visits": 19
+          "views": 24,
+          "visits": 24
+        },
+        {
+          "country": "IE",
+          "views": 5,
+          "visits": 5
+        },
+        {
+          "country": "(other)",
+          "views": 4,
+          "visits": 4
+        }
+      ]
+    },
+    {
+      "week": "2026-11-16",
+      "from": "2026-11-15T13:30:00Z",
+      "to": "2026-11-22T13:30:00Z",
+      "pageViews": 90,
+      "visits": 60,
+      "botsExcluded": true,
+      "topPages": [
+        {
+          "path": "/",
+          "views": 40,
+          "visits": 40
+        },
+        {
+          "path": "/medicines/doxycycline",
+          "views": 10,
+          "visits": 0
+        },
+        {
+          "path": "/admin",
+          "views": 10,
+          "visits": 10
+        },
+        {
+          "path": "/medicines/estradiol-patches",
+          "views": 10,
+          "visits": 10
+        },
+        {
+          "path": "/supply",
+          "views": 10,
+          "visits": 0
+        },
+        {
+          "path": "/alerts",
+          "views": 10,
+          "visits": 0
+        }
+      ],
+      "topReferrers": [
+        {
+          "host": "(none or direct)",
+          "views": 60,
+          "visits": 60
+        },
+        {
+          "host": "(inside gamsa.au)",
+          "views": 30,
+          "visits": 0
+        }
+      ],
+      "topCountries": [
+        {
+          "country": "AU",
+          "views": 50,
+          "visits": 20
+        },
+        {
+          "country": "US",
+          "views": 40,
+          "visits": 40
         }
       ]
     },
