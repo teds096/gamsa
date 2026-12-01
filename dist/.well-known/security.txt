@@ -1,0 +1,4 @@
+Contact: mailto:gamsaenquiries@gmail.com
+Expires: 2027-07-31T23:59:00+09:30
+Preferred-Languages: en
+Canonical: https://gamsa.au/.well-known/security.txt
