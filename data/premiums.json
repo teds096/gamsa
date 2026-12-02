@@ -1,5 +1,5 @@
 {
- "checkedAt": "29 Nov 2026",
+ "checkedAt": "2 Dec 2026",
  "rows": [
   {
    "brand": "Aldactone",
@@ -872,8 +872,12 @@
    "general": "$25.00",
    "brands": [
     {
+     "name": "Adapax",
+     "sub": true
+    },
+    {
      "name": "Epiduo",
-     "sub": false
+     "sub": true
     }
    ]
   },
@@ -885,8 +889,12 @@
    "general": "$25.00",
    "brands": [
     {
+     "name": "Adapax",
+     "sub": true
+    },
+    {
      "name": "Epiduo",
-     "sub": false
+     "sub": true
     }
    ]
   },
