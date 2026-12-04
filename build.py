@@ -392,7 +392,8 @@ REVIEWED_ISO = datetime.datetime.strptime(medinfo.get("reviewed", "3 October 202
 AUTHOR = {"@type": "Person", "name": "Theodore South", "jobTitle": "Registered pharmacist",
           "hasCredential": "BPharm (Hons)"}
 ORG = {"@type": "Organization", "name": "Gender-Affirming Medicines South Australia",
-       "alternateName": "GAMSA", "url": SITE + "/", "logo": SITE + "/og-image.png"}
+       "alternateName": "GAMSA", "url": SITE + "/", "logo": SITE + "/og-image.png",
+       "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "gamsaenquiries@gmail.com", "availableLanguage": "en-AU"}}
 
 def head(title, desc, path, extra=""):
     url = SITE + path
@@ -838,7 +839,8 @@ for path, title in TITLES.items():
         schema = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": title,
                   "url": SITE + path, "description": desc, "inLanguage": "en-AU",
                   "author": AUTHOR, "publisher": ORG}
-        if path in REVIEW_ISO: schema.update({"reviewedBy": AUTHOR, "lastReviewed": REVIEW_ISO[path]})   # v19.7 B4
+        _rd = REVIEW_ISO.get(path, REVIEWED_ISO)   # v19.7 B4; v21.1 1a
+        schema.update({"reviewedBy": AUTHOR, "lastReviewed": _rd, "dateModified": _rd})
     write(path, title, desc, VIEWID[path], schema, noindex=(path == "/search"), full=SEOT.get(path))
     if path != "/search": urls.append(path)   # /sightings and /feedback indexed too (v18.1.1, Ted 15 Oct); /search stays noindex
 
@@ -870,6 +872,7 @@ for m in medinfo["medicines"]:
         if txt: faq.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": txt}})
     for x in seo.get("faq", []):   # v19.5 R5b: questions people search for, answered from facts already on the page
         faq.append({"@type": "Question", "name": x["q"], "acceptedAnswer": {"@type": "Answer", "text": x["a"]}})
+    page_ld["dateModified"] = page_ld["lastReviewed"]   # v21.1 1a
     schema = {"@context": "https://schema.org", "@graph": [page_ld] + ([{"@type": "FAQPage", "mainEntity": faq}] if faq else [])}
     _s0 = (m.get("sections") or [None])[0]
     _pr = "" if not _s0 or (_s0.get("h") == "What is monitored" and m.get("bloodTests")) else _pre("med", _s0, C=lambda t: _ct(t, "med-" + m["id"]))[0]
@@ -881,7 +884,8 @@ for g in content["easyread"]["guides"]:
     desc = where_desc(g["title"] + " — " + g["subtitle"] + ". An Easy Read guide in short sentences with pictures.")
     write(path, g["title"] + " (Easy Read)", desc, "v-easy-guide",
           {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": g["title"] + " (Easy Read)",
-           "url": SITE + path, "description": desc, "inLanguage": "en-AU", "author": AUTHOR, "publisher": ORG}, nojs=_nj_easy(g),
+           "url": SITE + path, "description": desc, "inLanguage": "en-AU", "author": AUTHOR, "publisher": ORG,
+           "dateModified": REVIEWED_ISO, "lastReviewed": REVIEWED_ISO, "reviewedBy": AUTHOR}, nojs=_nj_easy(g),
           hd=_hd_easy(g, g.get("subtitle", ""), g.get("checked") or g.get("updated")))
     urls.append(path)
 

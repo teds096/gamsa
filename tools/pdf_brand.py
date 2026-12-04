@@ -6,7 +6,7 @@ Finds each PDF's teal title band, puts the logo (vector, from static/logo.svg) a
 text is, and draws the gradient stripe under it, as on the site header. Safe to re-run: stamped files are
 skipped. Sets each PDF's document title (shown in the browser tab, read by screen readers). Also rebuilds the
 training package zip from the stamped PDFs. Locked PDFs (R2, 7 Nov 2026: fill and print only) are
-checked and skipped, never re-saved, so the lock stays.
+checked and skipped, never re-saved, so the lock stays. pdf_a11y.py then makes the accessibility fixes and locks again.
 """
 import pathlib, zipfile
 import pymupdf as fitz
@@ -71,6 +71,7 @@ def main():
     logo = fitz.open(stream=fitz.open(stream=svg, filetype="svg").convert_to_pdf(), filetype="pdf")
     pdfs = sorted(S.glob("*/*.pdf"))
     for p in pdfs: print(p.relative_to(S), "-", brand(p, logo), "-", title(p))
+    import pdf_a11y; pdf_a11y.main(pdfs)   # v21.1: link names, heading levels, then locks again; before the zip is rebuilt
     z = S / "clinicians/testosterone-undecanoate-im-training-package.zip"
     if z.exists():
         # read everything first (opening for "w" truncates the zip); PDFs come from the loose files, anything else
