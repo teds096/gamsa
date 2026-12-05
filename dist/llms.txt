@@ -1,0 +1,73 @@
+# Gender-Affirming Medicines South Australia (GAMSA)
+
+> Independent, referenced information on gender-affirming medicines in South Australia: supply and shortages, PBS costs, doses and how to use each form.
+
+GAMSA is independent and non-commercial, and it is free to use. It has no funding, no advertising and no sponsors. It is not linked to any clinic, pharmacy, drug company, government body or advocacy group.
+
+Who this site is for: people who take, or are thinking about, gender-affirming hormone therapy, and their families and supporters; pharmacists, nurses, GPs and other prescribers who want a clear, sourced reference.
+
+Sources: the AusPATH 2026 standards of care, the Australian Product Information for each medicine, the PBS and the TGA. A pharmacist checks every statement against its source before it goes on the site. Supply status is read from the TGA shortages database every morning. Each medicine page shows the date it was last reviewed.
+
+General information, not medical advice. It cannot replace your prescriber or pharmacist, who know your history. In an emergency call 000.
+
+Contact: if something is wrong, out of date or missing, [send feedback](https://gamsa.au/feedback), or email gamsaenquiries@gmail.com.
+
+## Start here
+
+- [Your medicines: start here](https://gamsa.au/trans): Gender-affirming medicines in plain language for trans and gender diverse South Australians: supply, costs, doses, how to use each one, and your pharmacy.
+- [Family & carers: start here](https://gamsa.au/allies): GAMSA for family, friends and allies of trans and gender diverse people: what the medicines are, what goes wrong, and how to help at the pharmacy.
+- [Clinicians: start here](https://gamsa.au/clinicians): For prescribers, nurses and pharmacists: an injection training package, pharmacist stock register, monitoring schedule and PBS Authority wording card.
+- [Where to start with hormones](https://gamsa.au/where-to-start): First steps for adults starting gender-affirming hormones in Australia: finding a GP, the first visit, fertility, scripts and check-ups.
+
+## Medicines
+
+- [Medicines A–Z](https://gamsa.au/medicines): Every medicine used in gender-affirming hormone therapy in Australia, with a page for each: how it is used, cost, monitoring and current supply.
+- [Doses and formulations](https://gamsa.au/doses): Gender-affirming hormone doses compared: estradiol patches, gel and tablets, testosterone gel and injections, and blockers, as used in South Australia.
+- [How to use your medicine](https://gamsa.au/using)
+- [Blood tests and monitoring](https://gamsa.au/monitoring)
+- [Costs and the PBS](https://gamsa.au/costs): What gender-affirming hormones cost at the pharmacy in South Australia: PBS co-payments, private prices, the Safety Net and PBS Authority scripts.
+- [Working with your pharmacy](https://gamsa.au/pharmacy)
+- [Add-on therapies](https://gamsa.au/add-on-therapies)
+- [Fertility, PrEP and surgery](https://gamsa.au/related-care)
+- [Health checks and screening on hormones](https://gamsa.au/health-checks): Which cancer screening, bone and heart checks apply to you on hormones, based on the body parts you have, and how to get them in South Australia.
+- [Travelling with hormones](https://gamsa.au/travel): How to travel with gender-affirming hormones: doctor's letters, needles and gels on planes, PBS medicine overseas, customs, time zones and storage.
+- [Low-dose and non-binary hormone goals](https://gamsa.au/low-dose): Lower-dose and non-binary hormone goals: what a low dose can and cannot do, permanent changes, bone health and check-ups, and where evidence is thin.
+- [Stopping or pausing hormones](https://gamsa.au/stopping): Thinking of stopping or pausing hormones? What goes back and what stays, surgery, fertility, bone health, and planning it with your prescriber.
+- [Harm reduction for DIY hormones](https://gamsa.au/diy-hormones): Harm reduction for trans people using hormones without a prescription in South Australia: risks, blood tests, clean needles, sharps disposal and support.
+
+## Supply
+
+- [Supply & shortages](https://gamsa.au/supply): Which gender-affirming hormone medicines are in short supply in Australia right now, checked daily against TGA records, and what to do about it.
+- [Shortage alerts](https://gamsa.au/alerts): Gender-affirming medicines under a current TGA shortage notice, with an RSS feed for prescribers and pharmacists.
+- [Pharmacy stock reports](https://gamsa.au/pharmacy-reports): Stock reports for gender-affirming medicines posted by registered pharmacists.
+- [Stock seen by the community](https://gamsa.au/sightings): Reports from the public of gender-affirming medicines seen in stock at South Australian pharmacies.
+
+## Family and carers
+
+- [Parents and carers of under-18s](https://gamsa.au/parents): Gender-affirming care for under-18s in South Australia: first steps for parents and carers, the WCH service, consent and where to get support.
+- [Helping an adult with their medicines](https://gamsa.au/ally-guide)
+- [Words and terms](https://gamsa.au/terminology): Plain-language Australian guide to words about gender and trans people, for family, friends and anyone new to them.
+
+## Clinicians
+
+- [Starting hormones: a GP guide](https://gamsa.au/starting-hormones): A GP guide to starting gender-affirming hormones for adults in Australia: assessment, baseline tests, doses, PBS Authority and monitoring.
+- [Clinician reference](https://gamsa.au/clinician-guide)
+
+## Guides to print and Easy Read
+
+- [Guides to print](https://gamsa.au/downloads): Every free GAMSA guide, checklist, log and form to download and print: blood test guides, pharmacy checklists and clinic injection documents.
+- [Easy Read guides](https://gamsa.au/easy): Easy Read guides to gender-affirming hormone medicines: getting your medicine, shortages, costs, doses and using it safely, in short sentences with pictures.
+
+## About this site
+
+- [About GAMSA](https://gamsa.au/about): Who made this site and why, what is on it, how the pages are written, checked and kept up to date, and what to do if something is wrong.
+- [Disclaimer](https://gamsa.au/disclaimer): This is health information, not medical advice. It cannot replace your prescriber or pharmacist, who know your history.
+- [What’s changed](https://gamsa.au/changes): Dated changes to the information on GAMSA, newest first: doses, costs, supply, safety points and downloads for gender-affirming medicines in South Australia.
+- [Contact and feedback](https://gamsa.au/feedback): Report a mistake, something missing or an accessibility problem on GAMSA.
+- [Other services and links](https://gamsa.au/resources)
+- [Privacy](https://gamsa.au/privacy)
+- [Accessibility](https://gamsa.au/accessibility)
+
+## Optional
+
+- [Sitemap](https://gamsa.au/sitemap.xml)
