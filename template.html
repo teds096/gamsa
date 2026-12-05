@@ -1302,7 +1302,7 @@
   /* ===== v18.1.1 pre-publish review fixes (15 Oct) ===== */
   /* section jumps clear the sticky header at every width (--x-hh is the measured header height). Set on the targets, not as
      scroll-padding on the page: with scroll-padding, focusing a header button (closing the Menu or search) scrolled the page */
-  html{scroll-padding-top:0;} #main [id]{scroll-margin-top:calc(var(--x-hh,76px) + 14px);}
+  html{scroll-padding-top:0;} #main,#main [id]{scroll-margin-top:calc(var(--x-hh,76px) + 14px);}
   /* A-14 (WCAG 2.4.11, 24 Oct 2026): anything that takes keyboard focus scrolls clear of the sticky header (74 px on phones, so about 90 px)
      and of the Need help now and Top buttons at the bottom right. On the controls, not the page, for the reason above. */
   :where(#main,footer) :is(a,button,input,select,textarea,summary,[tabindex]){scroll-margin-top:calc(var(--x-hh,76px) + 16px);scroll-margin-bottom:140px;}

@@ -1087,14 +1087,14 @@
         "content/medicines.json#testosterone-undecanoate"
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "fp": {
           "content/administration.json#Your long-acting injection: finding the right spot": "da693f991200",
           "content/administration.json#What happens at the injection appointment": "fef94219773d",
           "content/administration.json#Learning to inject testosterone yourself": "6789945c3226",
           "content/administration.json#Disposing of needles and leftover medicine": "923325170a69",
           "content/medicines.json#gnrh-analogues": "c0995edcc0fc",
-          "content/medicines.json#testosterone-undecanoate": "a938c82b403b"
+          "content/medicines.json#testosterone-undecanoate": "a1445a82a1b8"
         }
       }
     },

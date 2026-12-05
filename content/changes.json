@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-05",
+    "version": "v21.2.1",
+    "pages": [],
+    "text": "Fixed links: three outside references now open a saved or current copy, and Skip to content no longer hides the top of the page."
+  },
+  {
     "date": "2026-12-04",
     "version": "v21.2",
     "pages": [
