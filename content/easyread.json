@@ -132,9 +132,9 @@
         "content/about.json#How GAMSA stays current"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "fp": {
-          "content/about.json#Who made this site and why": "1b0b141894f3",
+          "content/about.json#Who made this site and why": "9fa295563834",
           "content/about.json#How GAMSA stays current": "3c549e5635fe"
         }
       }
@@ -940,10 +940,10 @@
         "content/administration.json#Applying gel, and keeping it off other people"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "fp": {
-          "content/administration.json#Putting on and changing a patch": "0cd0ed915db9",
-          "content/administration.json#Applying gel, and keeping it off other people": "d1c6b22d58e7"
+          "content/administration.json#Putting on and changing a patch": "4d8fe043ddf3",
+          "content/administration.json#Applying gel, and keeping it off other people": "1414d2b71185"
         }
       }
     },
@@ -1092,9 +1092,9 @@
           "content/administration.json#Your long-acting injection: finding the right spot": "da693f991200",
           "content/administration.json#What happens at the injection appointment": "fef94219773d",
           "content/administration.json#Learning to inject testosterone yourself": "6789945c3226",
-          "content/administration.json#Disposing of needles and leftover medicine": "8e81569e03e1",
-          "content/medicines.json#gnrh-analogues": "0e9b755f2cf6",
-          "content/medicines.json#testosterone-undecanoate": "ea9c860864fd"
+          "content/administration.json#Disposing of needles and leftover medicine": "923325170a69",
+          "content/medicines.json#gnrh-analogues": "c0995edcc0fc",
+          "content/medicines.json#testosterone-undecanoate": "a938c82b403b"
         }
       }
     },
@@ -1275,10 +1275,10 @@
         "content/administration.json#Dose and symptom logs to print"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "fp": {
           "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it": "716b953dbe57",
-          "content/monitoring.json#Blood tests and reviews": "36cf219f65cd",
+          "content/monitoring.json#Blood tests and reviews": "a8d6b7973daf",
           "content/monitoring.json#Getting the timing of the blood test right": "8176358b1cde",
           "content/monitoring.json#Reading your results": "49d5e99028a9",
           "content/administration.json#Dose and symptom logs to print": "342f20ce3253"
@@ -1390,7 +1390,7 @@
               "lines": [
                 "Are you Deaf, or is it hard for you to hear or speak?",
                 "You can call **000** through the **National Relay Service**.",
-                "You can use chat, SMS, voice relay or TTY."
+                "You can use chat, text message (SMS), voice relay or TTY."
               ]
             },
             {
@@ -1744,10 +1744,10 @@
         }
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "fp": {
           "content/terminology.json#Where should I start?": "243aa0cbea44",
-          "content/terminology.json#Are sex, gender and sexual orientation the same thing?": "d15d1c31f3f7",
+          "content/terminology.json#Are sex, gender and sexual orientation the same thing?": "02aad74cf9bc",
           "content/terminology.json#Words about gender": "1213cd6bf8d8",
           "content/terminology.json#Pronouns, names and titles": "016b6314d465",
           "content/terminology.json#Do all cultures use the same words?": "7b7f5671d9d7",
@@ -2098,10 +2098,10 @@
         "content/monitoring.json#Blood tests and reviews"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "fp": {
-          "content/allies.json#What actually goes wrong": "952ede01a97c",
-          "content/monitoring.json#Blood tests and reviews": "36cf219f65cd"
+          "content/allies.json#What actually goes wrong": "1ca655a99232",
+          "content/monitoring.json#Blood tests and reviews": "a8d6b7973daf"
         }
       }
     },
@@ -2303,9 +2303,9 @@
         "content/parents.json"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-04",
         "fp": {
-          "content/parents.json": "2e204c85e6fd"
+          "content/parents.json": "da90372032b6"
         }
       }
     }

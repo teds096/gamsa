@@ -3,14 +3,14 @@
   "intro": [
     "Who made this site and why, what is on it, how the pages are written, checked and kept up to date, and what to do if something is wrong."
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-04",
   "sections": [
     {
       "h": "Who made this site and why",
       "paras": [
         "Theodore South, BPharm (Hons), writes and checks every page and keeps the site up to date.",
         "Theodore is registered with the Pharmacy Board of Australia. You can check any pharmacist's registration on the [Ahpra register of practitioners](https://www.ahpra.gov.au/Registration/Registers-of-Practitioners.aspx) by searching their name.",
-        "GAMSA was established by Theodore South, a registered pharmacist in Adelaide, in response to two recurring problems: a lack of clear, accessible information on gender-affirming hormone therapy, and repeated shortages of the medicines used for it and alongside it. It exists to fill those gaps for trans and gender diverse people in South Australia, and for the families, friends and clinicians who support them. It brings reliable information together in one place, written in plain language and referenced to the Australian standards of care, the Product Information, the PBS and the TGA. GAMSA is independent, non-commercial and free to use. Built for the community, by a member of the community.",
+        "GAMSA was set up by Theodore South, a registered pharmacist in Adelaide, because of two problems that kept coming back. Clear information on gender-affirming hormone therapy was hard to find. And the medicines used for it, and alongside it, kept running short. GAMSA is here to fill those gaps. It is for trans and gender diverse people in South Australia, and for the families, friends and clinicians who support them. It puts reliable information in one place, in plain language. It is referenced to the Australian standards of care, the Product Information, the PBS and the TGA. GAMSA is independent, non-commercial and free to use. Built for the community, by a member of the community.",
         "With special thanks to Theodore's brother, Tobin, for providing the software tools that help build and check this site."
       ]
     },
@@ -24,7 +24,7 @@
     {
       "h": "Who this site is for",
       "paras": [
-        "The pages describe how medicines are generally used. They are not advice for one person. Please speak with your prescriber or pharmacist about your own care."
+        "The pages describe how medicines are generally used. They are not advice for one person. Please speak with your prescriber or pharmacist about your own care. In an emergency, call 000. See the [Disclaimer](#/disclaimer)."
       ],
       "bullets": [
         "People who take, or are thinking about, gender-affirming hormone therapy, and their families and supporters.",
@@ -36,6 +36,7 @@
       "paras": [],
       "bullets": [
         "**Medicines:** a page for each medicine, with doses, how to use it, PBS costs and today's supply status. See [Medicines A–Z](#/medicines).",
+        "**Guides:** [Where to start with hormones](#/where-to-start), [Costs and the PBS](#/costs), [Blood tests and monitoring](#/monitoring), [Health checks and screening](#/health-checks), [Travelling with hormones](#/travel), [Low-dose and non-binary hormone goals](#/low-dose), [Stopping or pausing hormones](#/stopping) and [Harm reduction for DIY hormones](#/diy-hormones).",
         "**Supply:** shortage status from the TGA, checked every morning, [pharmacy stock reports](#/pharmacy-reports) from pharmacists, and [stock seen by the community](#/sightings). Community reports are not checked, so ring the pharmacy before you go.",
         "**Family and carers:** a page for [parents and carers of under-18s](#/parents), a guide to [helping an adult with their medicines](#/ally-guide), and [Words and terms](#/terminology), a plain-language guide to words about gender.",
         "**Clinicians:** [Starting hormones: a GP guide](#/starting-hormones), the [Clinician reference](#/clinician-guide), the [injection training package](#/med/testosterone-undecanoate#injection-training) and [shortage alerts](#/alerts) as a feed you can subscribe to.",
@@ -46,7 +47,8 @@
     {
       "h": "Independence and no advertising",
       "paras": [
-        "GAMSA is independent and non-commercial, and it is free to use. It has no funding, no advertising and no sponsors. It is not linked to any clinic, pharmacy, drug company, government body or advocacy group. No brand or company pays to be mentioned, and no brand is promoted over another."
+        "GAMSA has no funding, no advertising and no sponsors. It is not linked to any clinic, pharmacy, medicine company, government body or advocacy group. No brand or company pays to be mentioned, and no brand is promoted over another.",
+        "Using GAMSA needs no name, account or cookie. The site counts page views and downloads as totals only. See [Privacy](#/privacy)."
       ],
       "bullets": []
     },
@@ -54,10 +56,10 @@
       "h": "How pages are made",
       "paras": [],
       "bullets": [
-        "Clinical pages are based on the Australian standards of care (AusPATH), the Australian Product Information for each medicine, the PBS, the TGA and published research. Each page lists its sources under References.",
-        "Pages use plain words and short sentences. They describe how medicines are generally used. They are not advice for one person.",
+        "Clinical pages are based on the AusPATH 2026 standards of care, the Australian Product Information for each medicine, the PBS, the TGA and published research. Each page lists its sources under References.",
+        "Pages use plain words and short sentences.",
         "PBS Schedule information is reproduced with permission of the Australian Government Department of Health, Disability and Ageing. It is PBS information, not GAMSA's own, and it is shown with the date it was extracted from www.pbs.gov.au.",
-        "**AI-assisted drafting:** some text is first drafted with an AI writing tool. A pharmacist checks every statement against its source before it goes on the site. Nothing is published without that check."
+        "**AI-assisted drafting:** some text is first drafted with an AI writing tool. The pharmacist checks every statement against its source before it goes on the site. Nothing is published without that check."
       ]
     },
     {
@@ -151,13 +153,14 @@
       ]
     },
     {
-      "h": "Accessibility statement (24 October 2026)",
+      "h": "Accessibility statement",
       "paras": [
         "Full details are on the [Accessibility page](#/accessibility)."
       ],
       "bullets": [
         "**Aim:** WCAG 2.1 Level AA for all pages at gamsa.au.",
         "**Status:** partly meets the aim. No independent audit has been done.",
+        "**Tools on every page:** the Accessibility button at the top of each page can read the page aloud, make text larger, add spacing and change colours.",
         "**Relies on:** HTML, CSS, JavaScript and WAI-ARIA.",
         "**How it is checked:** every release is tested with automated tools (axe), in light and dark mode, with keyboard-only and zoom checks.",
         "**Known gaps:** the PDFs are not fully tagged for screen readers; the same content is on the web pages.",

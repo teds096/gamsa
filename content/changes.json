@@ -1,6 +1,54 @@
 [
   {
     "date": "2026-12-04",
+    "version": "v21.2",
+    "pages": [
+      "/about"
+    ],
+    "text": "About now links the Disclaimer and guides, and its accessibility statement lists the tools on every page."
+  },
+  {
+    "date": "2026-12-04",
+    "version": "v21.2",
+    "pages": [
+      "/accessibility"
+    ],
+    "text": "Accessibility page no longer says \"no tracking scripts\". The Privacy page explains the cookie-free visit counter."
+  },
+  {
+    "date": "2026-12-04",
+    "version": "v21.2",
+    "pages": [
+      "/medicines/gnrh-analogues",
+      "/costs/pbs-medicines",
+      "/doses/puberty-blockers"
+    ],
+    "text": "Goserelin 10.8 mg: no PBS restriction since 1 December 2026, but the listing is not for use in gender dysphoria under 18."
+  },
+  {
+    "date": "2026-12-04",
+    "version": "v21.2",
+    "pages": [
+      "/parents"
+    ],
+    "text": "NHMRC now expects the full national guidelines to be open for public comment by early 2028."
+  },
+  {
+    "date": "2026-12-04",
+    "version": "v21.2",
+    "pages": [
+      "/supply"
+    ],
+    "text": "Estraderm MX 100 is now expected back around 31 January 2027, as the TGA shortage record says."
+  },
+  {
+    "date": "2026-12-04",
+    "version": "v21.2",
+    "pages": [],
+    "text": "Plainer wording on many pages: shorter sentences, with what to do first. The facts and advice have not changed."
+  },
+  {
+    "date": "2026-12-04",
     "version": "v21.1",
     "pages": [],
     "text": "Search tools can now see when pages were reviewed, and every PDF works better with screen readers."
