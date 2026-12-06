@@ -745,9 +745,9 @@
         "template.html#renderMeds"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "fp": {
-          "content/dosing.json#If your medicine is hard to get": "188c6fe742ff",
+          "content/dosing.json#If your medicine is hard to get": "f335fa3c58fa",
           "content/pharmacy.json#If you run out and have no script": "1d12160c4886",
           "template.html#renderMeds": "fce1e5c2cfa5"
         }
@@ -940,10 +940,10 @@
         "content/administration.json#Applying gel, and keeping it off other people"
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "fp": {
           "content/administration.json#Putting on and changing a patch": "4d8fe043ddf3",
-          "content/administration.json#Applying gel, and keeping it off other people": "1414d2b71185"
+          "content/administration.json#Applying gel, and keeping it off other people": "3ae1604ea2cc"
         }
       }
     },
@@ -1089,12 +1089,12 @@
       "synced": {
         "date": "2026-12-05",
         "fp": {
-          "content/administration.json#Your long-acting injection: finding the right spot": "da693f991200",
-          "content/administration.json#What happens at the injection appointment": "fef94219773d",
-          "content/administration.json#Learning to inject testosterone yourself": "6789945c3226",
-          "content/administration.json#Disposing of needles and leftover medicine": "923325170a69",
+          "content/administration.json#Your long-acting injection: finding the right spot": "3b1be5fa5b2b",
+          "content/administration.json#What happens at the injection appointment": "f6c15c911ff5",
+          "content/administration.json#Learning to inject testosterone yourself": "a154c9ec7ddc",
+          "content/administration.json#Disposing of needles and leftover medicine": "fae7666b4ae1",
           "content/medicines.json#gnrh-analogues": "c0995edcc0fc",
-          "content/medicines.json#testosterone-undecanoate": "a1445a82a1b8"
+          "content/medicines.json#testosterone-undecanoate": "b0ed1c51e4f0"
         }
       }
     },
@@ -1146,11 +1146,11 @@
         "content/administration.json#Storing your medicine safely at home"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "fp": {
-          "content/administration.json#Taking tablets and capsules": "6ae50e7479fb",
-          "content/administration.json#When you miss a dose": "cf598b1e6fc6",
-          "content/administration.json#Storing your medicine safely at home": "6869a03688a7"
+          "content/administration.json#Taking tablets and capsules": "0476ab9328f0",
+          "content/administration.json#When you miss a dose": "dcc7277c4bac",
+          "content/administration.json#Storing your medicine safely at home": "9a3f6d48326c"
         }
       }
     },
@@ -1275,11 +1275,11 @@
         "content/administration.json#Dose and symptom logs to print"
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "fp": {
           "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it": "716b953dbe57",
-          "content/monitoring.json#Blood tests and reviews": "a8d6b7973daf",
-          "content/monitoring.json#Getting the timing of the blood test right": "8176358b1cde",
+          "content/monitoring.json#Blood tests and reviews": "3380b09c9063",
+          "content/monitoring.json#Getting the timing of the blood test right": "0c9699c1eb9d",
           "content/monitoring.json#Reading your results": "49d5e99028a9",
           "content/administration.json#Dose and symptom logs to print": "342f20ce3253"
         }
@@ -2001,11 +2001,11 @@
         "content/administration.json#Your long-acting injection: finding the right spot"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-05",
         "fp": {
           "content/allies.json#What the medicines are": "165a1ab52078",
-          "content/administration.json#What happens at the injection appointment": "fef94219773d",
-          "content/administration.json#Your long-acting injection: finding the right spot": "da693f991200"
+          "content/administration.json#What happens at the injection appointment": "f6c15c911ff5",
+          "content/administration.json#Your long-acting injection: finding the right spot": "3b1be5fa5b2b"
         }
       }
     },
@@ -2098,10 +2098,10 @@
         "content/monitoring.json#Blood tests and reviews"
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "fp": {
           "content/allies.json#What actually goes wrong": "1ca655a99232",
-          "content/monitoring.json#Blood tests and reviews": "a8d6b7973daf"
+          "content/monitoring.json#Blood tests and reviews": "3380b09c9063"
         }
       }
     },

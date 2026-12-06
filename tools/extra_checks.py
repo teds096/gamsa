@@ -106,7 +106,7 @@ def pdfs():
         p = subprocess.run(["pdfinfo", str(f)], capture_output=True, text=True)
         n = int((re.search(r"Pages:\s+(\d+)", p.stdout) or [0, 0])[1])
         if n == 0: bad.append(f"unreadable {f.name}"); continue
-        limit = 9 if "sop" in f.name else 3 if f.name == "inclusive-environment.pdf" else 2  # SOP is 9 pages (quiz and answer key); inclusive printable is 3 (v19.9)
+        limit = 10 if "sop" in f.name else 3 if f.name == "inclusive-environment.pdf" else 2  # SOP is 10 pages since v2.10 (quiz, answer key, local adoption record page); inclusive printable is 3 (v19.9)
         if n > limit: bad.append(f"{f.name} {n} pages")
         info.append(n)
         if "gamsa-brand-5b" not in p.stdout and "gamsa-logo-5b" not in p.stdout: bad.append(f"no logo/stripe on {f.name} - run python3 tools/brand.py")

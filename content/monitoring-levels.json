@@ -12,11 +12,6 @@
       "url": "https://www.mja.com.au/journal/2019/211/3/position-statement-hormonal-management-adult-transgender-and-gender-diverse",
       "text": "Cheung AS, Wynne K, Erasmus J, Murray S, Zajac JD. Position statement on the hormonal management of adult transgender and gender diverse individuals. Med J Aust. 2019;211(3):127-33. Accessed 7 November 2026."
     },
-    "EQX20": {
-      "name": "Equinox guide 2020",
-      "url": "https://web.archive.org/web/20261114181419/https://equinox.org.au/wp-content/uploads/2021/07/ht-prescribing-guideline-v3-aug-2020.pdf",
-      "text": "Cundill P, Wong P, Cheung A. Hormone therapy prescribing guide for general practitioners working with trans, gender diverse and non-binary patients, version 3.0. Equinox Gender Diverse Health Centre, Thorne Harbour Health; July 2020. Archived copy, Internet Archive, 14 November 2026."
-    },
     "ES17": {
       "name": "Endocrine Society 2017",
       "url": "https://doi.org/10.1210/jc.2017-01658",
@@ -65,7 +60,7 @@
       "match": [
         "4.2"
       ],
-      "text": "AndroForte 5 (testosterone 5%) transdermal cream, Australian Product Information, section 4.2 Dose and method of administration (monitoring: trough testosterone) (date of revision 10 August 2023). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 7 November 2026."
+      "text": "AndroForte 5 (testosterone 5%) transdermal cream, Australian Product Information, section 4.2 Dose and method of administration (monitoring: trough testosterone, measured in the morning before application after the 15th day of treatment) (date of revision 10 August 2023). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 7 November 2026."
     },
     "PI-PRI": {
       "name": "Primoteston Depot and Sustanon 250 PI",
@@ -125,6 +120,11 @@
       "name": "Finasteride PI",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/finasteride-gh-1?bid=74117bca-9ca3-464f-91b1-a6590080d748",
       "text": "Finasteride GH 1 (finasteride 1 mg) tablets, Australian Consumer Medicine Information and Product Information (PSA lowered by about 50%). ACSQHC Medicine Finder. Accessed 7 November 2026."
+    },
+    "AJGP20": {
+      "name": "AJGP 2020 GP guide",
+      "url": "https://www1.racgp.org.au/getattachment/d0c29d2a-ee67-4ef0-a125-65c2694f3cb2/Hormone-therapy-for-trans-and-gender-diverse-patie.aspx",
+      "text": "Cundill P. Hormone therapy for trans and gender diverse patients in the general practice setting. Aust J Gen Pract. 2020;49(7):385-90 (Table 2, Anti-androgens). Accessed 5 December 2026."
     }
   },
   "groups": [
@@ -145,7 +145,7 @@
             "tablets"
           ],
           "test": "Oestradiol level (tablets)",
-          "when": "Before starting, then at each review. Take the sample just before your next tablet (the lowest point). Splitting the dose or letting tablets dissolve under the tongue changes the result. Rechecked 6 to 8 weeks after a dose change.",
+          "when": "Before starting, then at each review. Take the sample just before your next tablet (the lowest point). Splitting the dose or letting tablets dissolve under the tongue changes the result.",
           "aim": "Above about 250 pmol/L, with no fixed upper limit",
           "other": [
             {
@@ -161,10 +161,6 @@
               "loc": "pp31-32 (Table 5), p42"
             },
             {
-              "id": "EQX20",
-              "loc": "p9 (6 to 8 weeks)"
-            },
-            {
               "id": "ES17",
               "loc": "Table 15"
             }
@@ -178,7 +174,7 @@
             "patches"
           ],
           "test": "Oestradiol level (patches)",
-          "when": "Before starting, then at each review. Take the sample just before you put on a new patch. Rechecked 6 to 8 weeks after a dose change.",
+          "when": "Before starting, then at each review. Take the sample just before you put on a new patch.",
           "aim": "Above about 250 pmol/L, with no fixed upper limit",
           "other": [
             {
@@ -192,10 +188,6 @@
             {
               "id": "AUS26",
               "loc": "p31, p32 (Table 5)"
-            },
-            {
-              "id": "EQX20",
-              "loc": "p9"
             }
           ],
           "printable": true,
@@ -207,7 +199,7 @@
             "gel"
           ],
           "test": "Oestradiol level (gel)",
-          "when": "Before starting, then at each review, after at least 3 to 5 days on the same dose. Take the sample before that day's gel, from the arm you did not put gel on. Rechecked 6 to 8 weeks after a dose change.",
+          "when": "Before starting, then at each review, after at least 3 to 5 days on the same dose. Take the sample before that day's gel, from the arm you did not put gel on.",
           "aim": "Above about 250 pmol/L, with no fixed upper limit",
           "other": [
             {
@@ -429,11 +421,15 @@
           "when": "At each review",
           "aim": "Not too low for you",
           "talkIf": "You feel dizzy or light-headed, especially when you stand up",
-          "clinician": "Monitor electrolytes/eGFR and low BP.",
+          "clinician": "Spironolactone may cause postural hypotension; monitor electrolytes and postural blood pressure.",
           "sources": [
             {
-              "id": "EQX20",
-              "loc": "p12"
+              "id": "AUS26",
+              "loc": "p27"
+            },
+            {
+              "id": "AJGP20",
+              "loc": "Table 2"
             }
           ],
           "box": false
@@ -563,7 +559,7 @@
           "when": "No routine test",
           "aim": "—",
           "talkIf": "You have a new cough, breathlessness or fever: tell your prescriber at once",
-          "clinician": "Interstitial lung disease, including fatal cases, added to PI s4.4 (rev 9 July 2026; TGA safety update August 2026).",
+          "clinician": "Interstitial lung disease, including fatal cases, added to PI s4.4 (rev 9 July 2026).",
           "sources": [
             {
               "id": "PI-BIC",
@@ -618,7 +614,7 @@
             "undecanoate"
           ],
           "test": "Testosterone level (long-acting injection: Reandron and other undecanoate brands)",
-          "when": "Just before the next injection is due. Not tested or changed until after the first 3 injections; after a dose or interval change, usually 2 more injections before the next test",
+          "when": "Just before the next injection is due. Not tested or changed until after the first 3 injections",
           "aim": "About 10 to 20 nmol/L just before the injection",
           "other": [
             {
@@ -632,10 +628,6 @@
             {
               "id": "AUS26",
               "loc": "p34 (Table 6), p35 (Table 7)"
-            },
-            {
-              "id": "EQX20",
-              "loc": "p7"
             },
             {
               "id": "ES17",
@@ -660,7 +652,7 @@
             }
           ],
           "talkIf": "It is outside the male reference range",
-          "clinician": "Mid-interval or peak and trough, kept within cisgender male reference ranges. Equinox (2020) differs: morning before the injection (trough) for Primoteston. Short-acting IM testosterone carries the highest polycythaemia risk.",
+          "clinician": "Mid-interval or peak and trough, kept within cisgender male reference ranges. Short-acting IM testosterone carries the highest polycythaemia risk.",
           "sources": [
             {
               "id": "AUS26",
@@ -669,10 +661,6 @@
             {
               "id": "SOC8",
               "loc": "Appendix C"
-            },
-            {
-              "id": "EQX20",
-              "loc": "p7"
             },
             {
               "id": "PI-PRI",
@@ -706,10 +694,6 @@
             {
               "id": "PI-TGL",
               "loc": "s4.2"
-            },
-            {
-              "id": "EQX20",
-              "loc": "p7"
             }
           ],
           "printable": true,
@@ -748,7 +732,7 @@
             "cream"
           ],
           "test": "Testosterone level (5% cream: AndroForte 5)",
-          "when": "In the morning, before that day's cream, after at least 15 days on the same dose",
+          "when": "In the morning, before that day's cream, after at least 15 days of use",
           "aim": "About 10 to 20 nmol/L before the day's cream",
           "other": [
             {
@@ -757,15 +741,11 @@
             }
           ],
           "talkIf": "It is below about 10 nmol/L or above about 20 nmol/L",
-          "clinician": "Trough before the day's dose. PI: trough within the lower part of the reference interval for eugonadal men.",
+          "clinician": "Trough before the day's dose. PI: measured in the morning before application, after the 15th day of treatment; trough within the lower part of the reference interval for eugonadal men.",
           "sources": [
             {
               "id": "AUS26",
               "loc": "p35 (Table 7)"
-            },
-            {
-              "id": "EQX20",
-              "loc": "p7"
             },
             {
               "id": "PI-AF5",
@@ -781,7 +761,7 @@
           "when": "Before starting, then at each review. Checked more closely if you take an SGLT-2 inhibitor (such as empagliflozin or dapagliflozin)",
           "aim": "Haematocrit below 0.50 L/L (50%), read against the male range",
           "talkIf": "It is 0.50 L/L (50%) or more: smoking, sleep apnoea and lung or kidney problems are checked, and the interval or dose may be changed, or a gel or cream used instead",
-          "clinician": "Use cisgender male reference ranges for Hb/Hct on testosterone (Hct aligns after about 3 months). Venesection: AusPATH reserves it for primary polycythaemia, with no evidence for use in TGD people (differs from Equinox 2020, which suggests haematology referral for venesection if persistent).",
+          "clinician": "Use cisgender male reference ranges for Hb/Hct on testosterone (Hct aligns after about 3 months). Venesection: AusPATH reserves it for primary polycythaemia, with no evidence for use in TGD people.",
           "sources": [
             {
               "id": "AUS26",
@@ -790,10 +770,6 @@
             {
               "id": "MJA19",
               "loc": "Monitoring"
-            },
-            {
-              "id": "EQX20",
-              "loc": "p6"
             },
             {
               "id": "PI-REA",

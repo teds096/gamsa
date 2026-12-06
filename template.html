@@ -4072,7 +4072,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
       var li=a.closest("li"); var c=li?li.textContent.replace(/View on \S+\s*\(opens in a new tab\)/g,"").replace(/Download[^)]*\)/g,"").replace(/\s+/g," ").trim():"";
       var sg=c.replace(/^\d+\.?\s*/,"").split(/\. (?=[A-Z0-9])/).slice(0,3).map(function(x){ return x.trim().replace(/\.$/,""); })
         .filter(function(x){ return x && !/^[A-Z][A-Za-z .]+: /.test(x) && !/^Accessed\b/.test(x); });   /* skip "City: Publisher; year" and "Accessed …" */
-      c=sg.reduce(function(m,x){ return x.length>m.length?x:m; },""); var sl=/ht-prescribing-guideline/.test(h)?"Equinox hormone prescribing guide for GPs":/Standards_of_Care/.test(h)?"AusPATH Australian Standards of Care":/ACON_GAHT_GP_Infographic/.test(h)?"ACON hormone therapy guide for GPs":/Gender%20Standards%20Booklet/.test(h)?"RCH Standards of Care for trans children and adolescents":""; c=sl||(c.length>70?c.slice(0,c.lastIndexOf(" ",66))+"\u2026":c);   /* Ted, 10 Nov 2026: no labels cut mid-word */
+      c=sg.reduce(function(m,x){ return x.length>m.length?x:m; },""); var sl=/Standards_of_Care/.test(h)?"AusPATH Australian Standards of Care":/ACON_GAHT_GP_Infographic/.test(h)?"ACON hormone therapy guide for GPs":/Gender%20Standards%20Booklet/.test(h)?"RCH Standards of Care for trans children and adolescents":""; c=sl||(c.length>70?c.slice(0,c.lastIndexOf(" ",66))+"\u2026":c);   /* Ted, 10 Nov 2026: no labels cut mid-word */
       t=(c||fileName(h))+(/^https?:/.test(h)?" ("+(/\.pdf(\?|$)/i.test(h)?"PDF, ":"")+"on "+(h.split("/")[2]||"").replace(/^www\./,"")+")":/\.zip$/i.test(h)?" (zip file)":" (PDF)");
     } else if(!/pdf|zip/i.test(t)) t+=(/\.zip$/i.test(h)?" (zip file)":/\.pdf$/i.test(h)?" (PDF)":"");
     return t;

@@ -1,5 +1,141 @@
 [
   {
+    "date": "2026-12-06",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/finasteride"
+    ],
+    "text": "Finasteride: mood warnings updated to the TGA's December 2026 safety alert, with Lifeline."
+  },
+  {
+    "date": "2026-12-06",
+    "version": "v21.3",
+    "pages": [
+      "/add-on-therapies"
+    ],
+    "text": "Scalp hair and Scalp hair loss: the TGA's December 2026 mood warning for finasteride and dutasteride added."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/estradiol-patches"
+    ],
+    "text": "Patches: the dose groups and the 6 to 8 week recheck are gone. Only the old Equinox guide gave them."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/estradiol-tablets"
+    ],
+    "text": "Tablets: dose increases now follow AusPATH 2026 (many prescribers step up every 2 to 3 months)."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/estradiol-gel"
+    ],
+    "text": "Gel: blood test timing now follows AusPATH 2026, a trough sample from the arm without gel."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/cyproterone-acetate"
+    ],
+    "text": "Cyproterone: the low-dose example now matches AusPATH 2026 (every second day or twice a week)."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/spironolactone"
+    ],
+    "text": "Spironolactone: blood pressure checks now cite AusPATH 2026 and an Australian GP guide."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/testosterone-undecanoate"
+    ],
+    "text": "Long-acting injection: no test or dose change until after 3 injections (AusPATH 2026)."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/testosterone-undecanoate"
+    ],
+    "text": "Training package is now version 2.10: anaphylaxis steps re-checked against ASCIA 2026."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/testosterone-gel"
+    ],
+    "text": "Testosterone gel: the 10 to 15 nmol/L figure now cites the 2019 position statement only."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/testosterone-cream"
+    ],
+    "text": "Cream: morning sample after at least 15 days of use, now cited to the AndroForte 5 product information."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/medicines/vaginal-oestrogen"
+    ],
+    "text": "Vaginal oestrogen: an old guide's quote was removed. The twice-weekly option keeps its other sources."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/monitoring"
+    ],
+    "text": "Blood tests: timings follow AusPATH 2026. Eight blood-test guides are now version 1.3."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/doses"
+    ],
+    "text": "Doses: the line about rechecking 6 to 8 weeks after a change is gone. Wording follows AusPATH 2026."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/using"
+    ],
+    "text": "Using: how the esters are given now follows AusPATH 2026 and an Australian GP guide."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/add-on-therapies"
+    ],
+    "text": "Add-ons: the reference list no longer includes the old Equinox guide."
+  },
+  {
+    "date": "2026-12-05",
+    "version": "v21.3",
+    "pages": [
+      "/clinicians"
+    ],
+    "text": "Clinicians: Equinox link removed. Training package is version 2.10, and the SOP is now 10 pages."
+  },
+  {
     "date": "2026-12-05",
     "version": "v21.2.1",
     "pages": [],

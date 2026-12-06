@@ -5,7 +5,7 @@
     {
       "h": "Testosterone undecanoate injection: training package",
       "body": [
-        "A free package for clinics giving the long-acting testosterone injection by the ventrogluteal route: a standard operating procedure and training guide, a one-page treatment-room card, a competency checklist, an adverse event form, a clinic audit tool and a one-page after-injection handout for patients. It was checked against the Australian Product Information for Reandron 1000 and Testosterone ADVZ 1000, a UK manufacturer's administration guidance for the same formulation, SA Health's ventrogluteal brochure, the SESLHD intramuscular injection guideline and the ASCIA anaphylaxis guideline. On 20 November 2026 its needle size, hand hygiene and Z-track steps were also checked against Canberra Health Services' intramuscular medication procedure [14]. All five documents are version 2.9 (30 November 2026): the standard operating procedure and the competency checklist add three patient identifiers, hand hygiene at the 5 Moments, what to do after a needlestick or blood splash, a respectful appointment (name and pronouns, chaperone, least exposure, interpreter), yearly reassessment and a short quiz with answers. The handout is also version 2.9. Each has a document ID and a next review date (24 October 2027). The package asks for observation for at least 30 minutes after each injection, and recommends, but does not require, a pregnancy test before each injection for anyone who could become pregnant, because testosterone must not be used in pregnancy [1]. Offer it, explain why, and accept a no. Download it from the [testosterone undecanoate page](#/med/testosterone-undecanoate#sec-med-9). To report an error in the training documents, the [feedback page](#/feedback) is preferred; you can also email gamsaenquiries@gmail.com.",
+        "A free package for clinics giving the long-acting testosterone injection by the ventrogluteal route: a standard operating procedure and training guide, a one-page treatment-room card, a competency checklist, an adverse event form, a clinic audit tool and a one-page after-injection handout for patients. It was checked against the Australian Product Information for Reandron 1000 and Testosterone ADVZ 1000, a UK manufacturer's administration guidance for the same formulation, SA Health's ventrogluteal brochure, the SESLHD intramuscular injection guideline and the ASCIA anaphylaxis guideline. On 20 November 2026 its needle size, hand hygiene and Z-track steps were also checked against Canberra Health Services' intramuscular medication procedure [13]. All six documents are version 2.10 (5 December 2026), with the anaphylaxis steps re-checked against ASCIA's 2026 guideline. The standard operating procedure and the competency checklist include three patient identifiers, hand hygiene at the 5 Moments, what to do after a needlestick or blood splash, a respectful appointment (name and pronouns, chaperone, least exposure, interpreter), yearly reassessment and a short quiz with answers. Each has a document ID and a next review date (24 October 2027). The package asks for observation for at least 30 minutes after each injection, and recommends, but does not require, a pregnancy test before each injection for anyone who could become pregnant, because testosterone must not be used in pregnancy [1]. Offer it, explain why, and accept a no. Download it from the [testosterone undecanoate page](#/med/testosterone-undecanoate#sec-med-9). To report an error in the training documents, the [feedback page](#/feedback) is preferred; you can also email gamsaenquiries@gmail.com.",
         "Clinics that would like editable versions of these documents, to adapt to their own procedures, can email gamsaenquiries@gmail.com."
       ],
       "nav": "Training package"
@@ -28,7 +28,7 @@
         "60-day prescriptions apply to several of these medicines and halve the counter cost; see the [costs guide](#/costs/paying-less#sec-costs-paying-less-2).",
         "Closing the Gap: eligible Aboriginal and Torres Strait Islander patients are registered once, by any PBS prescriber or Aboriginal Health Practitioner. No annotation on the script and no card are needed, and it applies at any pharmacy; see the [costs guide](#/costs/paying-less#sec-costs-paying-less-1).",
         "Name and gender on the label: dispense under the name the patient uses where your software allows, and say so; the [pharmacy guide](#/pharmacy) tells patients what to ask for.",
-        "Name or gender on the Medicare record different from the name the person uses: the PBS claim is matched to the Medicare record, and a claim is warned or rejected when the Medicare number cannot be matched with the patient's first name and surname (reason codes 103, 104 and 105) [15]. AusPATH asks services to record a name that differs from the legal or Medicare name accurately in their software, and to explain clearly why the legal name is used for billing and Medicare, including any software limits [1]. The person can update their Medicare name, or their gender without supporting documents, through Services Australia; updating gender does not affect eligibility for PBS medicines [16].",
+        "Name or gender on the Medicare record different from the name the person uses: the PBS claim is matched to the Medicare record, and a claim is warned or rejected when the Medicare number cannot be matched with the patient's first name and surname (reason codes 103, 104 and 105) [14]. AusPATH asks services to record a name that differs from the legal or Medicare name accurately in their software, and to explain clearly why the legal name is used for billing and Medicare, including any software limits [1]. The person can update their Medicare name, or their gender without supporting documents, through Services Australia; updating gender does not affect eligibility for PBS medicines [15].",
         "Easy Read guides on [this site](#/easy) can be printed for patients with low literacy or English as a second language; TIS National on 131 450 for interpreters."
       ],
       "nav": "At the counter"
@@ -83,7 +83,7 @@
         "**Testosterone:** may increase ciclosporin levels and the risk of nephrotoxicity [7].",
         "**Micronised progesterone:** Prometrium may raise ciclosporin levels [8].",
         "**Estradiol:** lowers lamotrigine levels and may reduce seizure control, so review the lamotrigine dose when estradiol is started, changed or stopped [9].",
-        "**Bicalutamide:** Bicalutamide is not first-line for gender-affirming care: check liver function regularly, stop it for jaundice or ALT above 2 × the upper limit of normal, and note the new interstitial lung disease precaution [11, 12, 13]. Bicalutamide potentiates warfarin (monitor PT/INR closely and consider anticoagulant dose adjustment) and inhibits CYP3A4 (midazolam levels up to 80% higher): terfenadine, astemizole and cisapride are contraindicated, and use caution with other CYP3A4 substrates such as ciclosporin, calcium channel blockers, HIV antivirals and statins. Photosensitivity reactions are a rare adverse effect [11].",
+        "**Bicalutamide:** Bicalutamide is not first-line for gender-affirming care: check liver function regularly, stop it for jaundice or ALT above 2 × the upper limit of normal, and note the new interstitial lung disease precaution [11, 12]. Bicalutamide potentiates warfarin (monitor PT/INR closely and consider anticoagulant dose adjustment) and inhibits CYP3A4 (midazolam levels up to 80% higher): terfenadine, astemizole and cisapride are contraindicated, and use caution with other CYP3A4 substrates such as ciclosporin, calcium channel blockers, HIV antivirals and statins. Photosensitivity reactions are a rare adverse effect [11].",
         "**PrEP:** On hormones and PrEP? They do not interact. Australian guidelines suggest that anyone on hormones (including people who have a vagina) should take PrEP daily rather than on-demand; keep up kidney function tests, especially with spironolactone [12]."
       ],
       "note": "Patient wording is in the doses guide for [bicalutamide](#/doses/androgen-blockers#sec-doses-androgen-blockers-0) and on the Related care page for [PrEP and hormones](#/related-care#sec-related-care-2)."
@@ -114,7 +114,6 @@
         "[AusPATH and ACON: Providing GAHT in General Practice](https://auspath.org.au/wp-content/uploads/2026/08/ACON_GAHT_GP_Infographic_v4.pdf), a one-page guide to Australian resources for GPs prescribing hormones to adults under the informed consent model (version 4, current as of September 2026). It notes that testosterone a GP starts is only PBS-eligible when the 'Principles of testosterone-based GAHT' in the AusPATH 2026 standards are met.",
         "[Position statement on the hormonal management of adult transgender and gender diverse individuals, MJA 2019](https://www.mja.com.au/journal/2019/211/3/position-statement-hormonal-management-adult-transgender-and-gender-diverse)",
         "[RACGP: Hormone therapy for trans and gender diverse patients in the general practice setting](https://www1.racgp.org.au/getattachment/d0c29d2a-ee67-4ef0-a125-65c2694f3cb2/Hormone-therapy-for-trans-and-gender-diverse-patie.aspx)",
-        "[Equinox hormone therapy prescribing guide for GPs, v3.0, July 2020 (AusPATH-endorsed; archived copy)](https://web.archive.org/web/20261114181419/https://equinox.org.au/wp-content/uploads/2021/07/ht-prescribing-guideline-v3-aug-2020.pdf)",
         "[SA Health State-wide Gender Diversity Model of Care](https://www.sahealth.sa.gov.au/wps/wcm/connect/d70c3a24-a054-4f6a-b56c-17152faa9d5c/Model+of+care_Gender+Diversity_Jul2023_FINAL_FOR+PUBLICATION.pdf?MOD=AJPERES)",
         "[SHINE SA referral pathways for trans and gender diverse care](https://shinesa.org.au/media/2023/09/Referral-Pathways-for-Trans-and-Gender-Diverse-Care.pdf)",
         "[PBS: testosterone items and the Authority wording](#/costs/authority#sec-costs-authority-1)",
@@ -206,21 +205,16 @@
     },
     {
       "n": 13,
-      "text": "Therapeutic Goods Administration. Product Information safety updates – August 2026 (Cosudex: interstitial lung disease added to section 4.4, approved 8 July 2026). Published 11 September 2026. Accessed 31 October 2026. Archived copy, Internet Archive, 14 September 2026.",
-      "url": "https://web.archive.org/web/20260914002458/https://www.tga.gov.au/news/safety-updates/product-information-safety-updates-august-2026"
-    },
-    {
-      "n": 14,
       "text": "Canberra Health Services. MHJHADS Intramuscular Medication Administration Procedure (CHS25/344): needle selection, hand hygiene and the Z-track technique. Canberra: Canberra Health Services. Accessed 20 November 2026.",
       "url": "https://www.canberrahealthservices.act.gov.au/__data/assets/word_doc/0015/3018102/MHJHADS-Intramuscular-Medication-Administration-Procedure.docx"
     },
     {
-      "n": 15,
+      "n": 14,
       "text": "Services Australia. Manage PBS reason and rejection codes (codes 103, 104 and 105: Medicare number not matched with the patient's name) (page last updated 1 November 2026). Canberra: Australian Government. Accessed 29 November 2026.",
       "url": "https://www.servicesaustralia.gov.au/manage-pbs-reason-and-rejection-codes"
     },
     {
-      "n": 16,
+      "n": 15,
       "text": "Services Australia. How you update your name, date of birth or gender for Medicare (page last updated 2 April 2026). Canberra: Australian Government. Accessed 29 November 2026.",
       "url": "https://www.servicesaustralia.gov.au/how-you-update-your-name-date-birth-or-gender-for-medicare"
     }
