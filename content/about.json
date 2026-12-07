@@ -137,14 +137,14 @@
     {
       "h": "Corrections",
       "paras": [
-        "If something is wrong, out of date or missing, [send feedback](#/feedback), or email gamsaenquiries@gmail.com. Safety errors are fixed first."
+        "If something is wrong, out of date or missing, [send feedback](#/feedback), or email enquiries@gamsa.au. Safety errors are fixed first."
       ],
       "bullets": []
     },
     {
       "h": "Complaints",
       "paras": [
-        "Please send any complaint about this site through the [feedback form](#/feedback), or email gamsaenquiries@gmail.com if the form does not work for you. Both are recorded and answered. If you are not satisfied with the reply, you can go to:"
+        "Please send any complaint about this site through the [feedback form](#/feedback), or email enquiries@gamsa.au if the form does not work for you. Both are recorded and answered. If you are not satisfied with the reply, you can go to:"
       ],
       "bullets": [
         "**Health and Community Services Complaints Commissioner (HCSCC SA)**: independent complaints about health services in South Australia, including pharmacists. [HCSCC website](https://www.hcscc.sa.gov.au/).",
@@ -164,7 +164,7 @@
         "**Relies on:** HTML, CSS, JavaScript and WAI-ARIA.",
         "**How it is checked:** every release is tested with automated tools (axe), in light and dark mode, with keyboard-only and zoom checks.",
         "**Known gaps:** the PDFs are not fully tagged for screen readers; the same content is on the web pages.",
-        "**Spam check on forms:** the feedback and report forms use Cloudflare Turnstile to stop spam. It is outside our control. It may not work with some screen readers, voice control, switch access, older browsers or strict privacy settings. If it blocks you, email gamsaenquiries@gmail.com instead."
+        "**Spam check on forms:** the feedback and report forms use Cloudflare Turnstile to stop spam. It is outside our control. It may not work with some screen readers, voice control, switch access, older browsers or strict privacy settings. If it blocks you, email enquiries@gamsa.au instead."
       ]
     }
   ],

@@ -393,7 +393,7 @@ AUTHOR = {"@type": "Person", "name": "Theodore South", "jobTitle": "Registered p
           "hasCredential": "BPharm (Hons)"}
 ORG = {"@type": "Organization", "name": "Gender-Affirming Medicines South Australia",
        "alternateName": "GAMSA", "url": SITE + "/", "logo": SITE + "/og-image.png",
-       "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "gamsaenquiries@gmail.com", "availableLanguage": "en-AU"}}
+       "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "enquiries@gamsa.au", "availableLanguage": "en-AU"}}
 
 def head(title, desc, path, extra=""):
     url = SITE + path
