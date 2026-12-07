@@ -1,73 +1,73 @@
 {
- "note": "Per-page review dates (v21). A page is listed only where a dated document says it was checked. All other guide pages show Last updated from content/changes.json. Sub-pages take their starting page's line. Written 26 Nov 2026; see claude/v21-prep/review-dates.md. 29 Nov 2026: Ted reviewed v21.0 and asked for every review date to be set to that day; the six newest guide pages were added.",
+ "note": "Per-page review dates (v21). A page is listed only where a dated document says it was checked. All other guide pages show Last updated from content/changes.json. Sub-pages take their starting page's line. Written 26 Nov 2026; see claude/v21-prep/review-dates.md. 29 Nov 2026: Ted reviewed v21.0 and asked for every review date to be set to that day; the six newest guide pages were added. 7 Dec 2026: Ted asked for every review date to be set to that day ('update all last reviewed site wide to today').",
  "reviewed": {
   "/doses": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check part 2 2026-11-16.md (names the doses page); also GAC – Reference check v19 2026-10-24.md and GAC – Wording check against references 2026-11-15.md"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check part 2 2026-11-16.md (names the doses page); also GAC – Reference check v19 2026-10-24.md and GAC – Wording check against references 2026-11-15.md"
   },
   "/monitoring": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check part 2 2026-11-16.md (names the blood tests page); also GAC – Wording check against references 2026-11-15.md"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check part 2 2026-11-16.md (names the blood tests page); also GAC – Wording check against references 2026-11-15.md"
   },
   "/costs": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check part 2 2026-11-16.md (names the costs page); also GAC – Reference check v19 2026-10-24.md"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check part 2 2026-11-16.md (names the costs page); also GAC – Reference check v19 2026-10-24.md"
   },
   "/using": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md (names the using your medicine page); also GAC – Reference check v19 2026-10-24.md"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md (names the using your medicine page); also GAC – Reference check v19 2026-10-24.md"
   },
   "/pharmacy": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md (names the pharmacy page); also GAC – Reference check v19 2026-10-24.md"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md (names the pharmacy page); also GAC – Reference check v19 2026-10-24.md"
   },
   "/starting-hormones": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md section D (checked in full on 8 Nov, then re-checked)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md section D (checked in full on 8 Nov, then re-checked)"
   },
   "/parents": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md section D: parents checked in full on 8 Nov"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md section D: parents checked in full on 8 Nov"
   },
   "/add-on-therapies": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md (names the add-ons page: PSA and finasteride)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Wording check against references 2026-11-15.md (names the add-ons page: PSA and finasteride)"
   },
   "/related-care": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Reference check v19 2026-10-24.md (all sentences with a reference number, whole site)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Reference check v19 2026-10-24.md (all sentences with a reference number, whole site)"
   },
   "/clinician-guide": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Reference check v19 2026-10-24.md (whole site); sign-off sheet items on the clinicians page, confirmed 31 Oct 2026"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Reference check v19 2026-10-24.md (whole site); sign-off sheet items on the clinicians page, confirmed 31 Oct 2026"
   },
   "/ally-guide": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Reference check v19 2026-10-24.md (whole site)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md); earlier: GAC – Reference check v19 2026-10-24.md (whole site)"
   },
   "/where-to-start": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
   },
   "/diy-hormones": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
   },
   "/health-checks": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
   },
   "/travel": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
   },
   "/low-dose": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
   },
   "/stopping": {
-   "date": "2026-11-29",
-   "evidence": "Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
+   "date": "2026-12-07",
+   "evidence": "Theodore South's review on 7 Dec 2026, after approving v21.4 (the site-wide clinical check, GAC – Clinical content check 2026-12-06.md); before that: Theodore South's review of v21.0 on 29 Nov 2026, with the outsider review (GAC – Outsider review v21 2026-11-28.md)"
   }
  }
 }

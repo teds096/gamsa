@@ -126,13 +126,13 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/about.json#Who made this site and why",
         "content/about.json#How GAMSA stays current"
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "fp": {
           "content/about.json#Who made this site and why": "9fa295563834",
           "content/about.json#How GAMSA stays current": "3c549e5635fe"
@@ -144,7 +144,7 @@
       "title": "Starting hormones",
       "subtitle": "First steps for adults, and how estradiol and testosterone differ",
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/wheretostart.json#The steps at a glance",
         "content/wheretostart.json#Do I need a letter from a psychiatrist?",
@@ -646,14 +646,14 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/pharmacy.json#If you live outside Adelaide",
         "content/pharmacy.json#Getting your name right on the label",
         "content/pharmacy.json#What to tell the pharmacist, and what to avoid"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/pharmacy.json#If you live outside Adelaide": "ff84e9000fe4",
           "content/pharmacy.json#Getting your name right on the label": "83b34102b9d9",
@@ -739,14 +739,14 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/dosing.json#If your medicine is hard to get",
         "content/pharmacy.json#If you run out and have no script",
         "template.html#renderMeds"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
           "content/dosing.json#If your medicine is hard to get": "f335fa3c58fa",
           "content/pharmacy.json#If you run out and have no script": "1d12160c4886",
@@ -841,7 +841,7 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/costs.json#What the PBS is",
         "content/costs.json#What you pay at the counter",
@@ -851,7 +851,7 @@
         "content/costs.json#If cost is a barrier"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/costs.json#What the PBS is": "7653c096838b",
           "content/costs.json#What you pay at the counter": "369e69633241",
@@ -935,13 +935,13 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/administration.json#Putting on and changing a patch",
         "content/administration.json#Applying gel, and keeping it off other people"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
           "content/administration.json#Putting on and changing a patch": "4d8fe043ddf3",
           "content/administration.json#Applying gel, and keeping it off other people": "3ae1604ea2cc"
@@ -1086,7 +1086,7 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/administration.json#Your long-acting injection: finding the right spot",
         "content/administration.json#What happens at the injection appointment",
@@ -1148,14 +1148,14 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/administration.json#Taking tablets and capsules",
         "content/administration.json#When you miss a dose",
         "content/administration.json#Storing your medicine safely at home"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
           "content/administration.json#Taking tablets and capsules": "0476ab9328f0",
           "content/administration.json#When you miss a dose": "dcc7277c4bac",
@@ -1275,7 +1275,7 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it",
         "content/monitoring.json#Blood tests and reviews",
@@ -1413,13 +1413,13 @@
         }
       ],
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/resources.json#Care and support in South Australia",
         "content/resources.json#National information"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/resources.json#Care and support in South Australia": "059d6fd56ca0",
           "content/resources.json#National information": "0f0dd6050ba4"
@@ -1431,7 +1431,7 @@
       "title": "Harm reduction for DIY hormones",
       "subtitle": "Hormones without a prescription: staying safer, clean needles, and getting help",
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/diyhormones.json"
       ],
@@ -1631,7 +1631,7 @@
         }
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/diyhormones.json": "05ee469608a3"
         }
@@ -1642,7 +1642,7 @@
       "title": "Words and terms",
       "subtitle": "Words about gender and trans people",
       "audience": "you",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/terminology.json#Where should I start?",
         "content/terminology.json#Are sex, gender and sexual orientation the same thing?",
@@ -1753,7 +1753,7 @@
         }
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "fp": {
           "content/terminology.json#Where should I start?": "243aa0cbea44",
           "content/terminology.json#Are sex, gender and sexual orientation the same thing?": "02aad74cf9bc",
@@ -1905,14 +1905,14 @@
         }
       ],
       "audience": "allies",
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/allies.json#How to help with their medicines",
         "content/allies.json#Pharmacy visit checklist",
         "template.html#renderMeds"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/allies.json#How to help with their medicines": "e143123bde9b",
           "content/allies.json#Pharmacy visit checklist": "bb98e423b64d",
@@ -2003,7 +2003,7 @@
           ]
         }
       ],
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/allies.json#What the medicines are",
         "content/administration.json#What happens at the injection appointment",
@@ -2102,7 +2102,7 @@
           ]
         }
       ],
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/allies.json#What actually goes wrong",
         "content/monitoring.json#Blood tests and reviews"
@@ -2193,13 +2193,13 @@
           ]
         }
       ],
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/allies.json#Being an ally more broadly",
         "content/allies.json#Local services"
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/allies.json#Being an ally more broadly": "9ea0c2edb3d4",
           "content/allies.json#Local services": "0068e9e00931"
@@ -2308,12 +2308,12 @@
           ]
         }
       ],
-      "updated": "2026-11-29",
+      "updated": "2026-12-07",
       "sources": [
         "content/parents.json"
       ],
       "synced": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "fp": {
           "content/parents.json": "da90372032b6"
         }
