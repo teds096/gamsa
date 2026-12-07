@@ -13,9 +13,9 @@
       "h": "What actually goes wrong",
       "body": [
         "Day to day, the problems are rarely medical. A patch brand may be out of stock. A script may have expired. A pharmacy may quote a private price when the PBS price applies. Or the name on a label may be wrong. The [supply page](#/supply), the [costs guide](#/costs) and the [pharmacy guide](#/pharmacy) are made for these moments. You can use them on someone's behalf.",
-        "Serious problems are uncommon. Routine checks prevent most of them, which is why the blood tests matter. Oestrogen slightly raises the risk of blood clots [1]. The risk is higher with smoking, long periods without moving, and some older types of oestrogen. So clinicians use estradiol, check the risk, and act on leg swelling or sudden breathlessness [1].",
+        "Serious problems are uncommon. Routine checks prevent most of them, which is why the blood tests matter. Oestrogen slightly raises the risk of blood clots [1]. The risk is higher with smoking, obesity, older age and some older types of oestrogen [1, 2]. So clinicians use estradiol and check each person's risk [1, 2].",
         "Testosterone can thicken the blood (a high haematocrit). The regular blood test picks this up. It is managed by changing the dose or form [1]. Spironolactone can raise potassium, and cyproterone can affect the liver. So both are checked on blood tests too [1, 2].",
-        "The long-acting testosterone injection has a rare risk in the minutes after the dose. Oil can reach the lungs, or an allergic reaction can happen. That is why the person is asked to wait at the clinic afterwards [1].",
+        "The long-acting testosterone injection has a rare risk in the minutes after the dose. Oil can reach the lungs, or an allergic reaction can happen. That is why the person is asked to wait at the clinic afterwards [1][3].",
         "In every case, the way to prevent problems is the same. The person keeps their reviews and has blood tests when asked. They tell the prescriber or pharmacist about new medicines, smoking or symptoms."
       ],
       "nav": "What goes wrong"
@@ -75,6 +75,11 @@
       "n": 2,
       "text": "Cheung AS, Wynne K, Erasmus J, Murray S, Zajac JD. Position statement on the hormonal management of adult transgender and gender diverse individuals. Med J Aust. 2019;211(3):127-33. Accessed 17 October 2026.",
       "url": "https://www.mja.com.au/journal/2019/211/3/position-statement-hormonal-management-adult-transgender-and-gender-diverse"
+    },
+    {
+      "n": 3,
+      "text": "Reandron 1000 (testosterone undecanoate) injection, Australian Product Information, section 4.4 (date of revision 11 December 2025). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/reandron-1000?bid=80d2b4e9-5872-4a5d-b5c1-a53300fdc619"
     }
   ],
   "kicker": "For supporters"

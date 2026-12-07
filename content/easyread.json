@@ -413,7 +413,8 @@
                 "Testosterone on the **PBS** needs a specialist.",
                 "If a specialist gives you your hormones, they can write the script.",
                 "If your GP gives you your hormones, you see a specialist one time.",
-                "Your GP can write the script once that visit is booked."
+                "Your GP can write the script once they have talked with the specialist.",
+                "Or once they have sent you a **referral** to see one."
               ]
             },
             {
@@ -517,12 +518,12 @@
         }
       ],
       "synced": {
-        "date": "2026-11-29",
+        "date": "2026-12-07",
         "fp": {
           "content/wheretostart.json#The steps at a glance": "9ad14785130b",
           "content/wheretostart.json#Do I need a letter from a psychiatrist?": "526a496fbf14",
           "content/wheretostart.json#Two main paths, and lower doses": "74b4723140a1",
-          "content/wheretostart.json#Where does the path differ by medicine?": "b5a742575491",
+          "content/wheretostart.json#Where does the path differ by medicine?": "96b82ba504ed",
           "content/wheretostart.json#1. Find a GP or another prescriber": "493ee63db5fe",
           "content/wheretostart.json#If a GP says no, or is not sure": "53657dbf98cb",
           "content/wheretostart.json#Telehealth and living outside Adelaide": "49b6200fb2b1",
@@ -534,7 +535,7 @@
           "content/wheretostart.json#5. Talk through the changes and give consent": "0125d620169e",
           "content/wheretostart.json#6. Fertility and contraception": "a6c3851d1960",
           "content/wheretostart.json#7a. Your first script for estradiol-based hormone therapy": "6f6824366c54",
-          "content/wheretostart.json#7b. Your first script for testosterone-based hormone therapy": "1d7147f1c209",
+          "content/wheretostart.json#7b. Your first script for testosterone-based hormone therapy": "a65acf7ebb01",
           "content/wheretostart.json#8. Your pharmacy": "49f8b5fdef9c",
           "content/wheretostart.json#9. Check-ups and blood tests in the first year": "3d133b49f9a2",
           "content/wheretostart.json#If your medicine is in short supply": "31bc88918f2b",
@@ -1044,6 +1045,14 @@
                 "Young people can ring Kids Helpline on **1800 55 1800**, any time.",
                 "Aboriginal and Torres Strait Islander people can ring 13YARN on **13 92 76**, any time."
               ]
+            },
+            {
+              "icon": "warn",
+              "lines": [
+                "Zoladex, Lucrin, Eligard and Diphereline are not contraception.",
+                "Do not use them if you are pregnant.",
+                "If you could get pregnant, use condoms."
+              ]
             }
           ],
           "figure": "vg-site"
@@ -1087,14 +1096,14 @@
         "content/medicines.json#testosterone-undecanoate"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
           "content/administration.json#Your long-acting injection: finding the right spot": "3b1be5fa5b2b",
-          "content/administration.json#What happens at the injection appointment": "f6c15c911ff5",
-          "content/administration.json#Learning to inject testosterone yourself": "a154c9ec7ddc",
+          "content/administration.json#What happens at the injection appointment": "ba8842db84e6",
+          "content/administration.json#Learning to inject testosterone yourself": "d8c546ea526b",
           "content/administration.json#Disposing of needles and leftover medicine": "fae7666b4ae1",
-          "content/medicines.json#gnrh-analogues": "c0995edcc0fc",
-          "content/medicines.json#testosterone-undecanoate": "b0ed1c51e4f0"
+          "content/medicines.json#gnrh-analogues": "030eafec69ad",
+          "content/medicines.json#testosterone-undecanoate": "f95f95eb79d7"
         }
       }
     },
@@ -1275,12 +1284,12 @@
         "content/administration.json#Dose and symptom logs to print"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
           "content/dosing.json#Start here: the dose is yours, and only your prescriber sets it": "716b953dbe57",
           "content/monitoring.json#Blood tests and reviews": "3380b09c9063",
           "content/monitoring.json#Getting the timing of the blood test right": "0c9699c1eb9d",
-          "content/monitoring.json#Reading your results": "49d5e99028a9",
+          "content/monitoring.json#Reading your results": "cf35f7bb3a18",
           "content/administration.json#Dose and symptom logs to print": "342f20ce3253"
         }
       }
@@ -1594,7 +1603,7 @@
               "icon": "warn",
               "lines": [
                 "Is your leg sore, red and swollen?",
-                "See a doctor straight away.",
+                "See a doctor straight away or go to the emergency department.",
                 "It can be a blood clot."
               ]
             },
@@ -2001,10 +2010,10 @@
         "content/administration.json#Your long-acting injection: finding the right spot"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
           "content/allies.json#What the medicines are": "165a1ab52078",
-          "content/administration.json#What happens at the injection appointment": "f6c15c911ff5",
+          "content/administration.json#What happens at the injection appointment": "ba8842db84e6",
           "content/administration.json#Your long-acting injection: finding the right spot": "3b1be5fa5b2b"
         }
       }
@@ -2056,7 +2065,8 @@
             {
               "icon": "warn",
               "lines": [
-                "A swollen, painful leg.",
+                "A swollen, painful leg can be a blood clot.",
+                "See a doctor straight away or go to the emergency department.",
                 "Sudden trouble breathing or chest pain.",
                 "Feeling very unwell after an injection.",
                 "These need urgent help.",
@@ -2098,9 +2108,9 @@
         "content/monitoring.json#Blood tests and reviews"
       ],
       "synced": {
-        "date": "2026-12-05",
+        "date": "2026-12-07",
         "fp": {
-          "content/allies.json#What actually goes wrong": "1ca655a99232",
+          "content/allies.json#What actually goes wrong": "778ff06ec6b2",
           "content/monitoring.json#Blood tests and reviews": "3380b09c9063"
         }
       }

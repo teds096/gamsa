@@ -23,7 +23,7 @@
       "body": [
         "Estradiol is the oestrogen used in gender-affirming hormone therapy in Australia. It is the same hormone a body makes naturally, given as a medicine.",
         "It comes as tablets, skin patches and skin gel. You and your prescriber choose the form together, based on your health and what suits your life.",
-        "Patches and gel do not pass through the liver first. So they are preferred when the risk of blood clots is higher [1].",
+        "Australian guidance says patches and gel may be preferred when the risk of blood clots is higher [1][4].",
         "Ethinylestradiol, the oestrogen in the combined pill, is not used for gender affirmation. The high doses used until 1989 were linked to more clots [1].",
         "Estradiol injections and implants are not available as registered products here. Compounded (pharmacy-made) versions exist. But they are not tested for strength, how well they work, safety or quality control. Australian guidance advises caution [1].",
         "Australia's 2026 standards of care say implants are not recommended for starting therapy. But many people prefer them for maintenance, once treatment is settled. They often give higher oestradiol levels. They come only from pharmacies that make and sterilise them, and private fees apply. Blood tests are used to time the next implant. Their clot risk is not known [3]."
@@ -115,18 +115,18 @@
       "list": [
         "Spironolactone (Spiractin, Aldactone and generics): a daily tablet, usually 50–200 mg daily in Australian guidance [4], and 100–200 mg in the 2019 position statement [1]",
         "Spironolactone monitoring: it is also a diuretic (a water tablet). So blood tests check electrolytes (blood salts such as potassium) and kidney function, along with your blood pressure [4][22]",
-        "Cyproterone acetate (Androcur, Anterone, Cyproterone Sandoz): a stronger blocker, and a progestogen in its own right. Australian guidance gives a range, from lowest to highest: 12.5 mg once a week, 12.5 mg (a quarter tablet) twice a week or every second day, up to 25 mg daily [4]",
+        "Cyproterone acetate (Androcur, Anterone, Cyproterone Sandoz): a potent blocker, favoured when strong testosterone suppression is wanted, and a progestogen in its own right. Australian guidance gives a range, from lowest to highest: 12.5 mg once a week, 12.5 mg (a quarter tablet) twice a week or every second day, up to 25 mg daily [4]",
         "Cyproterone monitoring: blood tests usually include liver function [4]",
-        "Finasteride and dutasteride are not general blockers. They are commonly added for scalp hair loss. But Australian guidance notes it is unclear whether they add benefit [4]"
+        "Finasteride and dutasteride are not general blockers. They are commonly added for scalp hair loss. But Australian guidance notes it is unclear whether they add benefit [4]. In December 2026 the TGA announced stronger warnings about mood: depression, anxiety and thoughts of suicide have been reported [4][41]"
       ],
-      "note": "Spironolactone and potassium interact. Tell your pharmacist about any potassium supplements, salt substitutes or blood pressure medicines before you start.",
+      "note": "Spironolactone and potassium interact. Tell your pharmacist about any potassium supplements, salt substitutes or blood pressure medicines before you start [4][43].",
       "nav": "Androgen blockers"
     },
     {
       "h": "Progestogens",
       "body": [
         "Progestogens are a separate group of hormones that some people take with oestrogen. If one is used, Australia's 2026 standards of care prefer micronised progesterone (for example Prometrium) [4].",
-        "There is limited evidence on whether progestogens add anything to breast development or mood. That is why prescribers do not all do the same thing. It is a fair thing to ask about.",
+        "There is limited evidence on whether progestogens add anything to breast development or mood [4]. That is why prescribers do not all do the same thing. It is a fair thing to ask about.",
         "They are also used the other way around. Periods may continue on testosterone and cause distress. If so, the options include a higher testosterone dose, a progestogen tablet, or an IUD that releases a progestogen [1]."
       ],
       "list": [
@@ -142,7 +142,7 @@
         "The gels and cream suit a daily routine. They also let the dose be changed in smaller steps. A clinician gives the long-acting injection every few months.",
         "A small number of people use testosterone implants (pellets). They last several months. But they are not PBS-subsidised and can only be made by a compounding pharmacy [13].",
         "On the PBS, every testosterone product needs an Authority prescription. Your prescriber arranges that before you get to the pharmacy [14][15].",
-        "**Why does testosterone need a PBS Authority?** Every PBS testosterone product is listed as Authority Required [15][16]. For gender-affirming care, a GP who prescribes needs a one-time specialist visit with an endocrinologist, urologist or sexual health physician. It can be in person or by telehealth. That specialist's name is then used on later scripts. If one of these specialists prescribes for you, they can write the PBS script themselves [15]. A script can also be written once an appointment with the specialist is booked [16]. The [Authority wording card](#/clinician-guide) explains the wording for prescribers and pharmacists.",
+        "**Why does testosterone need a PBS Authority?** Every PBS testosterone product is listed as Authority Required [15][16]. For gender-affirming care, a GP who prescribes needs a one-time specialist visit with an endocrinologist, urologist or sexual health physician. It can be in person or by telehealth. That specialist's name is then used on later scripts. If one of these specialists prescribes for you, they can write the PBS script themselves [15]. A GP or nurse practitioner can also write the script once they have consulted one of these specialists, or referred you to one for assessment [15]. The [Authority wording card](#/clinician-guide) explains the wording for prescribers and pharmacists.",
         "**Which testosterone injections are there?** The long-acting testosterone undecanoate injection, 1,000 mg in 4 mL, is on the PBS under four brands: Reandron 1000, Gonadron, Rejunon 1000 and Testosterone ADVZ 1000 [15]. Two shorter-acting injections, Primoteston Depot and Sustanon 250, are not PBS-subsidised [16].",
         "**Are there testosterone patches?** Not at present. The TGA cancelled the Androderm testosterone patches at the sponsor's request. The 12.2 mg patch was cancelled from 29 June 2022, and the 24.3 mg patch from 26 June 2025 [17][18]. Australia's 2026 standards of care list testosterone as gels, a cream and injections [16].",
         "**Can testosterone be an e-script?** Electronic prescriptions can be used for any medicine anywhere in Australia. You can still ask for a paper script. An e-script arrives as a token, usually a QR code, by SMS or email [19]."
@@ -151,7 +151,7 @@
         "Testosterone undecanoate (Reandron 1000, and newer brands including Gonadron and Rejunon 1000): 1,000 mg in 4 mL, injected deep into a muscle. A second dose about six weeks after the first, then one every 10 to 14 weeks [1][16][20]",
         "Testosterone 1% gel (Testogel): a metered pump giving 12.5 mg per press, or 5 g sachets, applied daily. Australian standards give one to eight pumps, or one to two sachets, daily. Four pumps is often enough for the full effects of testosterone [4][14]",
         "Testosterone 2% gel (Testavan): 23 mg per press, one to three presses daily. And 5% cream (AndroForte 5): 1–4 mL daily, often 2 mL [4][14]",
-        "Shorter-acting esters: testosterone enantate (Primoteston Depot) and Sustanon, usually 125–250 mg every two to four weeks [4]. Primoteston Depot was removed from the PBS on 1 February 2018 [21]. It is now a private prescription [38]. Sustanon is not PBS-subsidised either [14][22]",
+        "Shorter-acting esters: testosterone enantate (Primoteston Depot) and Sustanon, usually 125–250 mg every two to four weeks [4]. Primoteston Depot was removed from the PBS on 1 February 2018 [21]. It is now a private prescription [38]. Sustanon is not PBS-subsidised either [14][22]. Sustanon is made with peanut oil, so it must not be used by anyone allergic to peanuts or soya [16][42]",
         "Monitoring: trough total testosterone (the level just before a dose is due) and haematocrit (the share of the blood made up of red cells). See the [blood tests section](#/monitoring#sec-monitoring-0) on the Blood tests and monitoring page [1][4]"
       ],
       "note": "Testosterone can harm a developing pregnancy and does not reliably stop ovulation. If pregnancy is possible for you, talk with your prescriber about contraception. Do not assume testosterone covers it [1].",
@@ -248,7 +248,7 @@
       "h": "Puberty blockers (GnRH analogues)",
       "body": [
         "These medicines pause puberty. They switch off the signal from the brain that drives it. They are given as an implant or a long-acting (depot) injection, always under specialist care.",
-        "Australia's standards of care for children and adolescents name goserelin (Zoladex), leuprorelin (Lucrin, Eligard) and triptorelin (Diphereline). They are repeated every one to six months, depending on the product [23].",
+        "Australia's standards of care for children and adolescents name goserelin (Zoladex), leuprorelin (Lucrin, Eligard) and triptorelin (Diphereline). They are repeated every one to six months, depending on the product and strength [23][44].",
         "Since 1 October 2026, triptorelin 3.75 mg (Diphereline), a monthly injection, has been on the PBS with no restriction (item 9378N) [24]. Since 1 December 2026, so has the goserelin 10.8 mg implant (Zoladex 10.8, item 8093Y) [39][40]. But both listings carry a note that the medicine \"is not for use in gender dysphoria in minors\" [24][39]. Goserelin 3.6 mg and leuprorelin are PBS-listed only for other conditions. So all of them are private prescriptions for puberty suppression. SA Health's model of care (2023) notes the cost if a young person cannot get them through a hospital: several thousand dollars a year [25].",
         "Access to goserelin has been changing. The 3.6 mg implant was due to leave the PBS on 1 November 2026. A free Zoladex Continuity Program was planned in its place [26]. On 23 September 2026 the sponsor, AstraZeneca, said instead that the implant will stay on the PBS until 1 May 2027. It also said that PBS prescriptions written by 30 April 2027 can be filled until 1 May 2028, and that the Continuity Program will not go ahead [27]. The implant did not leave. In December 2026 it is still PBS-listed, for other conditions only. The PBS Summaries of Changes for 1 November and 1 December 2026 list no change to it, and no deletion notice up to 1 February 2027 [28][29][40]. The 1 May 2027 date is the sponsor's. The PBS has not yet published an end date. If this affects you or your child, ask your prescriber and your pharmacist well before the next dose is due.",
         "PBS information (not GAMSA's own): the triptorelin and goserelin 10.8 mg listings and the PBS note quoted in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 6 November 2026 (triptorelin) and 4 December 2026 (goserelin)."
@@ -347,7 +347,7 @@
     },
     {
       "n": 15,
-      "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL modified release injection, PBS item 10205D, General Schedule, Authority Required; brands Gonadron, Rejunon 1000, Reandron 1000 and Testosterone ADVZ 1000. Accessed 24 October 2026.",
+      "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL modified release injection, PBS item 10205D, General Schedule, Authority Required; brands Gonadron, Rejunon 1000, Reandron 1000 and Testosterone ADVZ 1000; prescribing instructions for the androgen deficiency restriction (from 1 December 2026). Accessed 6 December 2026.",
       "url": "https://www.pbs.gov.au/medicine/item/10205D"
     },
     {
@@ -474,6 +474,26 @@
       "n": 40,
       "text": "Pharmaceutical Benefits Scheme. Summary of Changes, 1 December 2026: goserelin 10.8 mg implant (8093Y) changed from restricted to unrestricted, with its restriction deleted and a note added; no change to goserelin 3.6 mg implant (1454M) or triptorelin 3.75 mg (9378N); advance notices of deletions for 1 January and 1 February 2027 do not include goserelin. Canberra: Department of Health, Disability and Ageing. Accessed 4 December 2026.",
       "url": "https://www.pbs.gov.au/changes"
+    },
+    {
+      "n": 41,
+      "text": "Therapeutic Goods Administration. Safety warning for people taking finasteride or dutasteride. Safety alert, 1 December 2026. Accessed 6 December 2026.",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/safety-warning-people-taking-finasteride-or-dutasteride"
+    },
+    {
+      "n": 42,
+      "text": "Sustanon 250 (mixed testosterone esters) injection, Australian Product Information, sections 4.3 Contraindications and 4.4 (date of revision 23 February 2026). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/sustanon-250?bid=b9c9fb45-334b-4997-9cfc-a53300fd5fd8"
+    },
+    {
+      "n": 43,
+      "text": "Spiractin (spironolactone) 25 mg and 100 mg tablets, Australian Consumer Medicine Information. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/spiractin?cid=63ff1ef9-9fd8-478d-bc4f-a53300feddb2"
+    },
+    {
+      "n": 44,
+      "text": "Zoladex 3.6 mg and 10.8 mg (goserelin), Lucrin Depot and Eligard (leuprorelin) and Diphereline (triptorelin), Australian Product Information, section 4.2 Dose and method of administration. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/diphereline?bid=fcd098c0-8338-4e6e-8c58-a53300fdd955"
     }
   ]
 }

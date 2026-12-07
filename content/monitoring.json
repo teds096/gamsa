@@ -181,7 +181,7 @@
       "group": "Blood tests for each medicine",
       "body": [],
       "levels": "bicalutamide",
-      "note": "AusPATH lists bicalutamide as not first-line, because of liver and lung harms, including deaths [12]. The lung warning was added to the product information on 9 July 2026 {{SRC:PI-BIC}}."
+      "note": "AusPATH says there is very little evidence for bicalutamide in gender-affirming care, and that guidelines advise trying more established blockers first. Liver and lung harms, including deaths, have been reported [12]. The lung warning was added to the product information on 9 July 2026 {{SRC:PI-BIC}}."
     },
     {
       "h": "Micronised progesterone",
@@ -250,7 +250,7 @@
           ],
           [
             "Finasteride",
-            "No routine blood test. It lowers PSA results, by about half in studies of older men and less in younger men. Tell whoever orders a prostate test [16]"
+            "No routine blood test. It lowers PSA results, by about half in studies of older men and less in younger men. Tell whoever orders a prostate test [16]. In December 2026 the TGA warned that depression, anxiety and thoughts of suicide have been reported. If your mood changes, tell a health professional straight away [18]"
           ],
           [
             "PrEP",
@@ -421,10 +421,10 @@
       "listh": "Things that can make a result look wrong",
       "list": [
         "A sample taken at a different time after the dose from the one your prescriber asked for [1]",
-        "Estradiol gel on the skin where the blood is taken. Ask for the sample from the arm you did not put gel on [1]. It is sensible to do the same with testosterone gel or cream, though the guidelines do not say so",
+        "Estradiol gel on the skin where the blood is taken. Ask for the sample from the arm you did not put gel on [1]",
         "High-dose biotin, found in some hair, skin and nail supplements. It can make some oestradiol tests read falsely high. Tell the collection centre if you take it [1]",
         "Splitting the dose, or letting tablets dissolve under the tongue. This changes when the level peaks [1]",
-        "Haemoglobin and haematocrit: these are read against the range for your affirmed gender once hormones have had time to work. That is about 3 months on testosterone, and about 6 months on estradiol. Your prescriber will tell you which range fits your hormones. On testosterone, the male range is used [1]",
+        "Haemoglobin and haematocrit: these are read against the range for your affirmed gender once hormones have had time to work. Haematocrit changes after about 3 months on testosterone and about 6 months on estradiol; haemoglobin by about 6 months. Your prescriber will tell you which range fits your hormones. On testosterone, the male range is used [1]",
         "Kidney function (eGFR) is worked out from your creatinine, age and recorded sex. So the change over time tells you more than one result [1]",
         "Iron studies: the range for your affirmed gender is used, unless you are pregnant or have periods. Then the female range is used. Your prescriber will tell you which range fits your hormones [1]"
       ]
@@ -478,7 +478,7 @@
     },
     {
       "n": 10,
-      "text": "Spiractin (spironolactone) tablets, Australian Consumer Medicine Information (blood tests: weekly at the start, monthly for 3 months, every 3 months for a year, then every 6 months) (July 2025); Aldactone CMI (June 2025). ACSQHC Medicine Finder. Accessed 17 October 2026.",
+      "text": "Spiractin (spironolactone) tablets, Australian Consumer Medicine Information (blood tests: weekly at the start, monthly for 3 months, every 3 months for a year, then every 6 months when the dose is increased) (July 2025); Aldactone CMI (June 2025). ACSQHC Medicine Finder. Accessed 17 October 2026.",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/spiractin?cid=63ff1ef9-9fd8-478d-bc4f-a53300feddb2"
     },
     {
@@ -515,6 +515,11 @@
       "n": 17,
       "text": "AusPATH 2026, pages 21 (Initial investigations), 30 (cyproterone dose), 36 (Ongoing monitoring of GAHT), 42–43 (Bone health; osteoporosis risk factors), 54–55 (Prolactinoma) and 55–56 (Progesterone). Accessed 6 November 2026.",
       "url": "https://auspath.org.au/wp-content/uploads/2026/05/Standards_of_Care_Digital_Final_30_April_2026.pdf"
+    },
+    {
+      "n": 18,
+      "text": "Therapeutic Goods Administration. Safety warning for people taking finasteride or dutasteride. Safety alert, 1 December 2026. Accessed 6 December 2026.",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/safety-warning-people-taking-finasteride-or-dutasteride"
     }
   ]
 }

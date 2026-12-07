@@ -79,13 +79,22 @@
       ],
       "text": "Androcur (cyproterone acetate) tablets, Australian Product Information, sections 4.3 Contraindications (meningioma) and 4.4 Special warnings and precautions (liver function, adrenocortical function and red cells; liver deaths at 100 mg a day and above; meningioma with long-term use at 25 mg a day and above) (date of revision 25 November 2024). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 7 November 2026."
     },
+    "CMI-CPA": {
+      "name": "Androcur CMI",
+      "url": "https://www.safetyandquality.gov.au/medicine-finder/androcur?bid=382f617c-ba3b-4c71-b611-a53300fd619f",
+      "match": [
+        "Consumer Medicine Information",
+        "Serious side effects"
+      ],
+      "text": "Androcur (cyproterone acetate) tablets, Australian Consumer Medicine Information, Serious side effects (signs of meningioma: call your doctor straight away). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026."
+    },
     "PI-SPI": {
       "name": "Spiractin CMI and Aldactone PI",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/spiractin?bid=47aa9731-067d-4ec6-ac50-a53300fd7d3a",
       "match": [
         "hyperkalaemia"
       ],
-      "text": "Spiractin (spironolactone) tablets, Australian Consumer Medicine Information (blood tests: weekly at the start, monthly for 3 months, every 3 months for a year, then every 6 months) (July 2025); Aldactone Product Information sections 4.3 and 4.4 (hyperkalaemia) (date of revision 18 June 2025). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 7 November 2026."
+      "text": "Spiractin (spironolactone) tablets, Australian Consumer Medicine Information (blood tests: weekly at the start, monthly for 3 months, every 3 months for a year, then every 6 months when the dose is increased) (July 2025); Aldactone Product Information sections 4.3 and 4.4 (hyperkalaemia) (date of revision 18 June 2025). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 7 November 2026."
     },
     "PI-BIC": {
       "name": "Cosudex PI",
@@ -379,7 +388,7 @@
         {
           "id": "spiro-potassium",
           "test": "Potassium, sodium and kidney function (eGFR)",
-          "when": "Before starting, then at each review. The product leaflet suggests more often at first: weekly, then monthly for 3 months, then every 3 months for a year, then every 6 months",
+          "when": "Before starting, then at each review. The product leaflet suggests more often at first: weekly, then monthly for 3 months, then every 3 months for a year, and then every 6 months when the dose is increased",
           "aim": "Within the lab's range",
           "other": [
             {
@@ -464,7 +473,7 @@
           "test": "Headaches and vision (meningioma watch)",
           "when": "No routine scan. Your prescriber keeps your dose, and your total dose over the years, as low as works",
           "aim": "The lowest dose that works",
-          "talkIf": "You have new or worsening headaches, changes in your vision, a seizure, or new weakness: tell your prescriber promptly",
+          "talkIf": "You have headaches that get worse over time, changes in your vision, hearing loss or ringing in the ears, loss of smell, memory loss, a seizure, or new weakness in your arms or legs: call your doctor straight away",
           "clinician": "Meningioma with long-term use at 25 mg a day and above (PI s4.4; contraindicated with present or past meningioma, s4.3); AusPATH: association with more than 50 mg a day or more than 10 g cumulative, monitor cumulative lifetime dose. The PI threshold equals the top of the AusPATH dose range.",
           "sources": [
             {
@@ -478,6 +487,10 @@
             {
               "id": "MJA19",
               "loc": "lowest effective dose"
+            },
+            {
+              "id": "CMI-CPA",
+              "loc": "Serious side effects"
             }
           ]
         },
@@ -527,7 +540,7 @@
           "when": "Before starting, and regularly during treatment. It matters most in the first 6 months, when most liver changes happen",
           "aim": "Within the lab's range",
           "talkIf": "You have yellow skin or eyes, or dark urine: get checked straight away",
-          "clinician": "PI: consider periodic LFTs, most changes within the first 6 months; stop if jaundice. AusPATH: not first-line; regular LFTs throughout. Serum testosterone does not reflect its effect (median 7.7 nmol/L on 25 to 50 mg in a case series).",
+          "clinician": "PI: consider periodic LFTs, most changes within the first 6 months; stop if jaundice or ALT rises above 2 x ULN. AusPATH: not first-line; regular LFTs throughout. Serum testosterone does not reflect its effect (median 7.7 nmol/L on 25 to 50 mg in a case series).",
           "sources": [
             {
               "id": "AUS26",
@@ -685,7 +698,7 @@
             }
           ],
           "talkIf": "It is below about 10 nmol/L or above about 20 nmol/L",
-          "clinician": "Trough, morning before application from the 3rd day on (one week seems reasonable). Contamination from the application site is possible: a reasonable precaution (clinical practice, not stated in the sources) is to collect from skin the gel has not touched.",
+          "clinician": "Trough, morning before application from the 3rd day on (one week seems reasonable).",
           "sources": [
             {
               "id": "AUS26",
@@ -1031,7 +1044,7 @@
       "pages": [
         "cyproterone-acetate"
       ],
-      "key": "Liver tests before and during treatment. Tell your prescriber about new headaches or changes in your vision.",
+      "key": "Liver tests before and during treatment. Call your doctor straight away about headaches that get worse or changes in your vision.",
       "file": "/guides/blood-test-guide-cyproterone.pdf",
       "t": "Cyproterone acetate",
       "reading": [
@@ -1136,7 +1149,6 @@
         "flag",
         "units",
         "timing",
-        "gelarm",
         "hct",
         "egfr",
         "iron"
@@ -1160,7 +1172,6 @@
         "flag",
         "units",
         "timing",
-        "gelarm",
         "hct",
         "egfr",
         "iron"

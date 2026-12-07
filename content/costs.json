@@ -262,15 +262,15 @@
       "h": "Getting testosterone on the PBS: the Authority pathway",
       "body": [
         "There is no PBS listing for gender affirmation. Every PBS testosterone item is listed for androgen deficiency, and each one needs an Authority prescription [20].",
-        "The PBS treatment criteria for the androgen deficiency restriction read: \"Must be treated by a specialist general paediatrician, specialist paediatric endocrinologist, specialist urologist, specialist endocrinologist or a Fellow of the Australasian Chapter of Sexual Health Medicine; or in consultation with one of these specialists; or have an appointment to be assessed by one of these specialists.\" The prescribing instructions add: \"The name of the specialist must be included in the authority application.\" In plain words, once a specialist is involved and named, a GP or nurse practitioner can write the PBS script [29][19].",
+        "Since 1 December 2026 the prescribing instructions for the androgen deficiency restriction say the script must be written by a paediatrician, a urologist, an endocrinologist or a Fellow of the Australasian Chapter of Sexual Health Medicine, or by a doctor or nurse practitioner who has \"consulted one of these specialists, or referred the patient for assessment by one of these specialists\". They also say: \"The name of the specialist must be included in the authority application.\" In plain words, once a specialist is involved and named, a GP or nurse practitioner can write the PBS script [29][19].",
         "This makes the biggest single difference to what you pay. The same vial can cost a ${{PBS:general_copay}} PBS co-payment (${{PBS:conc_copay}} with a concession card) or the full private price; the PBS full price alone is $92.91 [3][6]. Which one you pay depends entirely on whether the paperwork is in place.",
         "Estradiol, spironolactone and cyproterone (its packs of 50) are General Schedule items and need no authority [20].",
-        "PBS information (not GAMSA's own): the treatment criteria and prescribing instruction quoted in this section, and the dispensed price. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 7 November 2026."
+        "PBS information (not GAMSA's own): the prescribing instruction quoted in this section, and the dispensed price. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 6 December 2026."
       ],
       "list": [
         "Ask your prescriber: is this script being written as a PBS Authority item?",
         "Ask whether the specialist referral or consultation is documented, and whose name is on it",
-        "If a referral is pending, an appointment booked with an approved specialist can be enough",
+        "A referral to one of these specialists for assessment is enough for your GP to write the PBS script",
         "To get a referral for the one-off specialist visit, see [Where to start with hormones](#/where-to-start#sec-where-to-start-15)."
       ],
       "note": "If a pharmacy tells you a testosterone script is private, ask whether it could be written as a PBS Authority script instead.",
@@ -282,7 +282,7 @@
         "An Authority prescription is one where the prescriber has to get approval before the PBS will subsidise it. The prescriber asks for approval by phone or online, and online requests can get an answer straight away [33][34]. It happens before you get to the pharmacy. It is a funding step, not a judgement about you.",
         "The uncomfortable part is the wording. There is no PBS indication (listed reason for use) written for gender affirmation.",
         "The PBS item pages for the testosterone products list the possible Authority indications: androgen deficiency, micropenis, pubertal induction, and constitutional delay of growth or puberty [6][10].",
-        "The PBS restriction used is for androgen deficiency. Its clinical criterion reads: \"Patient must have an established pituitary or testicular disorder.\" Its treatment criteria and prescribing instructions are quoted in the section above [29][11].",
+        "The PBS restriction used is for androgen deficiency. Its clinical criterion reads: \"Patient must have an established pituitary or testicular disorder.\" Its prescribing instructions are quoted in the section above [29][11].",
         "Read plainly, that wording does not describe a trans patient at all. It describes a pituitary or testicular disorder that stops the body making enough testosterone.",
         "It is a quirk of a listing written years before anyone was thinking about gender-affirming care. It was never rewritten. It does not mean your prescription is wrong, or that your prescriber has made something up. Your entitlement and your price do not change.",
         "It can still be jarring to see on a screen at the counter. If a pharmacist reacts, it is usually because the wording is unfamiliar, not because they doubt you. They are allowed to dispense it.",
@@ -626,7 +626,7 @@
     },
     {
       "n": 29,
-      "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL injection, PBS item 10205D, restrictions: two for androgen deficiency, one with the criterion \"Patient must have an established pituitary or testicular disorder\", the other for patients \"aged 40 years or older\" who do not have one, with androgen deficiency confirmed by at least two morning blood samples. Every PBS testosterone item lists the same two. Canberra: Department of Health, Disability and Ageing. Accessed 17 October 2026.",
+      "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL injection, PBS item 10205D, restrictions: two for androgen deficiency, one with the criterion \"Patient must have an established pituitary or testicular disorder\", the other for patients \"aged 40 years or older\" who do not have one, with androgen deficiency confirmed by at least two morning blood samples. Every PBS testosterone item lists the same two. Their prescribing instructions (from 1 December 2026) say who may write the script. Canberra: Department of Health, Disability and Ageing. Accessed 6 December 2026.",
       "url": "https://www.pbs.gov.au/medicine/item/10205D"
     },
     {

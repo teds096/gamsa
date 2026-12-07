@@ -8,7 +8,7 @@
                 "The threshold for starting GAHT is informed consent. Mental health professionals are involved when the person asks, or when significant coexisting mental health concerns need management first [1, p12].",
                 "It is not \"hormones on demand\": the adult decides, with full information on benefits, risks and side effects [1, p12].",
                 "Mental health conditions, neurodivergence and eating disorders are not contraindications unless they currently impair capacity to consent. If capacity may be impaired (for example acute psychosis or dementia), stabilise first or use a multidisciplinary team, with guardian input if applicable [1, p20].",
-                "AusPATH provides estradiol-based and testosterone-based consent forms in Appendix B [1, pp71-76]."
+                "AusPATH provides estradiol-based and testosterone-based consent forms in Appendix B [1, pp71-75]."
             ]
         },
         {
@@ -95,7 +95,7 @@
                 "Testavan 2%: 1–3 pumps (23–69 mg) daily",
                 "AndroForte 5% cream: 1–4 mL (50–200 mg) daily; 2 mL is often enough",
                 "Testosterone undecanoate (Reandron and other brands) 1,000 mg/4 mL IM: 250–1,000 mg every 10–14 weeks, first two doses 6 weeks apart; intervals range from about 7 to over 20 weeks [1, p34]",
-                "Testosterone enantate (Primoteston) or mixed esters (Sustanon 250): 125–250 mg every 2–4 weeks; not PBS-subsidised [1, pp33-34]"
+                "Testosterone enantate (Primoteston) or mixed esters (Sustanon 250): 125–250 mg every 2–4 weeks; not PBS-subsidised. Sustanon 250 is in arachis (peanut) oil and is contraindicated in peanut or soya allergy [1, pp33-34] [7]"
             ],
             "note": "Counsel that changes cannot be picked selectively (voice deepening is permanent) [1, p32], on contraception [1, p22], gel transfer [1, p32] and the rare pulmonary oil microembolism with IM injections [1, p33]. Product details: [medicine pages](#/medicines)."
         },
@@ -103,7 +103,7 @@
             "h": "How does the PBS Authority for testosterone work?",
             "list": [
                 "Every PBS testosterone item needs an Authority prescription. There is no PBS listing for gender affirmation; the items are listed for androgen deficiency [1, p33] ([Costs](#/costs/authority#sec-costs-authority-1)).",
-                "AusPATH: the person needs a second opinion from an endocrinologist, urologist or sexual health physician, face to face or by telehealth, or you can prescribe in consultation with one. **The consultation only needs to happen once**, and that specialist's name can be used on later prescriptions. An Authority can also be given while the person has an appointment booked with one of these specialists [1, p33].",
+                "AusPATH: the person needs a second opinion from an endocrinologist, urologist or sexual health physician, face to face or by telehealth, or you can prescribe in consultation with one. **The consultation only needs to happen once**, and that specialist's name can be used on later prescriptions. Since 1 December 2026 the PBS prescribing instructions allow a medical practitioner or nurse practitioner to write the script once they have consulted one of these specialists or referred the person for assessment by one; the specialist's name must be in the Authority application [8].",
                 "The [PBS Authority wording card](#/clinician-guide#authority-card) quotes the restriction and gives a checklist; [Costs](#/costs) explains it for patients.",
                 "Estradiol, spironolactone and cyproterone have PBS listings with no restriction on who prescribes them (see [Costs](#/costs))."
             ]
@@ -135,7 +135,7 @@
             ],
             "note": "Prolactin testing is strongly recommended if there is galactorrhoea, new headaches, visual disturbance or pituitary hormone deficiency [1, p54].",
             "after": [
-                "If haematocrit stays above 0.50 L/L [1, p35, p55] after other causes such as smoking, sleep apnoea, lung or kidney disease are addressed and the dose or interval has been changed, seek advice from the specialist who supports the PBS Authority, or from haematology; seek it sooner if there are symptoms of a clot. AusPATH does not set a referral point for this."
+                "If haematocrit stays above 0.50 L/L after other causes such as smoking, sleep apnoea, lung or kidney disease are addressed, reduce the dose or lengthen the interval, or consider a transdermal product [1, p35, p55]."
             ]
         },
         {
@@ -177,6 +177,16 @@
             "n": 6,
             "text": "Coleman E, Radix AE, Bouman WP, et al. Standards of Care for the Health of Transgender and Gender Diverse People, Version 8. Introduction: health care settings (non-prescribed hormone use). Int J Transgend Health. 2022;23(Suppl 1):S1-259. An overseas guideline, used where Australian guidance is silent. Accessed 29 November 2026.",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9553112/"
+        },
+        {
+            "n": 7,
+            "text": "Sustanon 250 (mixed testosterone esters) injection, Australian Product Information, sections 4.3 Contraindications and 4.4 (date of revision 23 February 2026). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
+            "url": "https://www.safetyandquality.gov.au/medicine-finder/sustanon-250?bid=b9c9fb45-334b-4997-9cfc-a53300fd5fd8"
+        },
+        {
+            "n": 8,
+            "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL injection, PBS item 10205D, Authority Required: Prescribing Instructions for the androgen deficiency restriction (in force from 1 December 2026). Canberra: Department of Health, Disability and Ageing. Accessed 6 December 2026.",
+            "url": "https://www.pbs.gov.au/medicine/item/10205D"
         }
     ],
     "kicker": "For health professionals"

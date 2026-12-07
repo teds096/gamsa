@@ -5,7 +5,7 @@
     {
       "h": "Testosterone undecanoate injection: training package",
       "body": [
-        "A free package for clinics giving the long-acting testosterone injection by the ventrogluteal route: a standard operating procedure and training guide, a one-page treatment-room card, a competency checklist, an adverse event form, a clinic audit tool and a one-page after-injection handout for patients. It was checked against the Australian Product Information for Reandron 1000 and Testosterone ADVZ 1000, a UK manufacturer's administration guidance for the same formulation, SA Health's ventrogluteal brochure, the SESLHD intramuscular injection guideline and the ASCIA anaphylaxis guideline. On 20 November 2026 its needle size, hand hygiene and Z-track steps were also checked against Canberra Health Services' intramuscular medication procedure [13]. All six documents are version 2.10 (5 December 2026), with the anaphylaxis steps re-checked against ASCIA's 2026 guideline. The standard operating procedure and the competency checklist include three patient identifiers, hand hygiene at the 5 Moments, what to do after a needlestick or blood splash, a respectful appointment (name and pronouns, chaperone, least exposure, interpreter), yearly reassessment and a short quiz with answers. Each has a document ID and a next review date (24 October 2027). The package asks for observation for at least 30 minutes after each injection, and recommends, but does not require, a pregnancy test before each injection for anyone who could become pregnant, because testosterone must not be used in pregnancy [1]. Offer it, explain why, and accept a no. Download it from the [testosterone undecanoate page](#/med/testosterone-undecanoate#sec-med-9). To report an error in the training documents, the [feedback page](#/feedback) is preferred; you can also email gamsaenquiries@gmail.com.",
+        "A free package for clinics giving the long-acting testosterone injection by the ventrogluteal route: a standard operating procedure and training guide, a one-page treatment-room card, a competency checklist, an adverse event form, a clinic audit tool and a one-page after-injection handout for patients. It was checked against the Australian Product Information for Reandron 1000 and Testosterone ADVZ 1000, a UK manufacturer's administration guidance for the same formulation, SA Health's ventrogluteal brochure, the SESLHD intramuscular injection guideline and the ASCIA anaphylaxis guideline. On 20 November 2026 its needle size, hand hygiene and Z-track steps were also checked against Canberra Health Services' intramuscular medication procedure [13]. All six documents are version 2.11 (7 December 2026). The anaphylaxis steps were re-checked against ASCIA's 2026 guideline in version 2.10. The standard operating procedure and the competency checklist include three patient identifiers, hand hygiene at the 5 Moments, what to do after a needlestick or blood splash, a respectful appointment (name and pronouns, chaperone, least exposure, interpreter), yearly reassessment and a short quiz with answers. Each has a document ID and a next review date (24 October 2027). The package asks for observation for at least 30 minutes after each injection, and recommends, but does not require, a pregnancy test before each injection for anyone who could become pregnant, because testosterone must not be used in pregnancy [1]. Offer it, explain why, and accept a no. Download it from the [testosterone undecanoate page](#/med/testosterone-undecanoate#sec-med-9). To report an error in the training documents, the [feedback page](#/feedback) is preferred; you can also email gamsaenquiries@gmail.com.",
         "Clinics that would like editable versions of these documents, to adapt to their own procedures, can email gamsaenquiries@gmail.com."
       ],
       "nav": "Training package"
@@ -83,7 +83,8 @@
         "**Testosterone:** may increase ciclosporin levels and the risk of nephrotoxicity [7].",
         "**Micronised progesterone:** Prometrium may raise ciclosporin levels [8].",
         "**Estradiol:** lowers lamotrigine levels and may reduce seizure control, so review the lamotrigine dose when estradiol is started, changed or stopped [9].",
-        "**Bicalutamide:** Bicalutamide is not first-line for gender-affirming care: check liver function regularly, stop it for jaundice or ALT above 2 × the upper limit of normal, and note the new interstitial lung disease precaution [11, 12]. Bicalutamide potentiates warfarin (monitor PT/INR closely and consider anticoagulant dose adjustment) and inhibits CYP3A4 (midazolam levels up to 80% higher): terfenadine, astemizole and cisapride are contraindicated, and use caution with other CYP3A4 substrates such as ciclosporin, calcium channel blockers, HIV antivirals and statins. Photosensitivity reactions are a rare adverse effect [11].",
+        "**Bicalutamide:** Bicalutamide is not first-line for gender-affirming care: check liver function regularly, stop it for jaundice or ALT above 2 × the upper limit of normal, and note the new interstitial lung disease precaution [11, 12]. Bicalutamide potentiates warfarin (monitor PT/INR closely and consider anticoagulant dose adjustment) and inhibits CYP3A4 (midazolam levels up to 80% higher): terfenadine, astemizole and cisapride are contraindicated, and use caution with other CYP3A4 substrates such as ciclosporin, calcium channel blockers, HIV antivirals and statins. Photosensitivity reactions are a rare adverse effect. Androgen deprivation may prolong the QT interval: weigh this with congenital long QT, heart failure, frequent electrolyte abnormalities or QT-prolonging medicines [11].",
+        "**Finasteride and dutasteride, mood:** depression, anxiety and suicidal ideation are reported, sometimes persisting after stopping. Consider any history of depression, anxiety or suicidal ideation before starting, monitor for mood changes and advise prompt review [16].",
         "**PrEP:** On hormones and PrEP? They do not interact. Australian guidelines suggest that anyone on hormones (including people who have a vagina) should take PrEP daily rather than on-demand; keep up kidney function tests, especially with spironolactone [12]."
       ],
       "note": "Patient wording is in the doses guide for [bicalutamide](#/doses/androgen-blockers#sec-doses-androgen-blockers-0) and on the Related care page for [PrEP and hormones](#/related-care#sec-related-care-2)."
@@ -93,7 +94,7 @@
       "nav": "Authority wording card",
       "body": [
         "A printable one-page card on how PBS testosterone prescriptions are worded for gender-affirming care: the indication the Australian position statement tells prescribers to use, who has to be named on the application, and a line to say to the patient at the counter.",
-        "[Authority wording card, version 1.7 (7 November 2026): one page to print (PDF)](/clinicians/pbs-authority-wording-card.pdf)",
+        "[Authority wording card, version 1.9 (7 December 2026): one page to print (PDF)](/clinicians/pbs-authority-wording-card.pdf)",
         "Patients: the plain-language explanation is in the [costs guide](#/costs/authority#sec-costs-authority-1)."
       ]
     },
@@ -195,7 +196,7 @@
     },
     {
       "n": 11,
-      "text": "AstraZeneca Pty Ltd. Cosudex (bicalutamide) Australian Product Information, section 4.4 Special warnings and precautions for use (liver; coumarin anticoagulants; interstitial lung disease), section 4.5 Interactions (cytochrome P450; warfarin), section 4.8 Adverse effects (photosensitivity reaction) and Summary table of changes. Date of revision 9 July 2026. Accessed 31 October 2026.",
+      "text": "AstraZeneca Pty Ltd. Cosudex (bicalutamide) Australian Product Information, section 4.4 Special warnings and precautions for use (liver; coumarin anticoagulants; interstitial lung disease; QT/QTc interval prolongation), section 4.5 Interactions (cytochrome P450; warfarin), section 4.8 Adverse effects (photosensitivity reaction) and Summary table of changes. Date of revision 9 July 2026. Accessed 31 October 2026.",
       "url": "https://www.ebs.tga.gov.au/ebs/picmi/picmirepository.nsf/PICMI?OpenForm&t=&q=bicalutamide"
     },
     {
@@ -217,6 +218,11 @@
       "n": 15,
       "text": "Services Australia. How you update your name, date of birth or gender for Medicare (page last updated 2 April 2026). Canberra: Australian Government. Accessed 29 November 2026.",
       "url": "https://www.servicesaustralia.gov.au/how-you-update-your-name-date-birth-or-gender-for-medicare"
+    },
+    {
+      "n": 16,
+      "text": "Therapeutic Goods Administration. Safety warning for people taking finasteride or dutasteride. Safety alert, 1 December 2026, with Medicines Safety Update. Accessed 6 December 2026.",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/safety-warning-people-taking-finasteride-or-dutasteride"
     }
   ],
   "kicker": "For health professionals"

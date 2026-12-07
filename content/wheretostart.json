@@ -63,7 +63,7 @@
      [
       "First PBS script",
       "Your GP or another doctor can write it. No specialist is needed [2]",
-      "A sexual health physician, endocrinologist or urologist can write it. So can your GP, once you have seen, or booked to see, one of them one time [1, p33] [13]"
+      "A sexual health physician, endocrinologist or urologist can write it. So can your GP, once they have talked with one of them, or referred you to one for assessment [13]"
      ],
      [
       "What you pay",
@@ -258,7 +258,7 @@
    "body": [
     "Every testosterone product on the PBS needs an Authority script [1, p33]. The PBS rule names the specialists who can do this. For adults, they are an endocrinologist, a urologist and a sexual health physician [13]. What you do next depends on who prescribes for you.",
     "**If one of these specialists prescribes for you,** they can write the PBS script themselves. You do not need to see a second specialist [13].",
-    "**If your GP prescribes for you,** you see one of these specialists once, in person or by telehealth, or your GP prescribes in consultation with one. Ask your GP about this one-time visit. They can help you book it, and they can write the PBS script once the appointment is booked. After that, the specialist's name is used on later scripts [1, p33]. [How the PBS Authority works](#/costs/authority#sec-costs-authority-0).",
+    "**If your GP prescribes for you,** you see one of these specialists once, in person or by telehealth, or your GP prescribes in consultation with one. Ask your GP about this one-time visit. They can write the PBS script once they have talked with one of these specialists, or referred you to one for assessment [13]. After that, the specialist's name is used on later scripts [1, p33]. [How the PBS Authority works](#/costs/authority#sec-costs-authority-0).",
     "**Getting a referral.** Ask your GP for a referral to an endocrinologist, urologist or sexual health physician [1, p33]. A nurse practitioner can also refer you [12]. Your GP or the [Trans Health SA directory](https://transhealthsa.com/directory/) can help you find one who sees trans and gender diverse people [4].",
     "**Fees and Medicare.** With a referral, Medicare pays part of the specialist's fee. Without one, Medicare pays a lower rate, so you pay more [12]. A GP referral usually lasts 12 months from your first visit with the specialist [12]. Ask the clinic what you will pay before you book.",
     "If you live more than 100 km from the nearest relevant specialist, the Patient Assistance Transport Scheme (PATS) may help pay to travel to that visit [8].",
@@ -267,7 +267,7 @@
    "list": [
     "**Gel or cream** on your skin each day: Testogel, Testavan or AndroForte 5 [1, p34]. Gel can pass to other people by skin contact, so keep the area covered [1, p32].",
     "**A long-acting injection** (Reandron 1000 and other brands) [9], given at a clinic by a trained health professional [10]. The second dose is about 6 weeks after the first, then one every 10 to 14 weeks [1, p34]. See [The injection at the clinic](#/using/clinic-injection).",
-    "**Short-acting injections at home**: Primoteston Depot or Sustanon 250. They are not on the PBS, so you pay the full private price [1, p33]. You can inject them yourself once someone trained has taught you in person [1, p33] [11]. Sustanon 250 is made with peanut oil, so tell your GP about any peanut allergy [1, p33]. See [Injecting at home](#/using/injecting-at-home)."
+    "**Short-acting injections at home**: Primoteston Depot or Sustanon 250. They are not on the PBS, so you pay the full private price [1, p33]. You can inject them yourself once someone trained has taught you in person [1, p33] [11]. Sustanon 250 is made with peanut oil. It must not be used by anyone allergic to peanuts or soya, so tell your GP about either allergy [1, p33] [17]. See [Injecting at home](#/using/injecting-at-home)."
    ],
    "after": [
     "Testosterone is not contraception, and it can harm a pregnancy. If a pregnancy is possible, use contraception before, during and for a time after testosterone [1, p22]."
@@ -471,7 +471,7 @@
   },
   {
    "n": 13,
-   "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL injection, PBS item 10205D, Authority Required restrictions for androgen deficiency. The treatment criteria name the specialists who may treat (for adults: a specialist urologist, a specialist endocrinologist or a Fellow of the Australasian Chapter of Sexual Health Medicine). A prescriber may also act in consultation with one of them, or the patient may have an appointment to be assessed by one. Open \"Restrictions\" on the item page. Canberra: Department of Health, Disability and Ageing. Accessed 24 November 2026.",
+   "text": "Pharmaceutical Benefits Scheme. Testosterone undecanoate 1 g/4 mL injection, PBS item 10205D, Authority Required restrictions for androgen deficiency. From 1 December 2026 the prescribing instructions name who may write the script (for adults: a urologist, an endocrinologist or a Fellow of the Australasian Chapter of Sexual Health Medicine), or a doctor or nurse practitioner who has consulted one of them or referred the patient for assessment by one. Open \"Restrictions\" on the item page. Canberra: Department of Health, Disability and Ageing. Accessed 6 December 2026.",
    "url": "https://www.pbs.gov.au/medicine/item/10205D"
   },
   {
@@ -488,6 +488,11 @@
    "n": 16,
    "text": "SA Health. Sexual and reproductive health services for LGBTIQA+ people (lists the Adelaide Sexual Health Centre and its services). Accessed 24 November 2026.",
    "url": "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/services/health+services+for/lgbtiqa+health+services/sexual+and+reproductive+health+services+for+lgbtiqa+people"
+  },
+  {
+   "n": 17,
+   "text": "Sustanon 250 (mixed testosterone esters) injection, Australian Product Information, sections 4.3 Contraindications and 4.4 (date of revision 23 February 2026). Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
+   "url": "https://www.safetyandquality.gov.au/medicine-finder/sustanon-250?bid=b9c9fb45-334b-4997-9cfc-a53300fd5fd8"
   }
  ]
 }

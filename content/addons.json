@@ -26,7 +26,7 @@
             [
               "Acne",
               "On testosterone",
-              "First, a retinoid with benzoyl peroxide on the skin. Then doxycycline. Isotretinoin for severe or scarring acne"
+              "A retinoid, or a retinoid with benzoyl peroxide, on the skin. Doxycycline or isotretinoin for moderate to severe acne"
             ],
             [
               "Scalp hair loss",
@@ -87,8 +87,8 @@
       "h": "Acne",
       "body": [
         "These four sections are for people taking testosterone.",
-        "Acne on testosterone happens the same way as other acne. Androgens (hormones such as testosterone) make the skin's oil (sebaceous) glands bigger, and they make more oil [4]. More oil means more pimples on the face and body [4]. Acne tends to start in the first few weeks of treatment. It is most active in the first one to two years. After that it often settles, even without treatment [3].",
-        "Australian guidance uses the usual steps [3]. The first step is a retinoid and benzoyl peroxide, used together on the skin [3]. If that is not enough, the next step is a tetracycline taken by mouth, such as doxycycline [3]. For severe or scarring acne, the next step is isotretinoin [3]. This is a stronger retinoid taken by mouth. It is usually managed with a dermatologist (skin specialist) [3]."
+        "Acne on testosterone happens the same way as other acne. Androgens (hormones such as testosterone) make the skin's oil (sebaceous) glands bigger, and they make more oil [4]. More oil means more pimples on the face and body [4]. Acne usually peaks at about 6 months and gradually improves over time [2]. It is common in the first two years [3].",
+        "For mild to moderate acne, a retinoid, or a retinoid with benzoyl peroxide, on the skin can help [2]. Moderate to severe acne may need a tablet: an antibiotic such as doxycycline, or isotretinoin [2][3]. Isotretinoin is a stronger retinoid taken by mouth. It is usually managed with a dermatologist (skin specialist) [3]."
       ],
       "nav": "Acne",
       "group": "On testosterone"
@@ -97,13 +97,13 @@
       "h": "Scalp hair loss",
       "body": [
         "The body turns testosterone into dihydrotestosterone (DHT), using an enzyme called 5-alpha reductase [5]. DHT drives most of the body changes from testosterone. But its effect on hair roots (follicles) depends on where they are [1]. Follicles on the beard, underarms and pubic area grow larger. Follicles at the temples, crown and front of the scalp tend to shrink. This is the same process behind male-pattern baldness [1]. It is slower to show than acne. It usually takes over twelve months to notice, and it can go on for as long as testosterone does [1].",
-        "Minoxidil, used on the scalp, is an option that is not a hormone. Australian product information says it is not known exactly how it works [6]. It seems to make the hair growth phase last longer [6].",
+        "Minoxidil, used on the scalp, is an option that is not a hormone. Australian product information says it is not known exactly how it works [6].",
         "Finasteride works in a different way. It blocks the enzyme that makes DHT in the scalp [5]. A small review of trans men taking low-dose finasteride found some improvement [1]. They did not have the sexual side effects reported in cisgender men on the same drug. But the evidence is still limited [1]. Depression, anxiety and thoughts of suicide have been reported with finasteride, sometimes continuing after stopping [18]. If your mood changes, tell a health professional straight away [18].",
-        "Finasteride must not be used during pregnancy. This matters if a partner could become pregnant [1]. It also acts on the same pathway that drives the changes from testosterone. So some prescribers treat it as a trade-off to talk through, not a routine add-on [1].",
+        "Like testosterone, finasteride must not be used during pregnancy [1]. Anyone who is or may be pregnant must not handle crushed or broken tablets [5]. It also acts on the same pathway that drives the changes from testosterone. So some prescribers treat it as a trade-off to talk through, not a routine add-on [1].",
         "Hair loss can also take over a year to appear. So it is reasonable to wait before you decide on treatment [1]."
       ],
       "list": [
-        "Finasteride and dutasteride are not general blockers. They are often added for scalp hair loss. Australian guidance says it is unclear if they add benefit [1]"
+        "Finasteride may help scalp hair loss on testosterone, but it might work against the changes testosterone brings, so weigh it against your goals [1]"
       ],
       "nav": "Scalp hair loss",
       "group": "On testosterone"
@@ -133,7 +133,7 @@
         "These three sections are for people taking oestrogen, an androgen blocker, or both. Micronised progesterone is part of estradiol-based hormone therapy, not an add-on. It is covered in the [doses guide](#/doses/progestogens#sec-doses-progestogens-0).",
         "Oestrogen and androgen blockers lower the effect of testosterone on hair roots (follicles). So facial and body hair usually grows more slowly. The change is gradual, and is largest after one to two years [15]. Hormones work on body hair more than on facial hair. They cannot remove hair that has already grown, so many people also use hair removal [16][15].",
         "Two androgen blockers used in Australia are also approved for unwanted hair growth (hirsutism) in women. They are spironolactone [11] and cyproterone acetate [12]. If you already take one as part of estradiol-based therapy, it is already working on hair growth. It is not usually added a second time for hair.",
-        "Shaving, waxing and hair-removal creams are temporary. Laser hair removal and electrolysis give longer-lasting results, but need several sessions [16]. They are procedures, not medicines, so they are not on the PBS [16][17]. Medicare has no item for hair removal [16][17]. You pay for them yourself, and Australian guidance says they are costly [16][17]. If you take isotretinoin for acne, the product information says to avoid waxing, dermabrasion and laser treatment [13]. This applies during the course and for five to six months after it [13]."
+        "Shaving, waxing and hair-removal creams are temporary. Laser hair removal and electrolysis give longer-lasting results, but need several sessions [16]. They are procedures, not medicines, so they are not on the PBS [16][17]. Medicare has no item for hair removal [16][17]. You pay for them yourself, and Australian guidance says they are costly [16][17]. If you take isotretinoin for acne, the product information says to avoid waxing, dermabrasion and laser treatment [13]. This applies during the course and for five to six months after it [13]. The patient leaflet also says to avoid electrolysis [13]."
       ],
       "list": [
         "Body hair usually slows more than facial hair. The largest change is after one to two years [15][16]",
@@ -149,7 +149,7 @@
       "group": "On oestrogen or blockers",
       "body": [
         "Male-pattern scalp hair loss is driven by DHT (dihydrotestosterone). The body makes DHT from testosterone, using an enzyme called 5-alpha reductase [5][1]. Oestrogen and an androgen blocker lower testosterone, which removes much of that drive. So further hair loss often slows or stops [16][15]. Australian guidance says spironolactone and cyproterone have been shown to improve it [16][15].",
-        "Minoxidil, used on the scalp, is an option that is not a hormone. Australian product information says it is not known exactly how it works [6]. It seems to make the hair growth phase last longer [6]. If it spreads from the scalp, it can cause unwanted hair on other parts of the body, such as the face. So wash your hands well after you put it on [6].",
+        "Minoxidil, used on the scalp, is an option that is not a hormone. Australian product information says it is not known exactly how it works [6]. If it spreads from the scalp, it can cause unwanted hair on other parts of the body, such as the face. So wash your hands well after you put it on [6].",
         "Finasteride and dutasteride block 5-alpha reductase. They are not general androgen blockers. They are often added for scalp hair loss. But Australian guidance says it is unclear if they add benefit [16]. Finasteride lowers the results of a prostate blood test called PSA (prostate-specific antigen) [5]. In studies of older men it lowered PSA by about half, and by less in younger men [5]. If you have prostate testing, tell the person who orders it [5]. This applies to anyone with a prostate. In December 2026 the TGA announced stronger warnings about mood for finasteride and dutasteride [18]. Depression, anxiety and thoughts of suicide have been reported, sometimes continuing after stopping [18]. If your mood changes, tell a health professional straight away [18]. For support any time, call Lifeline on 13 11 14 [18]. The finasteride leaflet also lists loss of libido (sex drive) that can continue after stopping [5]."
       ],
       "list": [
@@ -199,7 +199,7 @@
     },
     {
       "n": 5,
-      "text": "Finasteride GH 1 (finasteride 1 mg) tablets, Australian Consumer Medicine Information. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed September 2026.",
+      "text": "Finasteride GH 1 (finasteride 1 mg) tablets, Australian Product Information (section 4.4, PSA) and Consumer Medicine Information. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 6 December 2026.",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/finasteride-gh-1?cid=f38ef489-8d61-46bd-9500-a7ac00f279bb"
     },
     {
@@ -239,7 +239,7 @@
     },
     {
       "n": 13,
-      "text": "Oratane (isotretinoin) capsules, Australian Product Information, section 4.4 (wax epilation, dermabrasion and laser treatment) (date of revision 26 March 2025), and Consumer Medicine Information (avoid during treatment and for 5–6 months after). ACSQHC Medicine Finder. Accessed 17 October 2026.",
+      "text": "Oratane (isotretinoin) capsules, Australian Product Information, section 4.4 (wax epilation, dermabrasion and laser treatment) (date of revision 26 March 2025), and Consumer Medicine Information (avoid waxing and dermabrasion during treatment and for 5–6 months after; avoid facial peels and electrolysis). ACSQHC Medicine Finder. Accessed 17 October 2026.",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/oratane?bid=3ba70e57-e214-4509-856a-a53300fd9674"
     },
     {
