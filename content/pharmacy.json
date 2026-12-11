@@ -35,7 +35,7 @@
       ],
       "listh": "Other leaflets and guides",
       "list": [
-        "Royal Children's Hospital Melbourne: illustrated oestrogen patch information sheet [1]",
+        "Royal Children's Hospital Melbourne: oestrogen patch information sheet [1]",
         "Besins Healthcare Australia: Testogel patient information booklet [2]",
         "Reandron 1000 consumer medicine information, and the product's Australian registration details [3][4]",
         "SA Health: Long Acting Intramuscular Injections brochure, on the side-of-hip site [5]",
@@ -111,14 +111,14 @@
         "If the pharmacist is unsure how, ask whether they can check with their software support",
         "Once it is set, it stays set for that pharmacy"
       ],
-      "note": "A pharmacy can put your name on the label. A prescription still has to carry the name held by Medicare for PBS claims. So the two may not match, and that is normal.",
+      "note": "A pharmacy can put your name on the label [30]. A prescription still has to carry the name held by Medicare for PBS claims [30]. So the two may not match, and that is normal.",
       "nav": "Your name on the label"
     }
   ],
   "references": [
     {
       "n": 1,
-      "text": "The Royal Children's Hospital Melbourne. Oestrogen patch information sheet, version 1. Accessed 24 September 2026.",
+      "text": "The Royal Children's Hospital Melbourne. Oestrogen patch information sheet, version 2 (26 June 2025). Accessed 12 December 2026.",
       "url": "https://www.rch.org.au/uploadedFiles/Main/Content/fertility/Oestrogen%20Patch%20Information%20Sheet%20Version%201.pdf"
     },
     {
@@ -163,7 +163,7 @@
     },
     {
       "n": 10,
-      "text": "Fenway Health. Transgender health: injection guide. Boston: Fenway Health. Accessed 24 September 2026.",
+      "text": "Fenway Health. Safer hormone injection guide. Boston: Fenway Health. Accessed 24 September 2026.",
       "url": "https://fenwayhealth.org/wp-content/uploads/2025/06/Hormone-Injection-Guide-V2024-FINAL_WEB.pdf"
     },
     {
@@ -260,6 +260,11 @@
       "n": 29,
       "text": "NACCHO (National Aboriginal Community Controlled Health Organisation). Aboriginal Community Controlled Health Organisations (ACCHOs). Canberra: NACCHO. Accessed 11 December 2026.",
       "url": "https://www.naccho.org.au/aboriginal-community-controlled-health/"
+    },
+    {
+      "n": 30,
+      "text": "Hava C. Top tips for supporting transgender patients. Australian Pharmacist. 28 July 2022. Accessed 12 December 2026.",
+      "url": "https://www.australianpharmacist.com.au/top-tips-supporting-transgender-patients/"
     }
   ]
 }

@@ -136,7 +136,7 @@
           "body": [
             "Estradiol patches are PBS-listed (Pharmaceutical Benefits Scheme) on the General Schedule, with no restriction attached. So any prescriber can write them, and no authority (special approval) is needed. You pay the standard co-payment [4].",
             "Estradot is listed at 25, 37.5, 50, 75 and 100 micrograms per 24 hours. Its PBS items are 8761D, 8762E, 8763F, 8764G and 8765H. Estraderm MX is listed at 25, 50 and 100 micrograms per 24 hours (items 8311K, 8140K and 8312L) [4].",
-            "In 2026 the PBS general patient co-payment (what you pay) is ${{PBS:general_copay}} per script. The concessional co-payment is ${{PBS:conc_copay}}. The safety net threshold for the calendar year is ${{PBS:sn_general}} for general patients [7]. It is ${{PBS:sn_conc}} for concession card holders [7]. Once a household's PBS spending reaches it, remaining scripts cost less or nothing for the rest of that year [7].",
+            "In 2026 the PBS general patient co-payment (what you pay) is ${{PBS:general_copay}} per script. The concessional co-payment is ${{PBS:conc_copay}}. The safety net threshold for the calendar year is ${{PBS:sn_general}} for general patients [7]. It is ${{PBS:sn_conc}} for concession card holders [7]. Once a family's PBS spending reaches it, remaining scripts cost less or nothing for the rest of that year [7].",
             "You may be given a substitute or imported product during a shortage [5]. Ask your pharmacist whether that specific product is subsidised, because not all of them are [5].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ]
@@ -370,7 +370,7 @@
           "body": [
             "Both brands are PBS-listed on the General Schedule with no restriction, so no authority is needed. Their full price is below ${{PBS:general_copay}}, so general patients pay a little less than the standard co-payment; the PBS box below shows the current charge [5].",
             "Progynova is listed as estradiol valerate 1 mg (item 1663M) and 2 mg (item 1664N) in packs of 56. Zumenon is listed as estradiol 2 mg, 56 tablets (item 8274L) [5].",
-            "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}}. Once a household's PBS spending reaches the safety net threshold for the year (${{PBS:sn_general}} for general patients, ${{PBS:sn_conc}} for concession card holders), remaining scripts cost less or nothing for the rest of the calendar year [7].",
+            "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}}. Once a family's PBS spending reaches the safety net threshold for the year (${{PBS:sn_general}} for general patients, ${{PBS:sn_conc}} for concession card holders), remaining scripts cost less or nothing for the rest of the calendar year [7].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ]
         },
@@ -594,7 +594,7 @@
             "Sandrena is PBS-listed on the General Schedule with no restriction: estradiol 0.1% gel, 28 x 1 g sachets, item 8286D [4].",
             "The PBS also lists estradiol 0.1% gel in 28 x 500 mg sachets, and estradiol 0.06% gel at 750 micrograms per actuation in a 64-actuation pack, which is the Estrogel presentation [4].",
             "Gel listings have changed over time and not every gel product has been subsidised in every year, so confirm the current price for the specific product you are being given rather than assuming [4].",
-            "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}}. Once a household's PBS spending reaches the safety net threshold for the year (${{PBS:sn_general}} general, ${{PBS:sn_conc}} concessional), remaining scripts cost less or nothing for the rest of the calendar year [6].",
+            "In 2026 the PBS general patient co-payment is ${{PBS:general_copay}} per script, and the concessional co-payment is ${{PBS:conc_copay}}. Once a family's PBS spending reaches the safety net threshold for the year (${{PBS:sn_general}} general, ${{PBS:sn_conc}} concessional), remaining scripts cost less or nothing for the rest of the calendar year [6].",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ]
         },
@@ -663,7 +663,7 @@
         },
         {
           "n": 5,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -1451,7 +1451,7 @@
             "The [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0) explains the PBS Authority for testosterone and e-scripts. It also covers the four PBS brands of the long-acting injection, and why there are no testosterone patches.",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 6 November 2026 (listing and prices), 7 November 2026 (restriction wording) and 6 December 2026 (prescribing instructions)."
           ],
-          "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation. So the wording on the screen will not describe you. It is a quirk of a listing written before anyone was thinking about gender-affirming care. It does not change your entitlement or your price."
+          "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation. So the wording on the screen will not describe you. It does not change your entitlement or your price."
         },
         {
           "h": "Supply in Australia",
@@ -1953,7 +1953,7 @@
             "The [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0) explains the PBS Authority for testosterone and e-scripts. It also covers the four PBS brands of the long-acting injection, and why there are no testosterone patches.",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ],
-          "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation. So the wording on the screen will not describe you. The listing was written before anyone was thinking about gender-affirming care. It does not change your entitlement or your price."
+          "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation. So the wording on the screen will not describe you. It does not change your entitlement or your price."
         },
         {
           "h": "Supply in Australia",
@@ -2197,7 +2197,7 @@
             "The PBS Authority for testosterone, the four PBS brands of the long-acting injection, why there are no testosterone patches, and e-scripts are explained in the [testosterone section of the doses guide](#/doses/testosterone#sec-doses-testosterone-0).",
             "PBS information (not GAMSA's own): the PBS item numbers, listings, restriction wording, brands and prices in this section. Source: Pharmaceutical Benefits Scheme (PBS) Schedule, reproduced with permission of the Australian Government Department of Health, Disability and Ageing. Extracted from www.pbs.gov.au on 17 October 2026."
           ],
-          "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation, so the wording on the screen will not describe you. It is a quirk of a listing written before anyone was thinking about gender-affirming care, and it does not change your entitlement or your price."
+          "note": "Every PBS testosterone item is listed for androgen deficiency and related conditions, not for gender affirmation, so the wording on the screen will not describe you. It does not change your entitlement or your price."
         },
         {
           "h": "Supply in Australia",
@@ -2551,12 +2551,12 @@
         {
           "n": 9,
           "text": "Pharmaceutical Benefits Scheme. Summary of Changes, 1 October 2026: triptorelin 3.75 mg (9378N) changed from restricted to unrestricted, with a note added; advance notices of deletions for 1 November 2026 (goserelin is not listed). Canberra: Department of Health, Disability and Ageing. Accessed 17 October 2026.",
-          "url": "https://www.pbs.gov.au/changes"
+          "url": "https://www.pbs.gov.au/publication/schedule/2026/10/2026-10-01-general-soc.pdf?variant=3"
         },
         {
           "n": 10,
           "text": "Pharmaceutical Benefits Scheme. Summary of Changes, 1 November 2026: no change to goserelin 3.6 mg implant (1454M) or triptorelin 3.75 mg (9378N); advance notices of deletions for 1 December 2026 and 1 January 2027 do not include goserelin. Canberra: Department of Health, Disability and Ageing. Accessed 6 November 2026.",
-          "url": "https://www.pbs.gov.au/changes"
+          "url": "https://www.pbs.gov.au/publication/schedule/2026/11/2026-11-01-general-soc.pdf?variant=3"
         },
         {
           "n": 11,
@@ -2591,7 +2591,7 @@
         {
           "n": 17,
           "text": "Pharmaceutical Benefits Scheme. Summary of Changes, 1 December 2026: goserelin 10.8 mg implant (8093Y) changed from restricted to unrestricted, with its restriction deleted and a note added; no change to goserelin 3.6 mg implant (1454M) or triptorelin 3.75 mg (9378N); advance notices of deletions for 1 January and 1 February 2027 do not include goserelin. Canberra: Department of Health, Disability and Ageing. Accessed 4 December 2026.",
-          "url": "https://www.pbs.gov.au/changes"
+          "url": "https://www.pbs.gov.au/publication/schedule/2026/12/2026-12-01-general-soc.pdf?variant=3"
         }
       ]
     },
@@ -2767,7 +2767,7 @@
         },
         {
           "n": 6,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -2956,7 +2956,7 @@
         },
         {
           "n": 6,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -3156,7 +3156,7 @@
         },
         {
           "n": 6,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -3524,7 +3524,7 @@
         },
         {
           "n": 5,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -3892,7 +3892,7 @@
         },
         {
           "n": 6,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -4064,7 +4064,7 @@
         },
         {
           "n": 4,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -4226,12 +4226,12 @@
         },
         {
           "n": 2,
-          "text": "Regaine (minoxidil) solutions and foams, including Men's Regaine Extra Strength Foam (minoxidil 5%): Australian Product Information and Consumer Medicine Information (MIMS revision 1 January 2026). ACSQHC Medicine Finder. Accessed 20 November 2026.",
+          "text": "Regaine (minoxidil) solutions and foams, including Men's Regaine Extra Strength Foam (minoxidil 5%): Australian Product Information (date of revision 30 June 2025) and Consumer Medicine Information. ACSQHC Medicine Finder. Accessed 12 December 2026.",
           "url": "https://www.safetyandquality.gov.au/medicine-finder/regaine?bid=65b07d7b-2116-4a13-b2aa-a53300fd7655"
         },
         {
           "n": 3,
-          "text": "Therapeutic Goods Administration. Medicine shortage reports database. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -4599,7 +4599,7 @@
         },
         {
           "n": 5,
-          "text": "Therapeutic Goods Administration. Medicine shortages hub. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -4751,7 +4751,7 @@
         },
         {
           "n": 4,
-          "text": "Therapeutic Goods Administration. Medicine shortages hub. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -4944,7 +4944,7 @@
         },
         {
           "n": 6,
-          "text": "Therapeutic Goods Administration. Medicine shortages hub. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {
@@ -5092,7 +5092,7 @@
         },
         {
           "n": 4,
-          "text": "Therapeutic Goods Administration. Medicine shortages hub. Canberra: TGA. Accessed September 2026.",
+          "text": "Therapeutic Goods Administration. Medicine shortages. Canberra: TGA. Accessed September 2026.",
           "url": "https://www.tga.gov.au/safety/shortages-and-supply-disruptions/medicine-shortages"
         },
         {

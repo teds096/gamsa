@@ -653,10 +653,10 @@
         "content/pharmacy.json#What to tell the pharmacist, and what to avoid"
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-12",
         "fp": {
           "content/pharmacy.json#If you live outside Adelaide": "ff84e9000fe4",
-          "content/pharmacy.json#Getting your name right on the label": "83b34102b9d9",
+          "content/pharmacy.json#Getting your name right on the label": "e67312fa17a5",
           "content/pharmacy.json#What to tell the pharmacist, and what to avoid": "2238a0b41d7b"
         }
       }
@@ -850,7 +850,7 @@
         "content/costs.json#If cost is a barrier"
       ],
       "synced": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "fp": {
           "content/costs.json#What the PBS is": "7653c096838b",
           "content/costs.json#What you pay at the counter": "369e69633241",
@@ -1095,14 +1095,14 @@
         "content/medicines.json#testosterone-undecanoate"
       ],
       "synced": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "fp": {
           "content/administration.json#Your long-acting injection: finding the right spot": "3b1be5fa5b2b",
           "content/administration.json#What happens at the injection appointment": "ba8842db84e6",
           "content/administration.json#Learning to inject testosterone yourself": "d8c546ea526b",
           "content/administration.json#Disposing of needles and leftover medicine": "fae7666b4ae1",
-          "content/medicines.json#gnrh-analogues": "b14bbcd1efcb",
-          "content/medicines.json#testosterone-undecanoate": "c39e682efcab"
+          "content/medicines.json#gnrh-analogues": "cbd122084d9b",
+          "content/medicines.json#testosterone-undecanoate": "38482508d6c2"
         }
       }
     },
@@ -2312,9 +2312,9 @@
         "content/parents.json"
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-12",
         "fp": {
-          "content/parents.json": "da90372032b6"
+          "content/parents.json": "22472cabc129"
         }
       }
     }
