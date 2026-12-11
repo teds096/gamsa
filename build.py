@@ -340,6 +340,123 @@ for _p in sorted(REVIEW_PAGES):
         _u = max([e["date"] for e in content["changes"] if _p in e["pages"] or _b in e["pages"]] or [""])
         REVIEW_TXT[_p] = "Written by Theodore South, BPharm (Hons), registered pharmacist." + (" Last updated " + datetime.date.fromisoformat(_u).strftime("%-d %B %Y") + "." if _u else "")
 content["reviewlines"] = {_p[1:].replace("/", "-"): _t for _p, _t in REVIEW_TXT.items()}
+# v21.5 (Ted, 9 Dec 2026, option C "cards at the end"): every guide page and medicine page ends with "Keep going" cards to the
+# related pages, plus "Other pages in ..." pills on split sub-pages. ONE table (KG) says which pages belong to each hormone group
+# (content/medicines.json "category"); everything else comes from data that already exists: the medicines' forms (-> their
+# /using page), the Easy Read guides' "sources" (-> the pages each guide summarises), the site menu (NAVCFG) and the hub cards
+# in template.html. Card words are reused only (hub card lines, split card lines, medicine summaries, Easy Read subtitles).
+# Added after the Easy Read sync check and the splits, so no guide goes out of step and no reference is renumbered.
+KG = {   # category: (words after "Keep going with", pages its medicine pages link to, pages that also belong to the group)
+    "testosterone": ("testosterone", ["/doses/testosterone", "/monitoring/testosterone", "/costs/authority"], []),
+    "oestrogen": ("oestrogen", ["/doses/oestrogen", "/monitoring/estradiol"], []),
+    "anti-androgen": ("androgen blockers", ["/doses/androgen-blockers", "/monitoring/blockers-and-progesterone"], []),
+    "progestogen": ("progestogens", ["/doses/progestogens", "/monitoring/blockers-and-progesterone"], []),
+    "gnrh-analogue": ("puberty blockers", ["/doses/puberty-blockers", "/monitoring/other-medicines", "/parents"], []),
+    "adjunct": ("add-on therapies", ["/add-on-therapies"], ["/monitoring/other-medicines"])}
+_KFORM = [("clinic-injection", "deep intramuscular"), ("injecting-at-home", "intramuscular injection"), ("patches", "patch"),
+          ("gel", "gel"), ("gel", "cream"), ("tablets-and-implants", "tablet"), ("tablets-and-implants", "capsule")]   # first words of "forms" -> /using page
+def _keep():
+    src = _np((R/"template.html").read_text()); u = lambda s: json.loads('"' + s + '"')
+    TD, MENU, KEY = {}, {}, {}   # href -> (title, line); audience -> [[hrefs] per menu column]; content key -> route
+    for _k, _it in re.findall(r'(trans|clinicians|allies): \{kicker:"[^"]*", title:"[^"]*", lede:"[^"]*",\s*items:\[(.*?)\]\}', src, re.S):
+        for t, h, d in re.findall(r'\{t:"([^"]*)", h:"([^"]*)", d:"([^"]*)"', _it): TD.setdefault(h, (u(t), u(d)))
+    _nv, _aud = re.search(r"var NAVCFG = \{\n(.*?)\n  \};", src, re.S).group(1), None
+    for _l in _nv.split("\n"):
+        if re.match(r"\s{4}(\w+): \[$", _l): _aud = _l.split(":")[0].strip(); MENU[_aud] = []
+        elif _aud and re.match(r'\s*\{h:"', _l):
+            MENU[_aud].append([h for t, h in re.findall(r'\{t:"([^"]*)", h:"([^"]*)"', _l) if re.fullmatch(r"#/[a-z-]+", h)])
+            for t, h in re.findall(r'\{t:"([^"]*)", h:"([^"]*)"', _l): TD.setdefault(h, (u(t), ""))
+    for r, k in re.findall(r'"v-([a-z-]+)":\s*function\(\)\{ renderContent\("v-[a-z-]+", CONTENT\.([a-z]+)\)', src): KEY[k] = "/" + r
+    TOP = {"#/trans", "#/allies", "#/clinicians"}   # the "Start here" pages are one tap away in the menu and breadcrumb
+    for r, x in SPL.items():
+        for s in content[x["key"]]["sections"]:
+            for t in s.get("tiles") or []: TD["#" + t["h"][1:]] = (content[next(k[3] for k in x["kids"] if "#" + k[0] == t["h"])]["title"], t["d"])
+    MEDS = medinfo["medicines"]; BYC = {}
+    def first(t):
+        t = re.sub(r"\*\*|`", "", re.sub(r"\s*\[\d+(?:[,\s]*\d+)*\]", "", re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t))).strip()
+        t = (re.match(r"(.+?[.!?])(?:\s|$)", t) or [t, t])[1]
+        return t if len(t) <= 158 else t[:158].rsplit(" ", 1)[0].rstrip(",;:- ") + "\u2026"   # as sentence(), defined further down
+    for m in MEDS:
+        TD["#/med/" + m["id"]] = (m["name"], first(m.get("summary", ""))); BYC.setdefault(m["category"], []).append(m)
+    single = lambda m: "+" not in m.get("generic", "")   # combined products (estradiol + a progestogen) stay in "Related medicines"
+    def use(m):   # the /using page for a medicine's form, from the first words of "forms"
+        if m["category"] not in ("oestrogen", "testosterone", "anti-androgen", "progestogen"): return None
+        f = re.split(r"[.,—]", m.get("forms", ""))[0].lower()
+        return next(("#/using/" + s for s, w in _KFORM if w in f), None)
+    G = content["easyread"]["guides"]; AUD = {g["id"]: g.get("audience", "you") for g in G}; GID = [g["id"] for g in G]
+    for g in G: TD["#/easy/" + g["id"]] = (g["title"] + " (Easy Read)", g.get("subtitle", ""))
+    EASY, _orig = {}, {}   # page href -> Easy Read guides that summarise it (each guide's "sources", read from the file: the sync check dropped them)
+    for g in json.loads((R/"content/easyread.json").read_text())["guides"]:
+        for s in g.get("sources") or []:
+            f, _, h = s.partition("#"); k = f.split("/")[-1][:-5]; hs = []
+            if f == "content/medicines.json" and h: hs = ["#/med/" + h]
+            elif k in KEY:
+                r = KEY[k]; i = None
+                if h:
+                    _orig.setdefault(k, [x.get("h") for x in json.loads((R/f).read_text())["sections"]])
+                    i = _orig[k].index(h) if h in _orig[k] else None
+                hs = ["#" + (SPL[r]["fwd"].get(f"sec-{r[1:]}-{i}", [r])[0] if r in SPL else r)]
+            for x in hs:
+                if g["id"] not in EASY.setdefault(x, []): EASY[x].append(g["id"])
+    for x in EASY.values(): x.sort(key=GID.index)   # the order of the guides on /easy
+    KID = {"#" + k[0]: r for r, x in SPL.items() for k in x["kids"]}
+    TILE = {t["h"]: t["t"] for x in SPL.values() for s in content[x["key"]]["sections"] for t in s.get("tiles") or []}   # short card titles
+    PAGE_G = {}   # split sub-page href -> the hormone groups it belongs to
+    for c, (w, ps, more) in KG.items():
+        for p in ps + more:
+            if "#" + p in KID: PAGE_G.setdefault("#" + p, []).append(c)
+    for c, ms in BYC.items():
+        for m in ms:
+            if use(m) and c not in PAGE_G.setdefault(use(m), []): PAGE_G[use(m)].append(c)
+    def pills(p):
+        r = KID.get(p)
+        return r and {"h": "Other pages in " + content[SPL[r]["key"]]["title"], "l": [{"t": TILE["#" + k[0]], "h": "#" + k[0]} for k in SPL[r]["kids"] if "#" + k[0] != p]}
+    def pack(p, h, cards, pl, n=8):
+        out, seen = [], {p} | {x["h"] for x in (pl or {}).get("l", [])}
+        for c in cards:
+            if c and c not in seen and c not in TOP: seen.add(c); out.append(c)
+        bad = [c for c in out if c not in TD]
+        if bad: raise SystemExit(f"build.py Keep going: {p} links to {bad}, which have no card title")
+        sec = {"h": h, "nav": "Keep going", "kg": 1, "tiles": [{"t": TD[c][0], "h": c, "d": TD[c][1]} for c in out[:n]]}
+        if pl and pl["l"]: sec["pills"] = pl
+        return sec
+    ez = lambda p, aud="you": ["#/easy/" + i for i in EASY.get(p, []) if AUD[i] == aud]
+    uniq = lambda L: [x for i, x in enumerate(L) if x not in L[:i]]
+    PAGES = {}
+    for p, gs in PAGE_G.items():   # hormone pages: the group's medicines, then its other pages, how-to-use pages and Easy Read
+        mine = [m for m in MEDS if use(m) == p] if p.startswith("#/using/") else [m for c in gs for m in BYC[c] if len([y for y in BYC[c] if single(y)]) <= 4]
+        gp = uniq(["#" + x for c in gs for x in KG[c][1]])
+        gp = sorted(gp, key=lambda x: 0 if x.startswith("#/doses") else 1 if x.startswith("#/monitoring") else 2)
+        us = uniq([use(m) for c in gs for m in BYC[c] if use(m)])   # in the order of the group's medicines
+        ge = [e for x in gp + ([] if p.startswith("#/using/") else us) + ["#/med/" + m["id"] for m in (mine if p.startswith("#/using/") else [m for c in gs for m in BYC[c]])] for e in ez(x)]
+        t = TILE[p]; h = "Keep going with " + (KG[gs[0]][0] if len(gs) == 1 else t[0].lower() + t[1:])
+        PAGES[p] = pack(p, h, ["#/med/" + m["id"] for m in mine if single(m)] + ez(p) + gp + us + ge, pills(p))
+    for m in MEDS:   # medicine pages: the group's pages and the form's how-to-use page, then medicines of the same kind; the rest as pills
+        c = m["category"]; p = "#/med/" + m["id"]; sib = [y for y in BYC[c] if y["id"] != m["id"]]
+        cards = uniq(["#" + x for x in KG[c][1]] + [use(m)] + ez(p) + ez(use(m) or ""))
+        cards = [x for x in cards if x] 
+        cards = (cards + ["#/med/" + y["id"] for y in sib if single(y) == single(m)])[:8]
+        rest = [{"t": y["name"].split(" (")[0], "h": "#/med/" + y["id"]} for y in sib if "#/med/" + y["id"] not in cards]
+        m["keep"] = pack(p, "Keep going with " + KG[c][0], cards, {"h": "Related medicines", "l": rest})
+    ALLY = re.findall(r'h:"(#/[a-z-]+)"', re.search(r"allies: \{kicker:.*?items:\[(.*?)\]\}", src, re.S).group(1))
+    ROUTES = {"#" + r for r in KEY.values()}
+    for aud in ("tgd", "allies", "clin"):   # other guide pages: neighbours in the same menu, then the rest of that menu
+        cols = MENU[aud]; flat = [h for col in cols for h in col]
+        for col in cols:
+            for p in col:
+                if p in TOP or p not in ROUTES or p in PAGES: continue
+                same = [x for x in col if x != p and x not in TOP]
+                i = flat.index(p); rest = ALLY if aud == "allies" else flat[i + 1:] + flat[:i]   # the allies menu's second column is drawn by the script: use the allies hub cards
+                nb = (same + [x for x in rest if x not in col and x not in TOP and x != p])[:max(4, min(len(same), 6))]
+                PAGES[p] = pack(p, "Keep going", nb + ((ez(p, "allies") + ez(p)) if aud == "allies" else ez(p))[:2] + ([] if aud == "allies" else ["#/medicines"]), None)
+                for k in SPL.get(p[1:], {}).get("kids", []):   # split sub-pages with no hormone group: their starting page's neighbours
+                    q = "#" + k[0]
+                    if q not in PAGES: PAGES[q] = pack(q, "Keep going", nb + ez(q)[:2] + ["#/medicines"], pills(q))
+    return PAGES, KEY
+KEEP, _KEY = _keep()
+_CK = dict({"#" + r: k for k, r in _KEY.items()}, **{"#" + k[0]: k[3] for x in SPL.values() for k in x["kids"]})
+for _p, _sec in KEEP.items():   # one last section per guide page, drawn by renderContent like the other cards (medicine pages: m["keep"])
+    content[_CK[_p]]["sections"].append(dict(_sec, idx="keep"))
 def _jp(x):
     """CWV (9 Nov 2026): data goes into the script as JSON.parse("...") not a JS object literal; V8 parses a JSON string
     several times faster than the same text as code, which was the main-thread cost of every page. Same data, same result."""
@@ -352,12 +469,50 @@ for _r, _x in SPL.items():   # one view element per sub-page, after its starting
     _vd = f'<div class="view" id="v-{_r[1:]}"></div>'
     if _vd not in _tpl: raise SystemExit(f"build.py: template.html has no {_vd}")
     _tpl = _tpl.replace(_vd, _vd + "".join(f'\n  <div class="view" id="{_k[2]}"></div>' for _k in _x["kids"]), 1)
-html = _tpl.replace("{{REVIEWED}}", _dates["{{REVIEWED}}"]).replace("__TURNSTILE_SITEKEY__", CFG.get("turnstileSiteKey", "")) \
-    .replace("{{COPYRIGHT_SEC}}", COPYRIGHT_SEC).replace("__FILES__", _jp(FILES)) \
-    .replace("__MEDS__", _jp(payload)) \
-    .replace("__CONTENT__", _jp(content)) \
-    .replace("__MEDINFO__", _jp(medinfo)) \
-    .replace("__PREMIUMS__", _jp(json.loads((R/"data/premiums.json").read_text())))
+# v21.5 speed (Ted, 11 Dec 2026, "include the speed change"; lab test claude/v21.5-prep/cwv-pertext/results.md): on the hosted
+# site app.js keeps the code, the small shared parts (change notes, splits, review lines, search words, Easy Read) and one short
+# row per medicine. Each page's own words (and any figure it borrows from another page) are a small file /js/t/<page>.<hash>.js
+# that its own page loads just before app.js; the script fetches the file of the page asked for on an in-site move (early, when a
+# finger touches or a mouse rests on a link). /js/t/all.<hash>.js holds every page's words: search, and every page while offline
+# once the first page is idle, as before. preview.html and index.html keep everything inline (file:// cannot fetch).
+_SHARED = {"changes", "splits", "reviewlines", "searchsyn", "easyread"}
+_MEDROW = ("id", "name", "generic", "brands", "category", "forms", "supplyIds", "summary", "seoTitle")   # what other pages read
+def _stub(k, c):   # what other pages read from a page's text: its title (About: menu, title), the PBS date (/costs cards)
+    s = {"_s": 1}
+    if isinstance(c, dict) and c.get("title"): s["title"] = c["title"]
+    if isinstance(c, dict) and (c.get("pbsFigures") or {}).get("checkedAt"): s["pbsFigures"] = {"checkedAt": c["pbsFigures"]["checkedAt"]}
+    return s
+_CONTENT_D = {k: (v if k in _SHARED else _stub(k, v)) for k, v in content.items()}
+_MEDINFO_D = dict(medinfo, medicines=[dict({k: m[k] for k in _MEDROW if k in m}, _s=1) for m in medinfo["medicines"]])
+_RKEY = {r[1:]: k for r, k in _CK.items()}   # route -> content key, from the LAZY table and the splits (as _keep() reads them)
+if "about" in content: _RKEY["/about"] = "about"
+_FIGT = json.loads(re.search(r"var FIGS = (\{\n.*?\n  \});", _np((R/"template.html").read_text()), re.S).group(1))   # figure -> medicine pages
+_FIGA = {s["fig"]["id"]: s["fig"] for k, v in content.items() if isinstance(v, dict) and k not in _SHARED for s in (v.get("sections") or []) if isinstance(s, dict) and s.get("fig")}
+TXT = {r: {"r": r, "c": {k: content[k]}} for r, k in _RKEY.items() if k in content and k not in _SHARED}
+for _m in medinfo["medicines"]:
+    _f = {i: _FIGA[i] for i, x in _FIGT.items() if _m["id"] in x[1] and i in _FIGA}
+    TXT["/med/" + _m["id"]] = dict({"r": "/med/" + _m["id"], "m": [_m]}, **({"f": _f} if _f else {}))
+for _g in content["easyread"]["guides"]:
+    _f = {s["figure"]: _FIGA[s["figure"]] for s in _g.get("sections", []) if s.get("figure")}
+    if any(s.get("figure") and s["figure"] not in _FIGA for s in _g.get("sections", [])): raise SystemExit(f"build.py: Easy Read guide {_g['id']} names a figure no page has")
+    if _f: TXT["/easy/" + _g["id"]] = {"r": "/easy/" + _g["id"], "f": _f}
+TXT["all"] = {"r": "all", "c": {k: v for k, v in content.items() if k not in _SHARED}, "m": medinfo["medicines"]}
+_txslug = lambda r: "all" if r == "all" else r[1:].replace("/", "-")
+if len({_txslug(r) for r in TXT}) != len(TXT): raise SystemExit("build.py: two pages share a /js/t/ file name")
+TXTJS = {r: "(self.GTX=self.GTX||[]).push(" + _jp(x) + ");" for r, x in TXT.items()}
+import hashlib
+TXH = {r: hashlib.sha256(s.encode()).hexdigest()[:10] for r, s in TXTJS.items()}
+TXURL = {r: f"/js/t/{_txslug(r)}.{TXH[r]}.js" for r in TXT}
+def _fill(c, mi, txh):
+    return _tpl.replace("{{REVIEWED}}", _dates["{{REVIEWED}}"]).replace("__TURNSTILE_SITEKEY__", CFG.get("turnstileSiteKey", "")) \
+        .replace("{{COPYRIGHT_SEC}}", COPYRIGHT_SEC).replace("__FILES__", _jp(FILES)) \
+        .replace("__MEDS__", _jp(payload)) \
+        .replace("__TXH__", json.dumps(txh, separators=(",", ":"))) \
+        .replace("__CONTENT__", _jp(c)) \
+        .replace("__MEDINFO__", _jp(mi)) \
+        .replace("__PREMIUMS__", _jp(json.loads((R/"data/premiums.json").read_text())))
+html = _fill(content, medinfo, {})   # preview.html, index.html: every page's text inline
+html_d = _fill(_CONTENT_D, _MEDINFO_D, TXH)   # dist: shared text only
 def _dl_sizes(x):
     """Static markup: <a href="/clinicians/x.pdf">Card (PDF, 1 page)</a> -> "Card (PDF, 1 page, 182 KB)".
     template.html fileLabel() does the same for the links the script draws."""
@@ -372,9 +527,12 @@ def _dl_sizes(x):
             t += f' <span class="dl-meta">({meta["type"]}, {meta["size"]})</span>'
         return m.group(1) + t + "</a>"
     return re.sub(r'(<a [^>]*href="(/(?:clinicians|allies|guides)/[^"#]+)"[^>]*>)([^<]*)</a>', f, x)
-_m = re.search(r"<script>(.*?)</script>", html, re.S)
-html = _dl_sizes(html[:_m.start()]) + _m.group(0) + _dl_sizes(html[_m.end():])
-if "about" not in content: html = re.sub(r'\s*<li class="ft-about">.*?</li>', "", html)   # no about.json: no footer link
+def _post_fill(html):
+    _m = re.search(r"<script>(.*?)</script>", html, re.S)
+    html = _dl_sizes(html[:_m.start()]) + _m.group(0) + _dl_sizes(html[_m.end():])
+    if "about" not in content: html = re.sub(r'\s*<li class="ft-about">.*?</li>', "", html)   # no about.json: no footer link
+    return html
+html, html_d = _post_fill(html), _post_fill(html_d)
 # artifact.html: fragment form, for publishing inside claude.ai (skeleton added there)
 (R/"index.html").write_text(html)  # fragment: for previewing as a claude.ai artifact
 
@@ -432,18 +590,20 @@ D.mkdir(parents=True)
 # own HTML and stylesheet, plus its own words in a <noscript> block (search engines and readers without JavaScript).
 # Measured before the change (claude/perf-plan-2026-10-24.md): every page carried the whole 199 KB (gzip) script inline,
 # so each new page cost about 238 KB; now a page is about 40-60 KB and the script downloads once.
-script = re.search(r"<script>(.*?)</script>", html, re.S).group(1)
+script = re.search(r"<script>(.*?)</script>", html_d, re.S).group(1)   # v21.5: the shared-text script
 import base64
 APP = "js/app." + hashlib.sha256(script.encode()).hexdigest()[:12] + ".js"
 _th = re.search(r'<script id="th">(.*?)</script>', html, re.S).group(1)
 SCRIPT_HASH = "'sha256-" + base64.b64encode(hashlib.sha256(_th.encode()).digest()).decode() + "'"   # the only inline script left
 # rewrite #/ links in the static markup only (the script fixes the links it draws itself)
-_pre, _post = html.split("<script>" + script + "</script>")
+_pre, _post = html_d.split("<script>" + script + "</script>")
 def _paths(x):
     x = x.replace('href="#/pharmacy-reports#prForm"', 'href="/pharmacy-reports#prForm"').replace('href="#/med/', 'href="/medicines/').replace('href="#/"', 'href="/"')
     return re.sub(r'href="#(/[a-z0-9-]+)(#[a-z0-9-]+)?"', r'href="\1\2"', x)
 page = _paths(_pre) + f'<script src="/{APP}"></script>' + _paths(_post)
 (D/"js").mkdir(); (D/APP).write_text(script)
+(D/"js/t").mkdir()   # v21.5 speed: each page's own words (and all of them in one file, for search and offline)
+for _r, _s in TXTJS.items(): (D/TXURL[_r][1:]).write_text(_s)
 page = re.sub(r'(<title>)[^<]*(</title>)', r'\1__TITLE__\2', page, count=1)
 PRELOAD = f'<link rel="preload" href="/{APP}" as="script">\n'   # starts the script download before the stylesheet is read
 
@@ -564,7 +724,8 @@ def _nj_secs(secs):
             elif x.get("items"):
                 o += f'<p>{H.escape(x["t"])} (PDF):</p><ul>' + "".join(f'<li><a href="{H.escape(y["u"])}">{H.escape(y["t"])}</a></li>' for y in x["items"]) + "</ul>"  # r5c: a pill ends its block
             elif x.get("link"): o += f'<p><a href="{H.escape(_hp(x["link"]))}">{H.escape(x["t"])}</a></p>'
-        if s.get("tiles"): o += "<ul>" + "".join(f'<li><a href="{H.escape(_hp(t["h"]))}">{H.escape(t["t"])}</a>: {H.escape(t["d"])}</li>' for t in s["tiles"]) + "</ul>"   # v19.9: the /using choice cards as plain links
+        if s.get("tiles"): o += "<ul>" + "".join(f'<li><a href="{H.escape(_hp(t["h"]))}">{H.escape(t["t"])}</a>' + (f': {H.escape(t["d"])}' if t.get("d") else "") + '</li>' for t in s["tiles"]) + "</ul>"   # v19.9: the /using choice cards as plain links
+        if s.get("pills"): o += f'<h3>{H.escape(s["pills"]["h"])}</h3><ul>' + "".join(f'<li><a href="{H.escape(_hp(x["h"]))}">{H.escape(x["t"])}</a></li>' for x in s["pills"]["l"]) + "</ul>"   # v21.5 "Other pages in ..." pills
         if li and s.get("listAt") is None: o += "<ul>" + "".join(f"<li>{_md(x)}</li>" for x in li if isinstance(x, str)) + "</ul>"
         o += "".join(_nj_p(b) for b in (s.get("after") or []) if isinstance(b, str))   # v19.6: paragraphs shown after the list
         tb = s.get("table")
@@ -594,7 +755,7 @@ def _nj_med(m):
     k = next((i for i, x in enumerate(secs) if x.get("h") == "What is monitored"), len(secs))  # box sits where the page shows it
     return (f"<h1>{H.escape(m['name'])}</h1><p>{_md(m.get('summary', ''))}</p>" + _nj_secs(secs[:k]) + box + _nj_secs(secs[k:]) +
             ("<h2>Links and resources</h2><ul>" + "".join(f'<li><a href="{H.escape(l["url"])}">{H.escape(l["label"])}</a></li>' for l in m["links"]) + "</ul>" if m.get("links") else "") +
-            _nj_refs(m.get("references", [])))
+            (_nj_secs([m["keep"]]) if m.get("keep") else "") + _nj_refs(m.get("references", [])))   # v21.5: Keep going cards and Related medicines
 def _nj_easy(g):
     o = f"<h1>{H.escape(g['title'])}</h1><p>{H.escape(g.get('subtitle', ''))}</p>"
     for sec in g.get("sections", []):
@@ -812,13 +973,15 @@ _NONE = ""; _NJPRE, _PREMARK = "<style>#main>.view>.pre{display:none}#main>.view
 def write(path, title, desc, view, schema, noindex=False, nojs=None, full=None, hd=None):
     full = full or full_title(title)   # home too: the same title the app sets after in-app navigation (B-28, 23 Oct 2026)
     extra = ld(schema) + ('<meta name="robots" content="noindex">\n' if noindex else "")
-    top = head(full, desc, path, PRELOAD + extra).replace("__ROUTING__", ' data-routing="path"')
+    tx = TXURL.get(re.sub(r"^/medicines/", "/med/", path))   # v21.5 speed: this page's own words, loaded just before app.js
+    top = head(full, desc, path, PRELOAD + (f'<link rel="preload" href="{tx}" as="script">\n' if tx else "") + extra).replace("__ROUTING__", ' data-routing="path"')
     nj = NOJS.get(path) if nojs is None else nojs
     hd = HEAD.get(path) if hd is None else hd   # CWV r2: the page head in the HTML, before the noscript copy
     grp = VIEWGRP.get({"v-med": "/med", "v-easy-guide": "/easy-guide"}.get(view, path)) if hd else None   # only with a built head (static /supply measured a 0.03 shift with it)
     cls = "view on" + (f" acc c-{grp}" if grp else "") + (" hubv" if view in ("v-trans", "v-clinicians", "v-allies") else "")
     body = page.replace("__TITLE__", H.escape(full), 1) \
                .replace(f'<div class="view" id="{view}">', f'<div class="{cls}" id="{view}">' + (hd or "") + (f"<noscript>{_NJPRE if hd and _PREMARK in hd else _NONE}{_dl_sizes((re.sub(r'^<h1>.*?</h1>', '', nj, 1) if path == '/alerts' else _nj_trim(nj)) if hd else nj)}</noscript>" if nj else ""), 1)
+    if tx: body = body.replace(f'<script src="/{APP}">', f'<script src="{tx}"></script><script src="/{APP}">', 1)
     body = _upd_static(body, view, path, hd)   # v19.7: upd-s = hidden on phones until the script keeps it (the text under it arrives with the script)
     if view in ("v-supply", "v-home"): body = _ssr(body)
     # Cloudflare Pages serves /costs from costs.html (and /costs/ needs a redirect if it were a folder)
@@ -826,6 +989,9 @@ def write(path, title, desc, view, schema, noindex=False, nojs=None, full=None, 
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(shell(top, body))
 
+_cv = {p for p, k in CVIEW.items() if k in content and k not in _SHARED}
+if _cv != {r for r in TXT if not r.startswith(("/med/", "/easy/")) and r != "all"}:   # v21.5: CVIEW and the LAZY table must agree
+    raise SystemExit(f"build.py: page text files and CVIEW differ: {sorted(_cv ^ {r for r in TXT if not r.startswith(('/med/', '/easy/')) and r != 'all'})}")
 urls = []
 for path, title in TITLES.items():
     _in = content[CVIEW[path]]["intro"] if path in CVIEW else ""

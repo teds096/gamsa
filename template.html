@@ -780,6 +780,7 @@
   html.dark .acc.c-trans{--acstops:#8CC8E6,#7FD8FB;} html.dark .acc.c-clin{--acstops:#8FD1C0,#2D6E62;} html.dark .acc.c-allies{--acstops:#E3A5DC,#F7B6C3;} html.dark .acc.c-res{--acstops:#7FD8FB,#BCB6F0,#F7B6C3;}
   .acc .page-head{background-image:linear-gradient(180deg,var(--acstops));background-size:5px 100%;background-repeat:no-repeat;}
   .hubv .tile{background-image:linear-gradient(90deg,var(--acstops));background-size:100% 4px;background-repeat:no-repeat;} .hubv .tile:hover{border-color:var(--ac);}
+  /* v21.5 Keep going: "Other pages in ..." pills under the cards, styled like the A-Z filter chips */ .block h3.kg-h{margin:22px 0 8px;} .block ul.kg-p{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px;padding:0;} .block ul.kg-p>li{margin:0;padding:0;} .block ul.kg-p>li::before{display:none;} .kg-p a{display:inline-block;font-size:14.5px;font-weight:600;line-height:1.3;background:var(--card);border:1px solid #7A8792;border-radius:999px;padding:11px 16px;text-decoration:none;} .kg-p a:hover{background:var(--brand-soft);text-decoration:underline;}
   /* v19.9 using split: the /using choice cards are hub tiles */ .x-uc .tile{background-image:linear-gradient(90deg,var(--acstops));background-size:100% 4px;background-repeat:no-repeat;} .x-uc .tile:hover{border-color:var(--ac);}
   /* ---- home hero ---- */
   .hero{padding:34px 28px 30px;}
@@ -1953,6 +1954,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
 /* very wide screens: reading text keeps growing with the screen (B) and lines run longer, up to about 110 letters (C); side columns keep their size. --x-gx scales the reading column's text, --x-gh its headings */
 @media screen and (min-width:2240px){:root{--x-meas:45em;}}   /* 45em: at 3440 px the longest lines (notes, /pharmacy) stay near 107 letters */
 @media screen and (min-width:1920px){:is(#v-about,#v-accessibility,#v-disclaimer,#v-privacy).view.on{--x-meas:50em;}} @media screen and (min-width:1920px) and (max-width:2239px){:is(#v-about,#v-accessibility,#v-disclaimer,#v-privacy).view.on{--x-gx:1.03;--x-gh:1.03;}}   /* two-column pages have the widest text column, so they start at 1920 px */
+@media screen and (min-width:1200px){:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on :is(.block>p:not(.note,.pbs-src,.dl-all),.block>:is(ul,ol):not(.dlx)>li,.block>dl>dd),:is(#v-about,#v-accessibility,#v-add-on-therapies,#v-ally-guide,#v-clinician-guide,#v-costs,#v-disclaimer,#v-doses,#v-downloads,#v-med,#v-monitoring,#v-parents,#v-pharmacy,#v-privacy,#v-related-care,#v-resources,#v-starting-hormones,#v-terminology,#v-where-to-start,#v-diy-hormones,#v-health-checks,#v-travel,#v-low-dose,#v-stopping,#v-using).view.on>.page-head .lede{max-width:min(100%,56ch)!important;}}   /* v21.5 (Ted, 11 Dec 2026, "the wide screen fix"): on laptops and wider, running text stays near 75 letters a line; boxes, tables, figures, download cards and source lines keep their width (--x-tw); below 1200 px nothing changes */
 @media screen and (min-width:2272px){:root{--x-gx:1.0260;--x-gh:1.0315;}} @media screen and (min-width:2304px){:root{--x-gx:1.0517;--x-gh:1.0630;}} @media screen and (min-width:2336px){:root{--x-gx:1.0772;--x-gh:1.0944;}} @media screen and (min-width:2368px){:root{--x-gx:1.1024;--x-gh:1.1259;}}
 @media screen and (min-width:2400px){:root{--x-gx:1.1273;--x-gh:1.1574;}} @media screen and (min-width:2432px){:root{--x-gx:1.1520;--x-gh:1.1889;}} @media screen and (min-width:2464px){:root{--x-gx:1.1764;--x-gh:1.2204;}} @media screen and (min-width:2496px){:root{--x-gx:1.2006;--x-gh:1.2519;}}
 @media screen and (min-width:2528px){:root{--x-gx:1.2246;--x-gh:1.2833;}} @media screen and (min-width:2560px){:root{--x-gx:1.2482;--x-gh:1.3148;}} @media screen and (min-width:2592px){:root{--x-gx:1.2502;--x-gh:1.3236;}} @media screen and (min-width:2624px){:root{--x-gx:1.2522;--x-gh:1.3323;}}
@@ -2508,6 +2510,18 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   var PREMIUMS = __PREMIUMS__;
   var FILES = __FILES__;   /* build.py: type and size of each download in static/clinicians and static/allies, e.g. {"/clinicians/x.pdf":{"type":"PDF","size":"182 KB"}} */
   var BY_ID = {}, SUPPLY2MED = {}, RECENT = [], CURRENT_MED = "", CURRENT_MED_T = "";
+  /* v21.5 speed (Ted, 11 Dec 2026): on the hosted site this script carries the shared text only (change notes, splits, Easy Read,
+     one short row per medicine). A page's own words come in a small /js/t/ file that the page loads just before this script; for
+     a move inside the site the script fetches that file first (early, when a finger touches or a mouse rests on a link).
+     TXH: route -> file hash (empty in the preview, which has every page inline). GTX: files that arrived before this script ran. */
+  var TXH = __TXH__, TXD = {}, TXQ = {}, FIGX = {}, TXOWN = "";
+  function txtAdd(d){
+    Object.keys(d.c||{}).forEach(function(k){ CONTENT[k]=d.c[k]; });
+    (d.m||[]).forEach(function(m){ MEDINFO.medicines.forEach(function(x,i){ if(x.id===m.id) MEDINFO.medicines[i]=m; }); if(BY_ID[m.id]) BY_ID[m.id]=m; });
+    Object.keys(d.f||{}).forEach(function(k){ FIGX[k]=d.f[k]; });
+    TXD[d.r]=1;
+  }
+  (self.GTX||[]).forEach(function(d){ TXOWN=d.r; txtAdd(d); }); self.GTX={push:txtAdd};
   MEDINFO.medicines.forEach(function(m){
     BY_ID[m.id]=m; (m.supplyIds||[]).forEach(function(sid){SUPPLY2MED[sid]=m.id;});
   });
@@ -2591,6 +2605,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     return cap==null ? h : h.replace(/<figcaption>[\s\S]*?<\/figcaption>/, function(){ return "<figcaption>"+cap+"</figcaption>"; });
   }
   function figById(id){
+    if(FIGX[id]) return FIGX[id];   /* v21.5: a figure from another page's text, sent with this page */
     var r=null; Object.keys(CONTENT).forEach(function(k){ ((CONTENT[k]||{}).sections||[]).forEach(function(s){ if(s.fig&&s.fig.id===id) r=s.fig; }); });
     return r;
   }
@@ -2669,6 +2684,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         return '<li><b>'+esc(r0.brand)+'</b> ('+esc(r0.product)+'): '+amounts+'. '+(none.length?'No premium: '+esc(none.join(', '))+'.':'Every brand of this item carries a premium.')+'</li>';
       }).join('')+'</ul>'+pbsSrc('the brands and premium amounts above.',PREMIUMS.checkedAt)+'</div>';
   }
+  function tilesHTML(T){ return '<div class="tiles hub x-uc" style="--tc:2">'+T.map(function(t){ return '<a class="tile" href="'+esc(t.h)+'"><span class="t">'+esc(t.t)+'</span>'+(t.d?'<span class="d">'+esc(t.d)+'</span>':'')+'</a>'; }).join("")+'</div>'; }
+  function pillsHTML(P){ return '<h3 class="kg-h">'+esc(P.h)+'</h3><ul class="kg-p">'+P.l.map(function(x){ return '<li><a href="'+esc(x.h)+'">'+esc(x.t)+'</a></li>'; }).join("")+'</ul>'; }
   function renderContent(id, c){
     var el = document.getElementById(id), v = id.replace("v-",""), seen = {}; PBS_SAID=PBSFULL.test(c.intro||"");
     function C(t){return linkMeds(cite(ilink(esc(t)), v), seen);}
@@ -2687,7 +2704,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
           (s.premiums ? premiumList() : '')+
           (s.tool?'<div class="tool" id="tool-'+s.tool+'"></div>':'')+
           (s.body||[]).map(function(p){return pbsP(p,C);}).join("")+
-          (s.tiles?'<div class="tiles hub x-uc" style="--tc:2">'+s.tiles.map(function(t){ return '<a class="tile" href="'+esc(t.h)+'"><span class="t">'+esc(t.t)+'</span><span class="d">'+esc(t.d)+'</span></a>'; }).join("")+'</div>':'')+
+          (s.tiles?tilesHTML(s.tiles):'')+(s.pills?pillsHTML(s.pills):'')+   /* v21.5: "Keep going" cards end each guide page; split sub-pages add "Other pages in ..." pills */
           (s.downloads?dlCards(s.downloads):'')+
           (s.fig&&s.figTop?gfHTML(s.fig,v,C(s.fig.cap)):'')+   /* v21: figTop puts the figure above the section's list */
           (s.listh&&s.list&&s.list.length?'<h3>'+esc(s.listh)+'</h3>':'')+
@@ -3543,6 +3560,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
         m.sections.map(function(s,i){
           return '<li><a href="#sec-med-'+i+'">'+esc(s.h)+'</a></li>';}).join("")+
         ((m.links||[]).length?'<li><a href="#sec-med-links">Links and resources</a></li>':'')+
+        (m.keep?'<li><a href="#sec-med-keep">'+esc(m.keep.h)+'</a></li>':'')+
         '</ol></nav>'+
       m.sections.map(function(s,i){
         seen = {}; seen[m.id]=1;
@@ -3568,7 +3586,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
             '<span class="sr-only"> on '+esc(host)+', opens in a new tab</span></a></li>';}).join("")+
         '</ul></section>':'')+
       (function(){ var f=figsFor(m.id,"__end"); return f?'<section class="block" id="sec-med-also" tabindex="-1"><h2 class="sr-only">What else might be prescribed</h2>'+f+'</section>':''; })()+   /* v21.0 round 3: shared add-on table at the end */
-      relatedHTML(m)+
+      (m.keep?'<section class="block" id="sec-med-keep" tabindex="-1"><h2>'+esc(m.keep.h)+'</h2>'+tilesHTML(m.keep.tiles)+(m.keep.pills?pillsHTML(m.keep.pills):'')+'</section>':relatedHTML(m))+   /* v21.5 */
       ((m.references||[]).length?'<div class="refs"><h2>References</h2><ol>'+
         m.references.map(function(rf){
           var host=rf.url?rf.url.replace(/^https?:\/\/(www\.)?/,"").split("/")[0]:"";
@@ -3735,6 +3753,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
   var FUP=0; function fontUp(){ if(FUP===1){ FUP=2; document.documentElement.classList.add("bf"); } }
   (function(){ if(!window.FontFace||!document.fonts||location.protocol==="file:") return; function go(){ try{ Promise.all([["Public Sans L","public-sans","100 900"],["Plus Jakarta Sans L","plus-jakarta-sans","200 800"]].map(function(x){ var f=new FontFace(x[0],'url(/fonts/'+x[1]+'-latin-wght-normal.woff2) format("woff2")',{weight:x[2],style:"normal",display:"swap"}); document.fonts.add(f); return f.load(); })).then(function(){ if(!FUP) FUP=1; },function(){}); }catch(e){} } if(document.readyState==="complete") go(); else addEventListener("load",go); })();
   function route(){
+    if(!started && txtGate()) return;   /* v21.5: at start-up too (an old #/ link or a moved section can name another page) */
     var h=curRoute(), anchor=curAnchor(), qs="";
     if(!PATHMODE){ var ai=h.indexOf("#"); if(ai>-1) h=h.slice(0,ai); }
     var qi=h.indexOf("?"); if(qi>-1){ qs=h.slice(qi+1); h=h.slice(0,qi); }
@@ -3889,6 +3908,57 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     nav.querySelectorAll(".ng").forEach(function(g){ var hit=!done && !!g.querySelector('a[aria-current="page"]'); g.classList.toggle("cur", hit); if(hit) done=true; });
   }
 
+  /* v21.5 speed: the words of the page asked for must be here before route() and the other onNav steps run. txtGate() is the
+     first listener: when the words are missing it stops the event, fetches them and sends the event again (the address has
+     already changed; old #/ links and moved sections are followed first, as route() does). If they cannot be fetched (no
+     connection, or a new release replaced the file) the page is loaded the ordinary way, once. */
+  function txtWhere(){ var h=fromPath(location.pathname), a=curAnchor(), f=SPL[h]&&SPL[h].fwd[a]; return f?[f[0],f[1]]:[h,a]; }
+  function txtNeed(r){ return (TXH[r]&&!TXD[r]&&!TXD.all)?r:""; }
+  function txtGet(n){
+    if(TXQ[n]) return TXQ[n];
+    var pr=new Promise(function(ok,no){ var s=document.createElement("script");
+      s.src="/js/t/"+(n==="all"?"all":n.slice(1).replace(/\//g,"-"))+"."+TXH[n]+".js";
+      s.onload=function(){ s.remove(); TXD[n]||TXD.all?ok():no(); }; s.onerror=function(){ s.remove(); no(); };
+      document.head.appendChild(s); });
+    TXQ[n]=pr; pr.catch(function(){ if(TXQ[n]===pr) delete TXQ[n]; });
+    return pr;
+  }
+  function txtFail(url){   /* load the page the ordinary way, but not again for the same address within 60 s (so it cannot loop) */
+    try{ var f=sessionStorage.getItem("gamsa.txf")||"", i=f.lastIndexOf("|"), now=Date.now(), age=now-(+f.slice(i+1));
+      if(i>=0 && f.slice(0,i)===url && age>=0 && age<60000) return; sessionStorage.setItem("gamsa.txf",url+"|"+now); }catch(_){ return; }
+    if(location.pathname+location.search+location.hash===url) location.reload(); else location.replace(url);
+  }
+  function txtGate(e){
+    var w=txtWhere(), n=txtNeed(w[0]); if(!n) return false;
+    if(e) e.stopImmediatePropagation();
+    var boot=!started;
+    txtGet(n).then(function(){ if(txtWhere()[0]!==n) return;
+        if(boot) started=false; window.dispatchEvent(new Event("gamsa:route")); started=true; },
+      function(){ if(txtWhere()[0]===n) txtFail(toPath(n)+(PATHMODE?location.search:"")+(w[1]?"#"+w[1]:"")); });
+    return true;
+  }
+  if(PATHMODE){ window.addEventListener("gamsa:route", txtGate); window.addEventListener("popstate", txtGate); }
+  if(TXOWN && TXOWN===txtWhere()[0]) try{ sessionStorage.removeItem("gamsa.txf"); }catch(_){ }
+  /* early fetch: when a finger touches a link, the mouse presses one or rests on one (65 ms), its page's words start to come;
+     a search box in use brings every page's words (search reads them all) */
+  function txtPre(a){
+    if(!PATHMODE||!a||a.target||a.hasAttribute("download")) return;
+    var h=a.getAttribute("href")||""; if(h.charAt(0)!=="/"||h.charAt(1)==="/"||/\.(pdf|zip|png|jpg|xml|txt|ico)(\?|#|$)/i.test(h)) return;
+    var r=fromPath(h.split("#")[0].split("?")[0]), f=SPL[r]&&SPL[r].fwd[h.split("#")[1]||""]; if(f) r=f[0];
+    if(r==="/search") r="all";
+    if(txtNeed(r)) txtGet(r).catch(function(){});
+  }
+  function txtA(e){ return e.target&&e.target.closest ? e.target.closest("a[href]") : null; }
+  if(PATHMODE){ var txtHov=0, txtHovA=null;
+    document.addEventListener("touchstart", function(e){ txtPre(txtA(e)); }, {passive:true, capture:true});
+    document.addEventListener("mousedown", function(e){ txtPre(txtA(e)); }, true);
+    document.addEventListener("mouseover", function(e){ var a=txtA(e); if(a===txtHovA) return; txtHovA=a; clearTimeout(txtHov); if(a) txtHov=setTimeout(function(){ txtPre(a); }, 65); }, {passive:true});
+    document.addEventListener("focusin", function(e){ if(e.target && /^(hsq|siteq|srq|xmq)$/.test(e.target.id) && txtNeed("all")) txtGet("all").catch(function(){}); });
+    /* once the page is idle, every page's words come quietly in one file, so moves are instant and the site keeps working
+       without a connection, as before this change */
+    addEventListener("load", function(){ setTimeout(function(){ var g=function(){ if(txtNeed("all")) txtGet("all").catch(function(){}); };
+      if(window.requestIdleCallback) requestIdleCallback(g,{timeout:3000}); else g(); }, 2000); });
+  }
   var started=false;
   onNav(route);
   route();
@@ -3930,7 +4000,7 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     GK.forEach(function(k){
       var c=CONTENT[k], r=GUIDES[k][0], v=r.slice(1).replace(/\//g,"-"); if(!c) return;
       add(GUIDES[k][1], c.title, "#"+r, c.intro);
-      c.sections.forEach(function(s,i){ add(GUIDES[k][1], s.h, "#"+r+"#sec-"+v+"-"+(s.idx!=null?s.idx:i), (s.body||[]).join(" ")+" "+(s.list||[]).join(" ")+" "+(s.note||"")+" "+(s.downloads||[]).map(function(d){ return d.t+" "+(d.d||"")+" "+(d.items||[]).map(function(y){ return y.t; }).join(" "); }).join(" "), c.title); });
+      c.sections.forEach(function(s,i){ if(s.kg) return; add(GUIDES[k][1], s.h, "#"+r+"#sec-"+v+"-"+(s.idx!=null?s.idx:i), (s.body||[]).join(" ")+" "+(s.list||[]).join(" ")+" "+(s.note||"")+" "+(s.downloads||[]).map(function(d){ return d.t+" "+(d.d||"")+" "+(d.items||[]).map(function(y){ return y.t; }).join(" "); }).join(" "), c.title); });
     });
     (MEDINFO.medicines||[]).forEach(function(m){
       add("Medicine", m.name, "#/med/"+m.id, m.summary+" "+m.generic+" "+(m.brands||[]).join(" "));
@@ -3959,6 +4029,8 @@ html.dark:not(.hc) .x-task[href="#/supply"]{--pc:var(--sup-a);}
     var out=document.getElementById("srOut"), inp=document.getElementById("srq");
     inp.value=q||"";
     if(!q){ out.innerHTML=""; document.title="Search \u2014 GAMSA"; return; }
+    if(txtNeed("all")){ var sw=location.href;   /* v21.5: search reads every page's words; draw when they are here */
+      txtGet("all").then(function(){ if(location.href!==sw) return; var t=document.title; renderSearch(q); document.title=t; }, function(){   /* route() has already set the title */ if(location.href===sw) txtFail(location.pathname+location.search+location.hash); }); return; }
     SIDX=SIDX||buildIndex();
     /* v19.7: plain questions ("how much does testosterone cost", "cant find my medicine") drop their filler words; if no page has every word, pages with any of them are shown */
     var SY=CONTENT.searchsyn||{}, qw=q.toLowerCase().replace(/[\u2018\u2019']/g,"").replace(/[?!.,;:"\u201c\u201d]/g," ").trim().replace(/\s+/g," ");   /* v21.0 item 14: everyday words */

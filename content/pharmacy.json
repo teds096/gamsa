@@ -89,9 +89,9 @@
     {
       "h": "For Aboriginal and Torres Strait Islander people",
       "body": [
-        "Aboriginal and Torres Strait Islander peoples are many nations, each with its own language and culture. Gender diversity has been part of those cultures since long before colonisation. Some Aboriginal and Torres Strait Islander trans and gender diverse people use the words Sistergirl and Brotherboy. These are community identities with their own cultural meaning, not simply translations of trans woman or trans man, and not everyone uses them. The right word is always the one a person uses for themselves. It is fine to ask respectfully.",
-        "Aboriginal Community Controlled Health Services are run by and for community. They offer GP care in a culturally safe setting. In Adelaide, [Nunkuwarrin Yunti](https://nunku.org.au/our-services/physical/general-clinic/) runs a general clinic [20]. The [Aboriginal Health Council of South Australia](https://ahcsa.org.au/) lists member services across the state [21]. You can also take a mainstream prescription to any pharmacy. Where a script comes from does not change how it is dispensed.",
-        "If cost is a barrier, ask about the Closing the Gap PBS Co-payment Program. A GP at an Aboriginal health service, or any PBS prescriber, can register you. It lowers or removes the co-payment (the amount you pay) on PBS medicines. The costs guide explains [how Closing the Gap works](#/costs/paying-less#sec-costs-paying-less-1).",
+        "Aboriginal and Torres Strait Islander peoples are many nations, each with its own language and culture [28]. Gender diversity has been part of those cultures since long before colonisation [22]. Some Aboriginal and Torres Strait Islander trans and gender diverse people use the words Sistergirl and Brotherboy [22]. The right word is always the one a person uses for themselves. It is fine to ask respectfully [28].",
+        "Aboriginal Community Controlled Health Organisations (ACCHOs) are health services led by local communities [29]. In Adelaide, [Nunkuwarrin Yunti](https://nunku.org.au/our-services/physical/general-clinic/) runs a general clinic [20]. The [Aboriginal Health Council of South Australia](https://ahcsa.org.au/our-members/) lists member services across the state [21].",
+        "If cost is a barrier, ask about the Closing the Gap PBS Co-payment Program. Your GP or another PBS prescriber, or an Aboriginal Health Practitioner, can register you. It lowers or removes the co-payment (the amount you pay) on PBS medicines. The costs guide explains [how Closing the Gap works](#/costs/paying-less#sec-costs-paying-less-1).",
         "There is still little information about gender-affirming medicines written by and for Aboriginal and Torres Strait Islander people. [TransHub's Trans Mob page](https://www.transhub.org.au/social/trans-mob/) connects to Sistergirl and Brotherboy community networks [22], and [Indigenous HealthInfoNet](https://healthinfonet.ecu.edu.au/learn/population-groups/lgbtqisb/) gathers research and resources for LGBTQIA+SB Aboriginal and Torres Strait Islander people [23].",
         "This section is short because reliable information written by community is still scarce. It is not because it matters less. If you know of a resource that should be here, please send it through the [feedback page](#/feedback), which is preferred. Or email enquiries@gamsa.au."
       ],
@@ -250,6 +250,16 @@
       "n": 27,
       "text": "Eligard (leuprorelin acetate) injection, Australian Product Information, sections 4.2 Dose and method of administration and 6.4 Special precautions for storage. Australian Commission on Safety and Quality in Health Care Medicine Finder. Accessed 29 November 2026.",
       "url": "https://www.safetyandquality.gov.au/medicine-finder/eligard?cid=51bc673d-b178-4280-b873-a53300ff2ce3"
+    },
+    {
+      "n": 28,
+      "text": "Australian Government Style Manual. Aboriginal and Torres Strait Islander peoples. Canberra: Commonwealth of Australia. Accessed 11 December 2026.",
+      "url": "https://www.stylemanual.gov.au/accessible-and-inclusive-content/inclusive-language/aboriginal-and-torres-strait-islander-peoples"
+    },
+    {
+      "n": 29,
+      "text": "NACCHO (National Aboriginal Community Controlled Health Organisation). Aboriginal Community Controlled Health Organisations (ACCHOs). Canberra: NACCHO. Accessed 11 December 2026.",
+      "url": "https://www.naccho.org.au/aboriginal-community-controlled-health/"
     }
   ]
 }

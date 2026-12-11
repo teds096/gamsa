@@ -52,6 +52,10 @@ INGREDIENTS = {
 # structure has almost certainly changed. Estradiol alone normally yields several.
 MIN_EXPECTED_ROWS = 4
 
+# Stop asking the TGA after this many timeouts in a row (issue #44). Pages not tried keep their last good data;
+# if too few rows came back, the row check above fails and nothing is written.
+MAX_TIMEOUTS_IN_A_ROW = 3
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "medicines.json"
 MANUAL = ROOT / "data" / "manual.json"
@@ -247,10 +251,19 @@ def drop_removed(rows, manual):
 
 def main():
     scraped = []
+    timeouts = 0   # issue #44 (10 Dec 2026): every TGA page timed out; stop after 3 in a row (pages not tried keep their last data)
     for ingredient, category in INGREDIENTS.items():
+        if timeouts >= MAX_TIMEOUTS_IN_A_ROW:
+            print(f"  ! stopped after {timeouts} TGA timeouts in a row; the rest keep their last good data", file=sys.stderr)
+            break
         try:
             scraped.extend(scrape(ingredient, category))
+            timeouts = 0
+        except requests.exceptions.Timeout as exc:
+            timeouts += 1
+            print(f"  ! {ingredient}: timed out ({exc})", file=sys.stderr)
         except Exception as exc:  # noqa: BLE001 - report and keep going
+            timeouts = 0
             print(f"  ! {ingredient}: {exc}", file=sys.stderr)
 
     if len(scraped) < MIN_EXPECTED_ROWS:

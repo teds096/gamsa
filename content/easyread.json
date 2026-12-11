@@ -518,13 +518,13 @@
         }
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "fp": {
           "content/wheretostart.json#The steps at a glance": "9ad14785130b",
           "content/wheretostart.json#Do I need a letter from a psychiatrist?": "526a496fbf14",
           "content/wheretostart.json#Two main paths, and lower doses": "74b4723140a1",
           "content/wheretostart.json#Where does the path differ by medicine?": "96b82ba504ed",
-          "content/wheretostart.json#1. Find a GP or another prescriber": "493ee63db5fe",
+          "content/wheretostart.json#1. Find a GP or another prescriber": "cceb300a25c4",
           "content/wheretostart.json#If a GP says no, or is not sure": "53657dbf98cb",
           "content/wheretostart.json#Telehealth and living outside Adelaide": "49b6200fb2b1",
           "content/wheretostart.json#2. Book a long appointment": "249c3d115f91",
@@ -823,9 +823,8 @@
             {
               "icon": "people",
               "lines": [
-                "**Closing the Gap** is a government plan.",
-                "It aims to make health fairer for Aboriginal and Torres Strait Islander people.",
-                "Part of it makes medicines cheaper."
+                "**Closing the Gap** is a program.",
+                "It makes PBS medicines cheaper, or free, for Aboriginal and Torres Strait Islander people."
               ]
             },
             {
@@ -833,7 +832,7 @@
               "lines": [
                 "If you are Aboriginal or Torres Strait Islander, ask your doctor to sign you up.",
                 "You only need to do this once.",
-                "After that, PBS medicines cost less at any pharmacy.",
+                "After that, PBS medicines cost less at community pharmacies and hospitals.",
                 "If you have a concession card, they are free."
               ]
             }
@@ -851,14 +850,14 @@
         "content/costs.json#If cost is a barrier"
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "fp": {
           "content/costs.json#What the PBS is": "7653c096838b",
           "content/costs.json#What you pay at the counter": "369e69633241",
           "content/costs.json#The PBS Safety Net": "0093a943e456",
-          "content/costs.json#Closing the Gap: lower costs for Aboriginal and Torres Strait Islander people": "da4250a39469",
+          "content/costs.json#Closing the Gap: lower costs for Aboriginal and Torres Strait Islander people": "9bd754cf7eef",
           "content/costs.json#Brand premiums: being aware of them": "6b5555020feb",
-          "content/costs.json#If cost is a barrier": "457ec6f0b270"
+          "content/costs.json#If cost is a barrier": "151a65669142"
         }
       }
     },
@@ -1096,14 +1095,14 @@
         "content/medicines.json#testosterone-undecanoate"
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "fp": {
           "content/administration.json#Your long-acting injection: finding the right spot": "3b1be5fa5b2b",
           "content/administration.json#What happens at the injection appointment": "ba8842db84e6",
           "content/administration.json#Learning to inject testosterone yourself": "d8c546ea526b",
           "content/administration.json#Disposing of needles and leftover medicine": "fae7666b4ae1",
-          "content/medicines.json#gnrh-analogues": "030eafec69ad",
-          "content/medicines.json#testosterone-undecanoate": "f95f95eb79d7"
+          "content/medicines.json#gnrh-analogues": "b14bbcd1efcb",
+          "content/medicines.json#testosterone-undecanoate": "c39e682efcab"
         }
       }
     },
@@ -1419,9 +1418,9 @@
         "content/resources.json#National information"
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "fp": {
-          "content/resources.json#Care and support in South Australia": "059d6fd56ca0",
+          "content/resources.json#Care and support in South Australia": "7fb3781731c5",
           "content/resources.json#National information": "0f0dd6050ba4"
         }
       }
@@ -1753,13 +1752,13 @@
         }
       ],
       "synced": {
-        "date": "2026-12-07",
+        "date": "2026-12-11",
         "fp": {
           "content/terminology.json#Where should I start?": "243aa0cbea44",
           "content/terminology.json#Are sex, gender and sexual orientation the same thing?": "02aad74cf9bc",
           "content/terminology.json#Words about gender": "1213cd6bf8d8",
           "content/terminology.json#Pronouns, names and titles": "016b6314d465",
-          "content/terminology.json#Do all cultures use the same words?": "7b7f5671d9d7",
+          "content/terminology.json#Do all cultures use the same words?": "06ce374e6e29",
           "content/terminology.json#How have the words changed?": "719b22d67f32"
         }
       }
@@ -2347,7 +2346,7 @@
     },
     {
       "w": "Closing the Gap",
-      "d": "A government plan that makes PBS medicines cheaper for Aboriginal and Torres Strait Islander people."
+      "d": "A program that makes PBS medicines cheaper, or free, for Aboriginal and Torres Strait Islander people."
     },
     {
       "w": "Co-payment",
