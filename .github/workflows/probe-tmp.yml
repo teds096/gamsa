@@ -2,45 +2,21 @@ name: Probe (temporary)
 on:
   push:
     branches: [claude/project-thread-6hrryi]
-    paths: [".github/workflows/probe-tmp.yml"]
-permissions: {contents: read}
+    paths: [".github/workflows/probe-tmp.yml", "functions/probe-tmp.js"]
+permissions: {contents: read, checks: read}
 jobs:
   probe:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - name: Sites
+      - name: Wait for the Cloudflare preview, then ask it to read the sites
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
-          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36 GAMSA-update-watch"
-          for u in \
-            https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people \
-            https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people/advice-puberty-suppressants \
-            https://www.nhmrc.gov.au/rss.xml https://www.nhmrc.gov.au/news-centre/rss.xml https://www.nhmrc.gov.au/rss \
-            https://www.tga.gov.au/news/safety-alerts https://www.tga.gov.au/news/news \
-            https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/article/news.xml https://www.tga.gov.au/feeds/alert/medicine-shortage-alerts.xml \
-            https://tga.gov.au/feeds/alert/safety-alerts.xml \
-            https://www.health.gov.au/news https://www.health.gov.au/news/rss.xml https://www.health.gov.au/rss.xml https://www.health.gov.au/news/feed \
-            https://statements.qld.gov.au/ https://www.hra.nhs.uk/about-us/news-updates/ ; do
-            r=$(curl -s -m 25 -o /tmp/w -D /tmp/h -w '%{http_code} %{size_download} %{time_total}' -A "$UA" "$u" || echo "ERR $?")
-            srv=$(grep -i '^server:\|^x-akamai\|^cf-ray\|^x-azure\|^akamai' /tmp/h | tr -d '\r' | tr '\n' ' ' | cut -c1-120)
-            ct=$(grep -i '^content-type' /tmp/h | tr -d '\r' | cut -c1-60)
-            echo "$r | $u | $srv | $ct | $(head -c 150 /tmp/w | tr '\n' ' ')"
+          for i in $(seq 1 40); do
+            url=$(gh api repos/${{ github.repository }}/commits/${{ github.sha }}/check-runs --jq '.check_runs[] | select(.name=="Cloudflare Pages" and .conclusion=="success") | .output.summary' | grep -o "https://[a-z0-9]*\.gamsa\.pages\.dev" | head -1)
+            [ -n "$url" ] && break; sleep 15
           done
-      - name: Same with python requests
-        run: |
-          pip install -q requests
-          python - <<'PY'
-          import requests
-          UA={"User-Agent":"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140 Safari/537.36 GAMSA-update-watch"}
-          for u in ["https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people","https://www.tga.gov.au/news/safety-alerts","https://www.health.gov.au/news","https://www.tga.gov.au/feeds/alert/safety-alerts.xml"]:
-              try:
-                  r=requests.get(u,headers=UA,timeout=25); print(r.status_code,len(r.text),u)
-              except Exception as e: print("EXC",type(e).__name__,str(e)[:150],u)
-          PY
-      - name: DNS, certificate, domain dates
-        run: |
-          echo "MX:"; dig +short MX gamsa.au; echo "NS:"; dig +short NS gamsa.au; echo "TXT:"; dig +short TXT gamsa.au | cut -c1-80
-          echo "MX gamsa.site:"; dig +short MX gamsa.site; dig +short NS gamsa.site
-          for h in gamsa.au www.gamsa.au gamsa.site; do echo | timeout 15 openssl s_client -servername $h -connect $h:443 2>/dev/null | openssl x509 -noout -enddate -issuer 2>/dev/null | sed "s/^/$h /"; done
-          curl -s -m 20 https://rdap.cctld.au/rdap/domain/gamsa.au | head -c 1500; echo
-          curl -s -m 20 -L https://rdap.org/domain/gamsa.site | head -c 1500; echo
+          echo "preview: $url"
+          curl -s -m 90 "$url/probe-tmp"
+          echo; echo "second try:"; sleep 5; curl -s -m 90 "$url/probe-tmp"
