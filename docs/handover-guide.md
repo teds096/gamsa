@@ -60,6 +60,16 @@ There are 20 recurring jobs. Most start with an email from GitHub, so the main h
 - When BlaQ replies: the Aboriginal and Torres Strait Islander page is built but held. It goes live only after Ted approves.
 - 1 Jul 2027: job 17. About 25 Sep 2027: job 18.
 
+### Coming soon: more jobs that do themselves
+
+These are built ([PR 46](https://github.com/teds096/gamsa/pull/46)) but not live yet. Each applies **once PR 46 is merged and the Worker is set up**. Until then, the steps elsewhere in this guide stand.
+
+- **On-time checks.** A Cloudflare Worker called "gamsa-helper" starts the scheduled GitHub checks on time, every 15 minutes. GitHub's own timers stay as a back-up, and a late copy stops itself. If the Worker stops, an "ontime" issue opens. Its GitHub token lasts 366 days. Instructions are in workers/helper/README.md in the repo.
+- **GAMSA email.** Mail to updates@gamsa.au and enquiries@gamsa.au goes to the Worker. It forwards each email to Ted's inbox first, then files a copy in a new Emails screen at gamsa.au/admin, with a Mark done button. Feedback gets Mark done too.
+- **Issues that close themselves.** The inbox, monthly check, "watchfail", "renewal" and "ontime" issues close after the next clean run.
+- **Renewal reminders.** A weekly job opens a "renewal" issue a month before gamsa.au, the Cloudflare backup token or the Worker's GitHub token runs out, and 14 days before a website certificate ends. The gamsa.au date is kept by hand in tools/renewals.json: update it after each renewal (job 18).
+- **Previews.** Push a change to a branch whose name starts with preview- and a "Preview ready" issue gives private test links. It closes when the change reaches main.
+
 ## How GAMSA spots clinical updates
 
 Robots on GitHub check for news that could make a page out of date. They never change clinical wording themselves. Each one opens a GitHub issue, which GitHub emails to you, and a person decides what to do.
@@ -73,6 +83,8 @@ Robots on GitHub check for news that could make a page out of date. They never c
 | Every Monday | Nothing new: it rolls up the week | The Monday digest email, listing every open issue and failed check |
 
 **Some sites block the robot.** NHMRC, TGA and the Health Department refuse GitHub's robot. On its last run (7 Dec 2026) it could read only 5 of the 10 pages: AusPATH, PBS news, RCH, Queensland and UK HRA. Today Claude checks the other five from Ted's Mac. Without Claude, get their news by email instead (job 12).
+
+**The fix, once PR 46 is merged and the Worker is set up:** NHMRC, TGA and the Health Department turn away Cloudflare's servers too, so the weekly check will read them through a fresh Internet Archive copy, and TGA through its RSS feeds. In a test on 12 Dec 2026 it read all 11 sources, 6 of them through the archive. If a source can't be read, a "watchfail" issue opens. It will also read government alert emails sent to updates@gamsa.au, but only from government senders that pass the sender check. Until then, the note above stands.
 
 **Who reads the flags after handover:** someone with clinical knowledge, ideally a registered pharmacist, because a flag can mean a change to a dose, a warning or who can get a medicine.
 
@@ -218,8 +230,8 @@ The website and its robots need no AI. What depends on Claude is the people work
 | --- | --- | --- |
 | Releases | Edits files in the `repo` folder on Ted's Mac, runs a 25-minute full check, builds a zip and uploads it to GitHub with a script | Edit on the GitHub website (job 13). The robot checks after each change still run |
 | Wording and clinical checks | Drafts wording, checks sources, writes and syncs Easy Read guides | A pharmacist does it (jobs 10, 13, 19) |
-| Daily watch | Runs each morning on Ted's Mac: reads GitHub, re-runs failed checks, fixes robot files, sorts GAMSA mail and drafts replies. Needs the Mac awake and the Claude app open | Jobs 1, 2 and 4. The Monday digest covers most of it |
-| Monday jobs | Hub snapshot, Drive copy, clinical news watch, downloads count, page speed | News: email alerts (job 12). The rest can stop |
+| Daily watch | Runs each morning on Ted's Mac: reads GitHub, re-runs failed checks, fixes robot files, sorts GAMSA mail, drafts replies, and writes its rows in the hub on gamsa.au. Needs the Mac awake and the Claude app open | Jobs 1, 2 and 4. The Monday digest covers most of it |
+| Monday jobs | Drive copy, clinical news watch, downloads count, page speed. The hub snapshot stopped on 12 Dec 2026, because the monthly database backup now covers the hub | News: email alerts (job 12). The rest can stop |
 | Monthly check (2nd, 8:50 am) | Product information dates, TGA safety, Search Console figures | The "monthly" issue plus job 11, step 5 |
 | Inbox triage | Summarises form entries and drafts replies | gamsa.au/admin (job 3) |
 | After-release steps | Live check, sitemap resubmit, Drive copy | The "Live check after release" robot. Google re-reads the sitemap by itself |
