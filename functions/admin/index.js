@@ -149,7 +149,7 @@ a{color:var(--focus)}
   }
   function fail(e) {
     var m = String((e && e.message) || e);
-    if (m === "signin") return say("Your sign-in has run out. Reload the page to sign in again with your email.", true);
+    if (m === "signin") return say("Your sign-in has run out. Reload the page to sign in again.", true);
     if (m === "auth") return keyScreen("That admin key was not accepted. Paste it again.");
     if (m === "busy") return say("Too many wrong keys from this connection. Wait 15 minutes, then try again.", true);
     if (m === "not-found") return say("That item is no longer there. It may already have been dealt with.", true);

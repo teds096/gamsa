@@ -3,9 +3,11 @@
 //
 // How the lock works (Dec 2026):
 //   1. Cloudflare Access (Zero Trust, free plan) guards gamsa.au/admin and everything under it. Anyone who opens it
-//      is asked for their email address and gets a one-time code by email. Only addresses on the Access policy
-//      get in. To let someone in or out: Cloudflare dashboard > Zero Trust > Access controls > Policies > edit the
-//      GAMSA admin policy > Emails. Nothing in this repo has to change.
+//      must sign in first. Today the only sign-in method is a Cloudflare account login, so the person needs their
+//      own Cloudflare account under an email on the policy. Only addresses on the Access policy get in. To let
+//      someone in or out: Cloudflare dashboard > Zero Trust > Access controls > Policies > edit the GAMSA admin
+//      policy > Emails. Nothing in this repo has to change. (An emailed one-time code can be added as a sign-in
+//      method under Zero Trust > Settings > Authentication, but that also changes the account's other Access apps.)
 //   2. As a second check, the Functions verify the signed login token Access adds to every request
 //      (Cf-Access-Jwt-Assertion header, or the CF_Authorization cookie): the signature against the team's public
 //      keys, the issuer, the audience (AUD) tag, and the expiry. A request that did not come through Access,

@@ -1,7 +1,7 @@
 // Runs before every admin route: /admin, /admin/hub, /admin/guide and /admin/api/* (Dec 2026).
 //
 // With Cloudflare Access set up (functions/_lib/access.js has the team address), every request must carry a valid
-// Access login token: Cloudflare asks for the email address and a one-time code before the request gets here, and
+// Access login token: Cloudflare makes the person sign in (see access.js) before the request gets here, and
 // this check makes sure nothing reaches the admin area any other way (for example through gamsa.pages.dev, which is
 // sent to gamsa.au/admin instead).
 //
@@ -13,7 +13,7 @@ import { accessConfig, accessUser, ADMIN_HOST } from "../_lib/access.js";
 const SIGN_IN = `<!doctype html><html lang="en-AU"><head><meta charset="utf-8"><meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>GAMSA admin</title></head>
 <body><main><h1>GAMSA admin</h1><p>Your sign-in has run out or did not go through.</p>
-<p><a href="https://${ADMIN_HOST}/admin">Open gamsa.au/admin</a> and sign in with your email address again.</p></main></body></html>`;
+<p><a href="https://${ADMIN_HOST}/admin">Open gamsa.au/admin</a> and sign in again.</p></main></body></html>`;
 
 export async function onRequest(context) {
   const { request, env } = context, url = new URL(request.url);
