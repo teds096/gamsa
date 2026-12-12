@@ -15,10 +15,10 @@ GAMSA mostly runs itself. Without AI, a successor needs about an hour a week for
 1. **The files** live on GitHub, in the repository `teds096/gamsa`. Page wording is in the `content` folder, the page design is `template.html`, and `build.py` turns them into the website.
 2. **Cloudflare Pages** watches that repository. Every change saved to it is built and live on gamsa.au within a few minutes. There is no separate "publish" button.
 3. **Robots on GitHub** (called Actions) run on a timetable: a daily shortage refresh, uptime checks, monthly PBS and link checks, a weekly digest and a monthly backup. When something needs a person, they open a GitHub "issue", and GitHub emails it to the account owner.
-4. **Three forms** (feedback, pharmacist stock reports, patient sightings) save entries in a Cloudflare database. You review them at gamsa.au/admin with the admin key.
+4. **Three forms** (feedback, pharmacist stock reports, patient sightings) save entries in a Cloudflare database. You review them at gamsa.au/admin, after signing in with your Cloudflare account. The hub (to-do lists, checks and notes) is at gamsa.au/admin/hub, and this guide is at gamsa.au/admin/guide.
 5. **Site-down alerts** also come by email from UptimeRobot, a free outside service.
 
-![How GAMSA fits together: you change files on GitHub, Cloudflare builds and publishes gamsa.au within about 5 minutes, robots on GitHub check the site and data every day and email you GitHub issues, form entries go into the database and are reviewed at gamsa.au/admin, and the hub (planned on gamsa.au) shows what needs doing.](handover-pictures/1-how-it-fits.svg)
+![How GAMSA fits together: you change files on GitHub, Cloudflare builds and publishes gamsa.au within about 5 minutes, robots on GitHub check the site and data every day and email you GitHub issues, form entries go into the database and are reviewed at gamsa.au/admin, and the hub at gamsa.au/admin/hub shows what needs doing.](handover-pictures/1-how-it-fits.svg)
 **Words used in this guide.** *Repo* means the GitHub repository. *Issue* means a GitHub note that the robots open and GitHub emails to you. *Release* means a batch of changed files saved to the repo. **\[check\]** marks a guess that Ted should confirm.
 
 **Other papers.** The *GAMSA handover pack* (23 Oct 2026, in the GAMSA folder on Ted's Mac) covers emergencies: freezing the site, taking it offline, and moving it to an organisation. This guide covers the day-to-day work.
@@ -96,12 +96,12 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 ### Job 3: form entries (10 minutes each time)
 
 1. The daily check opens an "inbox" issue when there is new feedback, a pharmacist waiting, a held report or a new sighting. It shows counts only, never names.
-2. Open [gamsa.au/admin](https://gamsa.au/admin), paste the admin key once, and press the list you need.
+2. Open [gamsa.au/admin](https://gamsa.au/admin), sign in with your Cloudflare account (it stays signed in for 24 hours), and press the list you need.
 3. **New pharmacist:** press Open, then Open the AHPRA register. Check the registration number and name match. Press Approve (or Block). Then press Email the key, check the address and press Send.
 4. **Report held:** publish it if it looks genuine; otherwise delete it.
 5. **Spam sighting or message:** press Open, then Delete.
 6. **Real feedback:** reply from the GAMSA mailbox if they left an email. If it points to a wrong fact, fix the page (job 13).
-7. Close the tab (the key is forgotten) and close the "inbox" issue.
+7. Close the "inbox" issue.
 
 ### Job 4: GAMSA email (10 to 30 minutes a week)
 
@@ -192,7 +192,7 @@ There is no date to change inside a page's own file (the About page, with its "u
 
 ### Job 17: July key change and two-factor check (30 minutes)
 
-1. Make a new long random admin key in the password manager.
+1. Make a new long random admin key in the password manager. This is ADMIN\_TOKEN, which the robots use to read the form database (people sign in with Cloudflare instead).
 2. Cloudflare, Workers & Pages, gamsa, Settings, Variables and Secrets: replace `ADMIN_TOKEN`.
 3. GitHub, the repo, Settings, Secrets and variables, Actions: replace `ADMIN_TOKEN` with the same key.
 4. Run Actions, Refresh site data, Run workflow. It goes red if the two keys differ. **\[check: Cloudflare may need a new deploy before the new key works\]**
@@ -233,15 +233,15 @@ The website and its robots need no AI. What depends on Claude is the people work
 
 The hub is GAMSA's to-do list, check board and notes.
 
-**Today** it is a claude.ai page. The page itself makes no AI calls, but only Ted can open it, its lists are stored in Claude, and its live numbers come through Ted's Claude connectors. If Claude stops, the hub stops.
+Since 12 Dec 2026 the hub is part of the website, at **gamsa.au/admin/hub**, next to this guide (gamsa.au/admin/guide) and the review inbox (gamsa.au/admin). Its lists are kept in the site's own database and it makes no AI calls, so it keeps working without Claude. The old claude.ai copy is no longer needed.
 
-**Planned (Ted, 12 Dec 2026):** the hub moves onto gamsa.au, behind Cloudflare's email login, so a backup person can be let in. **\[check: address and launch date once built\]** On the site:
+**Signing in:** the admin pages sit behind Cloudflare Access, in an app called "GAMSA admin". You sign in with a Cloudflare account, and it stays signed in for 24 hours. Only Ted's email is allowed today. To let a backup person in, they make their own Cloudflare account, then you add their email to the "GAMSA admin" policy (Cloudflare, Zero Trust, Access). **\[check: an emailed one-time code would save them making a Cloudflare account, but switching it on also changes the account's other Access app, so Ted decides first\]** In the hub:
 
-![The hub: what updates itself and what needs a person. Updates itself: form entries, downloads and outreach visits, supply data, and robot check results. A person keeps: to-do lists and plans, notes and handover pages, outreach email tracking, Google search figures, and yearly dates.](handover-pictures/5-hub-parts.svg)
+![The hub, at gamsa.au/admin/hub behind a Cloudflare sign-in: what updates itself and what needs a person. Updates itself: form entries, downloads and outreach visits, supply data, and robot check results. A person keeps: to-do lists and plans, notes and handover pages, outreach email tracking, Google search figures, and yearly dates.](handover-pictures/5-hub-parts.svg)
 - **Updates itself:** form entries, downloads and outreach visits, supply data and robot check results, all read from the site's own database and GitHub.
 - **Still by hand:** the to-do lists, notes and plans, outreach tracking, Google search figures, and the yearly dates (January, July, domain).
 
-The hub's Handover tab now has a section, "Without Claude: what updates itself", with steps and links for each part.
+The hub's Handover tab has a section, "Without Claude: what updates itself", with steps and links for each part. This guide is on the site too. The copy it shows is docs/handover-guide.md in the repo, so edit that file like any page (job 13). The accounts section below is the exception: it is kept only behind the sign-in, and you change it with the "Change this part" box on gamsa.au/admin/guide.
 
 ## Accounts and access to hand over
 
@@ -302,8 +302,8 @@ Each **\[check\]** above is listed here. Tick one off once it is confirmed, and 
 - [ ] Whether the backup secrets (`CLOUDFLARE_API_TOKEN`, `BACKUP_PASSPHRASE`) and Healthchecks.io are set up yet.
 - [ ] Whether Bing Webmaster Tools is set up.
 - [ ] Whether Cloudflare branch previews are on, and the exact Rollback button wording.
-- [ ] Whether a new `ADMIN_TOKEN` needs a new deploy before it works.
+- [ ] Whether a new `ADMIN_TOKEN` needs a new deploy before it works. Whether to allow an emailed one-time code for the gamsa.au/admin sign-in (it also changes the account's other Access app, so Ted decides first).
 - [ ] Whether TGA, PBS and NHMRC still offer email alerts.
 - [ ] Name a backup person. None yet (Ted, 12 Dec 2026).
 - [ ] Whether GAMSA has social media accounts (for example Facebook or LinkedIn) to hand over.
-- [ ] The hub's address on gamsa.au, once it is built.
+- [x] The hub's address on gamsa.au: gamsa.au/admin/hub, live since 12 Dec 2026.
