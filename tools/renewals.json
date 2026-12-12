@@ -1,0 +1,12 @@
+[
+  {
+    "name": "gamsa.au domain",
+    "expires": "2027-09-25",
+    "note": "The .au registry does not publish expiry dates, so this one is kept by hand (VentraIP account > Domains). VentraIP auto-renews it; after each renewal, move this date on a year."
+  },
+  {
+    "name": "Cloudflare token for the monthly backup (GitHub secret CLOUDFLARE_API_TOKEN)",
+    "expires": "2027-07-31",
+    "note": "Hand-kept back-up date, used only if Cloudflare cannot be asked. Update it when the token is replaced."
+  }
+]

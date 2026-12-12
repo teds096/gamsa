@@ -9,10 +9,18 @@ name: Weekly analytics
 # data/analytics.json is a data file for the hub: never in a release zip and never read by build.py.
 # Runs at a quiet hour so its commit does not race the daily refresh (19:00 UTC).
 # A failed run shows up in the Weekly digest issue.
+# Dec 2026: Cloudflare's gamsa-helper Worker starts this on time ("On time: ..." runs); the late GitHub back-up stops at the gate.
 on:
   schedule:
     - cron: '40 2 * * 1'   # Monday 02:40 UTC = 13:10 ACDT / 12:10 ACST
   workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: weekly analytics' || '' }}"
 
 permissions:
   contents: write
@@ -22,7 +30,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      window_hours: 72
+
   analytics:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

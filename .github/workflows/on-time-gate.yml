@@ -1,0 +1,87 @@
+name: On-time gate
+
+# Dec 2026. Shared first step for the scheduled workflows (refresh, digest, monthly check, backup, browsers,
+# analytics, renewal reminders). Not run on its own: each of those workflows calls it as its first job.
+#
+# Why: GitHub starts scheduled runs hours late (the daily refresh ran 9 to 14 hours late in Dec 2026). The
+# gamsa-helper Worker on Cloudflare (workers/helper) now starts each of them on time, with the run named
+# "On time: ...". GitHub's own schedule is kept as a back-up. When the late back-up run arrives, this gate looks
+# for an on-time run of the same job in the last few hours: if one finished well (or is still running), the
+# back-up stops here, so nothing runs twice. If not, the back-up does the work as before.
+#
+# With watchdog: true (the daily refresh only) it also keeps a "ontime" issue: opened when the back-up had to do
+# the work although the Worker was starting runs in the last two weeks (usually its GitHub token has run out),
+# and closed by itself at the next on-time run.
+on:
+  workflow_call:
+    inputs:
+      kind:
+        description: "Which run this is, when a workflow has more than one (refresh: daily or monthly)"
+        type: string
+        default: ""
+      window_hours:
+        description: "How far back an on-time run counts"
+        type: number
+        default: 20
+      watchdog:
+        type: boolean
+        default: false
+    outputs:
+      skip:
+        description: "'true' when an on-time run already did this job"
+        value: ${{ jobs.gate.outputs.skip }}
+
+jobs:
+  gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    outputs:
+      skip: ${{ steps.g.outputs.skip }}
+    steps:
+      - id: g
+        uses: actions/github-script@v9
+        env:
+          KIND: ${{ inputs.kind }}
+          HOURS: ${{ inputs.window_hours }}
+          WATCHDOG: ${{ inputs.watchdog }}
+        with:
+          script: |
+            const o = context.repo.owner, r = context.repo.repo;
+            const file = (process.env.GITHUB_WORKFLOW_REF || "").split("@")[0].split("/").pop();
+            const kind = process.env.KIND || "", watchdog = process.env.WATCHDOG === "true";
+            const onTime = (context.payload.inputs || {}).started_by === "cloudflare";
+            core.setOutput("skip", "false");
+
+            const ontimeIssues = async () => (await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "ontime"})).data;
+            if (context.eventName !== "schedule") {
+              if (onTime && watchdog) for (const i of await ontimeIssues()) {
+                await github.rest.issues.createComment({owner: o, repo: r, issue_number: i.number, body: "Cloudflare started this job on time again. Closing."});
+                await github.rest.issues.update({owner: o, repo: r, issue_number: i.number, state: "closed"});
+              }
+              core.info(`${context.eventName} run${onTime ? " started on time by Cloudflare" : ""}: going ahead.`);
+              return;
+            }
+
+            const runs = async (hours) => (await github.rest.actions.listWorkflowRuns({owner: o, repo: r, workflow_id: file,
+              event: "workflow_dispatch", created: ">=" + new Date(Date.now() - hours * 3600e3).toISOString(), per_page: 100})).data.workflow_runs
+              .filter((x) => (x.display_title || "").startsWith("On time"));
+            const want = kind ? "On time: " + kind : "On time";
+            const good = (await runs(Number(process.env.HOURS) || 20)).filter((x) => x.display_title.startsWith(want) &&
+              (x.status !== "completed" || x.conclusion === "success"));
+            if (good.length) {
+              core.setOutput("skip", "true");
+              core.info(`Cloudflare already ran this on time (${good[0].html_url}). This late GitHub run stops here.`);
+              await core.summary.addRaw(`Already done on time: ${good[0].html_url}. Nothing else to do.`).write();
+              return;
+            }
+            core.info("No on-time run found: this GitHub run does the job itself.");
+            if (watchdog && (await runs(14 * 24)).length) {
+              const body = "Cloudflare's on-time starter (the gamsa-helper Worker) did not start today's " + (kind || file) +
+                " run, so GitHub's late back-up did it instead. Nothing is lost, but checks now run hours late.\n\n" +
+                "Usual cause: the GitHub token the Worker uses has run out or was removed. Make a new one and save it as the " +
+                "Worker's GITHUB_TOKEN secret (steps in workers/helper/README.md). This issue closes itself at the next on-time run.\n\n" +
+                `${context.serverUrl}/${o}/${r}/actions/runs/${context.runId}`;
+              const open = await ontimeIssues();
+              if (open.length) await github.rest.issues.createComment({owner: o, repo: r, issue_number: open[0].number, body});
+              else await github.rest.issues.create({owner: o, repo: r, labels: ["ontime"], title: "Checks are running late again: on-time starter stopped", body});
+            }

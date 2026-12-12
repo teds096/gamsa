@@ -1,16 +1,44 @@
 name: Refresh site data
 
+# Dec 2026: Cloudflare's gamsa-helper Worker (workers/helper) starts this on time every day at 19:00 UTC
+# (kind daily) and on the 1st at 19:30 UTC (kind monthly); those runs are named "On time: ...". GitHub's own
+# schedule below stays as a back-up: its late run stops at the gate job when the on-time run already worked.
+# A run started by hand (Run workflow) does everything, as before, unless you pick daily or monthly.
 on:
   schedule:
     - cron: "0 19 * * *"
     - cron: "30 19 1 * *"
   workflow_dispatch:
+    inputs:
+      kind:
+        description: "all = every step (the usual choice by hand); daily or monthly = just those steps"
+        type: choice
+        options: [all, daily, monthly]
+        default: all
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && format('On time: {0} refresh', inputs.kind) || '' }}"
 
 permissions: {contents: write, issues: write}
 
 jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      kind: ${{ github.event.schedule == '30 19 1 * *' && 'monthly' || (github.event_name == 'schedule' && 'daily' || inputs.kind) }}
+      watchdog: true
+
   refresh:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04   # pinned: ubuntu-latest moves to Ubuntu 26 from 19 Oct 2026
+    env:
+      # daily | monthly | all (by hand). Monthly steps run for monthly and all; the weekly watch for daily (on the Sunday) and all.
+      KIND: ${{ github.event.schedule == '30 19 1 * *' && 'monthly' || (github.event_name == 'schedule' && 'daily' || inputs.kind) }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -29,11 +57,11 @@ jobs:
       - name: Costs and PBS figures (monthly)
         continue-on-error: true
         id: costs
-        if: github.event.schedule == '30 19 1 * *' || github.event_name == 'workflow_dispatch'
+        if: env.KIND != 'daily'
         run: python scraper/costs.py
 
       - name: Brand premiums, listings and substitution (monthly)
-        if: github.event.schedule == '30 19 1 * *' || github.event_name == 'workflow_dispatch'
+        if: env.KIND != 'daily'
         continue-on-error: true
         id: premiums
         run: |
@@ -47,10 +75,11 @@ jobs:
         id: inbox
         env:
           ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
-          TIDY: ${{ github.event.schedule == '30 19 1 * *' && 'run' || (github.event_name == 'workflow_dispatch' && 'dry' || '') }}
+          TIDY: ${{ env.KIND == 'monthly' && 'run' || (env.KIND == 'all' && 'dry' || '') }}
         run: |
           python scraper/inbox.py | tee /tmp/inbox.log
           grep -q INBOX_NEW /tmp/inbox.log && echo "new=true" >> "$GITHUB_OUTPUT" || true
+          grep -q INBOX_CLEAR /tmp/inbox.log && echo "clear=true" >> "$GITHUB_OUTPUT" || true
 
       - name: Check the data still matches the content pages
         id: check
@@ -61,7 +90,7 @@ jobs:
         run: python build.py
 
       - name: Outside links still work (monthly)
-        if: github.event.schedule == '30 19 1 * *' || github.event_name == 'workflow_dispatch'
+        if: env.KIND != 'daily'
         continue-on-error: true
         id: links
         run: |
@@ -69,7 +98,7 @@ jobs:
           grep -q LINKS_BROKEN /tmp/links.log && echo "broken=true" >> "$GITHUB_OUTPUT" || true
 
       - name: Product information revisions (monthly)
-        if: github.event.schedule == '30 19 1 * *' || github.event_name == 'workflow_dispatch'
+        if: env.KIND != 'daily'
         continue-on-error: true
         timeout-minutes: 10
         id: pi
@@ -79,17 +108,23 @@ jobs:
 
       # v19.8 (Ted, 17 Nov 2026): weekly watch of guideline, TGA, PBS and policy pages for new items
       # (Sunday 19:00 UTC = Monday morning in Adelaide). Lists only; a person decides what changes.
+      # Dec 2026: sites that turn GitHub away are read through a fresh Internet Archive copy, TGA/Health/NHMRC alert
+      # emails to updates@gamsa.au are added (needs ADMIN_TOKEN), and a site that cannot be read opens a "watchfail" issue.
       - name: Clinical and policy updates (weekly)
-        if: (github.event.schedule == '0 19 * * *' && github.event_name == 'schedule') || github.event_name == 'workflow_dispatch'
+        if: env.KIND != 'monthly'
         continue-on-error: true
-        timeout-minutes: 8
+        timeout-minutes: 14
         id: watch
+        env:
+          ADMIN_TOKEN: ${{ secrets.ADMIN_TOKEN }}
         run: |
-          # GitHub starts the 19:00 UTC run up to several hours late, often after midnight UTC, so test the day
+          # The back-up GitHub run can start up to several hours late, often after midnight UTC, so test the day
           # as it was 8 hours ago: the Sunday run then counts as Sunday even when it starts on Monday (29 Nov 2026).
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u -d '8 hours ago' +%u)" != "7" ]; then echo "Not the Sunday run: skipped."; exit 0; fi
+          if [ "$KIND" = "daily" ] && [ "$(date -u -d '8 hours ago' +%u)" != "7" ]; then echo "Not the Sunday run: skipped."; exit 0; fi
+          echo "ran=true" >> "$GITHUB_OUTPUT"
           python scraper/watch.py | tee /tmp/watch.log
           grep -q WATCH_NEW /tmp/watch.log && echo "new=true" >> "$GITHUB_OUTPUT" || true
+          grep -q WATCH_UNREAD /tmp/watch.log && echo "unread=true" >> "$GITHUB_OUTPUT" || true
 
       - name: Commit if anything changed
         id: commit
@@ -102,11 +137,11 @@ jobs:
           fi
 
       - name: Tell search engines what changed (IndexNow)
-        if: steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        if: steps.commit.outputs.changed == 'true' || env.KIND == 'all'
         continue-on-error: true
         run: |
           sleep 120   # give Cloudflare Pages time to publish the new build
-          python scraper/indexnow.py ${{ github.event_name == 'workflow_dispatch' && 'all' || 'data' }}
+          python scraper/indexnow.py ${{ env.KIND == 'all' && 'all' || 'data' }}
 
       - name: Open an issue if a refresh broke
         if: (failure() || steps.supply.outcome == 'failure' || steps.costs.outcome == 'failure' || steps.premiums.outcome == 'failure') && !cancelled()
@@ -184,6 +219,28 @@ jobs:
             if (open.length) { await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: open[0].number, body}); return; }
             await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title: "Clinical and policy updates to read", labels: ["watch"], body});
 
+      - name: Report sites the update check could not read
+        if: steps.watch.outputs.unread == 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const body = require("fs").readFileSync("/tmp/watch-unread.md", "utf8"), o = context.repo.owner, r = context.repo.repo;
+            const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "watchfail"});
+            if (open.length) await github.rest.issues.createComment({owner: o, repo: r, issue_number: open[0].number, body});
+            else await github.rest.issues.create({owner: o, repo: r, labels: ["watchfail"], title: "Weekly update check could not read some sites", body});
+
+      - name: Close the could-not-read issue once every site is read again
+        if: steps.watch.outputs.ran == 'true' && steps.watch.outcome == 'success' && steps.watch.outputs.unread != 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const o = context.repo.owner, r = context.repo.repo;
+            const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "watchfail"});
+            for (const i of open) {
+              await github.rest.issues.createComment({owner: o, repo: r, issue_number: i.number, body: "This week's update check read every site. Closing."});
+              await github.rest.issues.update({owner: o, repo: r, issue_number: i.number, state: "closed"});
+            }
+
       - name: Tell Ted about new feedback or registrations
         if: steps.inbox.outputs.new == 'true'
         uses: actions/github-script@v9
@@ -196,6 +253,20 @@ jobs:
               await github.rest.issues.createComment({owner: context.repo.owner, repo: context.repo.repo, issue_number: open[0].number, body: "**" + title + "**\n\n" + body});
             } else {
               await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo, title, body, labels: ["inbox"]});
+            }
+
+      # Dec 2026: the inbox issue closes itself once nothing in /admin is waiting for Ted (no pharmacist to check,
+      # nothing held, no feedback or email left unmarked). Checked only on days with nothing new.
+      - name: Close the inbox issue once nothing is waiting
+        if: steps.inbox.outputs.clear == 'true'
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const o = context.repo.owner, r = context.repo.repo;
+            const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "inbox"});
+            for (const i of open) {
+              await github.rest.issues.createComment({owner: o, repo: r, issue_number: i.number, body: "Nothing is waiting in the admin inbox any more. Closing."});
+              await github.rest.issues.update({owner: o, repo: r, issue_number: i.number, state: "closed"});
             }
 
       # Run metadata for the external health check. Written and committed on every run,

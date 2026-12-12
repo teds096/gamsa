@@ -14,10 +14,18 @@ name: Monthly backup
 # public and anyone signed in to GitHub can download its artifacts, so only the ENCRYPTED file is ever
 # uploaded, and nothing is ever committed (this workflow has read-only access to the repo).
 # The export briefly blocks other database requests, so it runs at about 03:15 Adelaide time (02:15 in winter).
+# Dec 2026: Cloudflare's gamsa-helper Worker starts this on time ("On time: ..." runs); the late GitHub back-up stops at the gate.
 on:
   schedule:
     - cron: '45 16 1 * *'   # 1st 16:45 UTC = 2nd 03:15 ACDT / 02:15 ACST
   workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: monthly backup' || '' }}"
 
 permissions:
   contents: read
@@ -28,7 +36,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      window_hours: 240
+
   backup:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

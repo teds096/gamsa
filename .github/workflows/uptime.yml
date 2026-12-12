@@ -2,10 +2,19 @@ name: Uptime check
 
 # Checks gamsa.au every 15 minutes from GitHub's servers. If a page fails twice
 # a minute apart it opens a "down" issue (GitHub emails Ted); when the site is back it closes it.
+# Dec 2026: Cloudflare's gamsa-helper Worker starts it every 15 minutes on time (GitHub's own timer below managed
+# only 2 or 3 runs a day). The GitHub timer stays as a back-up; an extra check does no harm, so there is no gate.
 on:
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: uptime check' || '' }}"
 
 permissions:
   issues: write

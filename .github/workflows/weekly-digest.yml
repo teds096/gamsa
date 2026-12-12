@@ -7,10 +7,18 @@ name: Weekly digest
 #   3. issues opened during the week that are already closed again,
 # and writes them into ONE new "Weekly digest" issue (label "digest"). The previous digest issue is closed.
 # GitHub emails new issues to everyone watching the repo; this workflow sends no email itself.
+# Dec 2026: Cloudflare's gamsa-helper Worker starts this on time ("On time: ..." runs); the late GitHub back-up stops at the gate.
 on:
   schedule:
     - cron: '30 22 * * 0'   # Sunday 22:30 UTC = Monday 09:00 ACDT / 08:00 ACST
   workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: weekly digest' || '' }}"
 
 permissions:
   actions: read
@@ -21,7 +29,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      window_hours: 72
+
   digest:
+    needs: gate
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

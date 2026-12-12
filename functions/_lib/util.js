@@ -151,11 +151,17 @@ export function newReportKey() {
 export const normKey = (k) => String(k || "").toUpperCase().replace(/[^0-9A-Z]/g, "").slice(0, 40);
 
 // ---------- additive schema update ----------
-// The v19 code needs two new columns on pharmacists, one on sightings and a new csp_reports table.
+export const MAIL_TABLE = "CREATE TABLE IF NOT EXISTS mail (id INTEGER PRIMARY KEY AUTOINCREMENT, received TEXT NOT NULL, " +
+  "kind TEXT NOT NULL, to_addr TEXT NOT NULL, from_addr TEXT NOT NULL, from_name TEXT, subject TEXT, body TEXT, " +
+  "attachments TEXT, size INTEGER, auth TEXT, message_id TEXT UNIQUE, forwarded INTEGER NOT NULL DEFAULT 0, " +
+  "status TEXT NOT NULL DEFAULT 'new', done TEXT, notified INTEGER NOT NULL DEFAULT 0)";
+// The v19 code needs two new columns on pharmacists, one on sightings and a new csp_reports table; Dec 2026 adds
+// feedback.done and the mail table.
 // Added once per server instance, only if missing; nothing is dropped or rewritten (see schema.sql).
 let schemaReady = null;
 const PROBE = "SELECT (SELECT key_hash FROM pharmacists LIMIT 0), (SELECT key_issued FROM pharmacists LIMIT 0), " +
-  "(SELECT published FROM sightings LIMIT 0), (SELECT 1 FROM csp_reports LIMIT 0)";
+  "(SELECT published FROM sightings LIMIT 0), (SELECT 1 FROM csp_reports LIMIT 0), (SELECT done FROM feedback LIMIT 0), " +
+  "(SELECT 1 FROM mail LIMIT 0)";
 const STEPS = [
   "ALTER TABLE pharmacists ADD COLUMN key_hash TEXT",
   "ALTER TABLE pharmacists ADD COLUMN key_issued TEXT",
@@ -163,6 +169,11 @@ const STEPS = [
   "CREATE TABLE IF NOT EXISTS csp_reports (id INTEGER PRIMARY KEY AUTOINCREMENT, day TEXT NOT NULL, directive TEXT NOT NULL, " +
     "blocked TEXT NOT NULL, page TEXT NOT NULL, mode TEXT NOT NULL, count INTEGER NOT NULL DEFAULT 1, last TEXT NOT NULL, " +
     "UNIQUE (day, directive, blocked, page, mode))",
+  // Dec 2026: "Mark done" for feedback, so the daily inbox issue can close itself once nothing is waiting.
+  "ALTER TABLE feedback ADD COLUMN done TEXT",
+  // Dec 2026: emails to enquiries@ and updates@gamsa.au, filed by the gamsa-helper Worker (workers/helper/src/mail.js,
+  // which also creates this table; the two statements must stay the same).
+  MAIL_TABLE,
 ];
 export function ensureSchema(env) {
   if (!schemaReady) schemaReady = (async () => {

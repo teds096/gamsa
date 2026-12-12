@@ -5,16 +5,18 @@
 // Dec 2026: the admin page itself now calls /admin/api/review (behind the email login, functions/admin/api/review.js),
 // which shares reviewGet/reviewPost below. This address stays for the robots (scraper/inbox.py) with ADMIN_TOKEN.
 //
-// GET  /api/admin?list=summary | feedback[&new=1] | pharmacists | sightings | csp
+// GET  /api/admin?list=summary | feedback[&new=1] | pharmacists | sightings | csp | mail[&kind=enquiry|alert][&new=1]
 // POST /api/admin  JSON {action, ...}
 //   ack      {ids:[1,2]}                         feedback: mark as reported by the daily inbox step
-//   delete   {kind:"feedback"|"sighting", id}    remove one row (Ted presses Delete on /admin)
+//   mailack  {ids:[1,2]}                         emails: mark as reported by the daily inbox or weekly update check
+//   done     {kind:"feedback"|"mail", id}        Dec 2026: dealt with (the daily inbox issue closes once nothing is left)
+//   delete   {kind:"feedback"|"sighting"|"mail", id}  remove one row (Ted presses Delete on /admin)
 //   approve  {ahpra}                             pharmacist checked on AHPRA: publish their reports, make a report key
 //   block    {ahpra}                             stop and hide all reports from that number
 //   newkey   {ahpra}                             replace a lost or leaked report key (approved pharmacists only)
 //   publish  {kind:"report"|"sighting", id}      publish one held report or sighting
 //   tidy     {dry:true|false}                    B-08 (v19.4): 12-month clean-up, run by the monthly refresh on the 1st.
-//            Deletes feedback, sightings, stock reports and CSP reports older than 12 months, and pending or approved
+//            Deletes feedback, emails, sightings, stock reports and CSP reports older than 12 months, and pending or approved
 //            pharmacist registrations with no report for 12 months. A blocked number keeps only its AHPRA number and
 //            state (name and email emptied), so the block still works. dry:true only counts. Returns counts only.
 // A new report key is returned once, in the reply to approve/newkey; only its SHA-256 hash is stored.
@@ -22,6 +24,7 @@ import { json, readJson, isAdmin, tooMany, ensureSchema, sha256hex, newReportKey
 
 const DAYS = 14;
 const since = () => new Date(Date.now() - DAYS * 864e5).toISOString();
+const monthAgo = () => new Date(Date.now() - 30 * 864e5).toISOString();
 const AHPRA = /^PHA\d{10}$/;
 const id1 = (v) => { const n = Number(v); return Number.isInteger(n) && n > 0 && n < 2 ** 53 ? n : 0; };
 
@@ -50,7 +53,7 @@ export async function reviewGet(request, env) {
   if (list === "feedback") {
     const where = q.get("new") === "1" ? " WHERE notified = 0" : "";
     const { results } = await DB.prepare(
-      "SELECT id, created, topic, page, message, email, notified FROM feedback" + where + " ORDER BY id DESC LIMIT 200").all();
+      "SELECT id, created, topic, page, message, email, notified, done FROM feedback" + where + " ORDER BY id DESC LIMIT 200").all();
     return json({ ok: true, feedback: results });
   }
   if (list === "pharmacists") {
@@ -79,6 +82,16 @@ export async function reviewGet(request, env) {
       "SELECT day, directive, blocked, page, mode, count, last FROM csp_reports ORDER BY day DESC, count DESC LIMIT 200").all();
     return json({ ok: true, csp: results });
   }
+  if (list === "mail") {
+    // Emails filed by the gamsa-helper Worker (workers/helper). kind: enquiry (enquiries@) or alert (updates@).
+    const kind = q.get("kind"), w = [], a = [];
+    if (kind === "enquiry" || kind === "alert") { w.push("kind = ?"); a.push(kind); }
+    if (q.get("new") === "1") w.push("notified = 0");
+    const { results } = await DB.prepare(
+      "SELECT id, received, kind, to_addr, from_addr, from_name, subject, body, attachments, auth, forwarded, status, done, notified FROM mail" +
+      (w.length ? " WHERE " + w.join(" AND ") : "") + " ORDER BY id DESC LIMIT 200").bind(...a).all();
+    return json({ ok: true, mail: results });
+  }
   if (list === "summary") {
     const n = async (sql, ...a) => ((await DB.prepare(sql).bind(...a).first()) || {}).n || 0;
     const counts = {
@@ -89,6 +102,10 @@ export async function reviewGet(request, env) {
       sightings: await n("SELECT COUNT(*) AS n FROM sightings WHERE created > ?", since()),
       sightingsHeld: await n("SELECT COUNT(*) AS n FROM sightings WHERE published=0 AND created > ?", since()),
       csp: await n("SELECT COALESCE(SUM(count), 0) AS n FROM csp_reports WHERE day >= ?", since().slice(0, 10)),
+      // Dec 2026, for the daily inbox issue: it closes itself once all of these "waiting" numbers are 0
+      feedbackOpen: await n("SELECT COUNT(*) AS n FROM feedback WHERE done IS NULL AND notified = 1 AND created > ?", monthAgo()),
+      mailNew: await n("SELECT COUNT(*) AS n FROM mail WHERE kind = 'enquiry' AND status = 'new'"),
+      alerts: await n("SELECT COUNT(*) AS n FROM mail WHERE kind = 'alert' AND received > ?", since()),
     };
     return json({ ok: true, counts });
   }
@@ -120,12 +137,30 @@ export async function reviewPost(env, b) {
     const r = await DB.prepare(`UPDATE feedback SET notified = 1 WHERE id IN (${ids.map(() => "?").join(",")})`).bind(...ids).run();
     return json({ ok: true, acked: (r.meta && r.meta.changes) || 0 });
   }
+  if (action === "mailack") {
+    const ids = (Array.isArray(b.ids) ? b.ids : []).map(id1).filter(Boolean).slice(0, 500);
+    if (!ids.length) return json({ ok: false, error: "ids" }, 400);
+    const r = await DB.prepare(`UPDATE mail SET notified = 1 WHERE id IN (${ids.map(() => "?").join(",")})`).bind(...ids).run();
+    return json({ ok: true, acked: (r.meta && r.meta.changes) || 0 });
+  }
+  if (action === "done") {
+    const id = id1(b.id), kind = String(b.kind || "");
+    if (!id) return json({ ok: false, error: "id" }, 400);
+    let sql = null;
+    if (kind === "feedback") sql = "UPDATE feedback SET done = ? WHERE id = ?";
+    if (kind === "mail") sql = "UPDATE mail SET status = 'done', done = ? WHERE id = ?";
+    if (!sql) return json({ ok: false, error: "kind" }, 400);
+    const r = await DB.prepare(sql).bind(now, id).run();
+    const changed = (r.meta && r.meta.changes) || 0;
+    return json({ ok: changed > 0, done: "done", kind, id, error: changed ? undefined : "not-found" }, changed ? 200 : 404);
+  }
   if (action === "delete" || action === "publish") {
     const id = id1(b.id), kind = String(b.kind || "");
     if (!id) return json({ ok: false, error: "id" }, 400);
     let sql = null;
     if (action === "delete" && kind === "feedback") sql = "DELETE FROM feedback WHERE id = ?";
     if (action === "delete" && kind === "sighting") sql = "DELETE FROM sightings WHERE id = ?";
+    if (action === "delete" && kind === "mail") sql = "DELETE FROM mail WHERE id = ?";
     if (action === "publish" && kind === "sighting") sql = "UPDATE sightings SET published = 1 WHERE id = ?";
     if (action === "publish" && kind === "report")
       sql = "UPDATE pharmacy_reports SET published = 1 WHERE id = ? AND ahpra IN (SELECT ahpra FROM pharmacists WHERE state <> 'blocked')";
@@ -176,6 +211,7 @@ const INACTIVE = "state IN ('pending','approved') AND COALESCE(decided, created)
 const BLOCKED_OLD = "state = 'blocked' AND COALESCE(decided, created) < ?1 AND (name <> '' OR email IS NOT NULL)";
 const TIDY = [
   ["feedback", "FROM feedback WHERE created < ?1", "DELETE"],
+  ["mail", "FROM mail WHERE received < ?1", "DELETE"],
   ["sightings", "FROM sightings WHERE created < ?1", "DELETE"],
   ["reports", "FROM pharmacy_reports WHERE created < ?1", "DELETE"],
   ["csp", "FROM csp_reports WHERE day < substr(?1, 1, 10)", "DELETE"],

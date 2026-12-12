@@ -1,0 +1,80 @@
+name: Preview link
+
+# Dec 2026 ("preview before live"). To see a change before it goes live, push it to a branch whose name starts
+# with preview- (for example preview-v21-6) instead of main. Cloudflare Pages builds a test copy of the whole site
+# for every branch; with the project's access policy on (Cloudflare > Workers & Pages > gamsa > Settings >
+# General > Access policy), only people signed in to the GAMSA Cloudflare account can open it.
+# This workflow waits for that build and opens a "preview" issue with the links (GitHub emails it). When the same
+# commit reaches main (it is live), the issue closes itself. Nothing here changes the live site.
+on:
+  push:
+    branches: ["preview-**", main]
+
+permissions:
+  issues: write
+  checks: read
+  contents: read
+
+jobs:
+  link:
+    if: github.ref != 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Wait for Cloudflare's test copy and post the links
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const o = context.repo.owner, r = context.repo.repo, sha = context.sha, branch = context.ref.replace("refs/heads/", "");
+            let run = null;
+            for (let i = 0; i < 60 && !(run && run.status === "completed"); i++) {
+              const {data} = await github.rest.checks.listForRef({owner: o, repo: r, ref: sha, check_name: "Cloudflare Pages"});
+              run = data.check_runs[0] || null;
+              if (!(run && run.status === "completed")) await new Promise((ok) => setTimeout(ok, 15000));
+            }
+            const summary = (run && run.output && run.output.summary) || "";
+            const urls = [...summary.matchAll(/https:\/\/[a-z0-9-]+\.gamsa\.pages\.dev/g)].map((m) => m[0]);
+            const short = sha.slice(0, 7), commit = `${context.serverUrl}/${o}/${r}/commit/${sha}`;
+            let body;
+            if (run && run.conclusion === "success" && urls.length) {
+              body = [`**Test copy ready** for \`${branch}\` (commit [${short}](${commit})). It is not live.`, "",
+                `- This exact version: ${urls[0]}`, ...(urls[1] ? [`- Always the newest on this branch: ${urls[1]}`] : []), "",
+                "Sign in with the GAMSA Cloudflare account if asked. It goes live when this commit is pushed to main; this issue then closes itself.",
+                `<!-- preview-sha: ${sha} -->`].join("\n");
+            } else {
+              body = [`**Cloudflare could not build a test copy** of \`${branch}\` (commit [${short}](${commit})).`,
+                run ? `Build result: ${run.conclusion || run.status}. Details: ${run.details_url}` : "No Cloudflare Pages build was found after 15 minutes.",
+                `<!-- preview-sha: ${sha} -->`].join("\n");
+            }
+            const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "preview", per_page: 100});
+            const mine = open.find((i) => i.title.endsWith(`: ${branch}`));
+            if (mine) {
+              await github.rest.issues.update({owner: o, repo: r, issue_number: mine.number, body});
+              await github.rest.issues.createComment({owner: o, repo: r, issue_number: mine.number, body: `New version on this branch: commit [${short}](${commit}). Links above are updated.`});
+            } else {
+              await github.rest.issues.create({owner: o, repo: r, labels: ["preview"], title: `Preview ready: ${branch}`, body});
+            }
+            await core.summary.addRaw(body).write();
+
+  live:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Close preview issues whose commit is now live
+        uses: actions/github-script@v9
+        with:
+          script: |
+            const o = context.repo.owner, r = context.repo.repo;
+            const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "preview", per_page: 100});
+            for (const i of open) {
+              const m = (i.body || "").match(/preview-sha: ([0-9a-f]{40})/);
+              if (!m) continue;
+              let status = "";
+              try { status = (await github.rest.repos.compareCommitsWithBasehead({owner: o, repo: r, basehead: `${m[1]}...${context.sha}`, per_page: 1})).data.status; }
+              catch (e) { core.info(`#${i.number}: ${e.message}`); continue; }
+              if (status === "ahead" || status === "identical") {
+                await github.rest.issues.createComment({owner: o, repo: r, issue_number: i.number, body: `This version is now live on gamsa.au (main is at ${context.sha.slice(0, 7)}). Closing.`});
+                await github.rest.issues.update({owner: o, repo: r, issue_number: i.number, state: "closed"});
+              }
+            }
