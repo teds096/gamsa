@@ -2,21 +2,31 @@ name: Probe (temporary)
 on:
   push:
     branches: [claude/project-thread-6hrryi]
-    paths: [".github/workflows/probe-tmp.yml", "functions/probe-tmp.js"]
-permissions: {contents: read, checks: read}
+    paths: [".github/workflows/probe-tmp.yml"]
+permissions: {contents: read}
 jobs:
   probe:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - name: Wait for the Cloudflare preview, then ask it to read the sites
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Internet Archive copies of the blocked pages
         run: |
-          for i in $(seq 1 40); do
-            url=$(gh api repos/${{ github.repository }}/commits/${{ github.sha }}/check-runs --jq '.check_runs[] | select(.name=="Cloudflare Pages" and .conclusion=="success") | .output.summary' | grep -o "https://[a-z0-9]*\.gamsa\.pages\.dev" | head -1)
-            [ -n "$url" ] && break; sleep 15
+          for u in \
+            https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people \
+            https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people/advice-puberty-suppressants \
+            https://www.tga.gov.au/news/safety-alerts https://www.tga.gov.au/news/news https://www.health.gov.au/news \
+            https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/article/news.xml; do
+            j=$(curl -s -m 30 "https://archive.org/wayback/available?url=$u")
+            ts=$(echo "$j" | python3 -c 'import sys,json; d=json.load(sys.stdin); c=d.get("archived_snapshots",{}).get("closest",{}); print(c.get("timestamp","-"), c.get("status","-"))' 2>/dev/null)
+            echo "AVAIL $ts $u"
+            r=$(curl -s -m 40 -L -o /tmp/w -w '%{http_code} %{size_download}' "https://web.archive.org/web/2id_/$u")
+            echo "COPY $r $(grep -o '<title>[^<]*' /tmp/w | head -1 | cut -c1-80) $u"
           done
-          echo "preview: $url"
-          curl -s -m 90 "$url/probe-tmp"
-          echo; echo "second try:"; sleep 5; curl -s -m 90 "$url/probe-tmp"
+      - name: Ask the Internet Archive to save one page now (anonymous)
+        run: |
+          u=https://www.tga.gov.au/news/safety-alerts
+          curl -s -m 90 -o /tmp/s -D /tmp/sh -w '%{http_code}\n' "https://web.archive.org/save/$u"
+          grep -i '^location\|^content-location\|^x-archive' /tmp/sh | head; grep -o '<title>[^<]*' /tmp/s | head -2; head -c 300 /tmp/s
+          sleep 20
+          curl -s -m 30 "https://archive.org/wayback/available?url=$u"; echo
+          echo "CDX latest:"; curl -s -m 30 "https://web.archive.org/cdx/search/cdx?url=$u&limit=-3&output=json"
