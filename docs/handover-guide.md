@@ -117,7 +117,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 ### Job 4: GAMSA email (10 to 30 minutes a week)
 
-1. Open the GAMSA Gmail. Mail sent to enquiries@gamsa.au also lands there. **\[check how enquiries@gamsa.au is forwarded\]**
+1. Open the GAMSA Gmail. Mail sent to enquiries@gamsa.au also lands there. **(Checked 12 Dec 2026: Cloudflare Email Routing sends enquiries@gamsa.au to the GAMSA Gmail, and the GAMSA Gmail forwards a copy to Ted's own Gmail. Ted replies from his own Gmail, using "Send mail as enquiries@gamsa.au". At handover, change that forward in the GAMSA Gmail's settings, Forwarding, to the new person, or have them use the GAMSA Gmail directly.)**
 2. Reply from the GAMSA address with the GAMSA signature.
 3. Never give personal medical advice by email. Point people to their prescriber or pharmacist.
 
@@ -155,7 +155,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 Each week, read the "watch" issue and follow the four steps under "Who reads the flags after handover" in the section How GAMSA spots clinical updates, above. Because NHMRC, TGA and the Health Department block the robot, also get their news by email:
 
-- Sign up for email alerts from TGA safety alerts, TGA news, NHMRC news and Health Department news, sent to the GAMSA mailbox. **\[check each site still offers email alerts\]**
+- Sign up for email alerts, sent to the GAMSA mailbox: TGA (tga.gov.au/subscribe-updates), NHMRC's Tracker newsletter (nhmrc.gov.au/signup), the PBS email list (pbs.gov.au/pbs/subscribe) and the Health Department's Health Update (health.gov.au, Subscribe to Health Update). All four offered email sign-up when checked on 12 Dec 2026.
 - Every few months, read the AusPATH standards of care page in full. The robot watches it too, but a new version needs a person to read it.
 - When an alert touches a GAMSA medicine, read it and decide whether a page needs changing (job 13).
 
@@ -178,7 +178,7 @@ There is no date to change inside a page's own file (the About page, with its "u
 8. If the page did not change, the build failed, usually because of a missing comma or quote. The old site stays live. Open the file's History on GitHub, compare it with the version before, and fix the mistake.
 9. If an Easy Read guide covers that page, read the guide too and update it if needed.
 
-**A bigger change, tried first:** when you press Commit changes, choose "Create a new branch" instead. Cloudflare builds a private preview copy of the site at its own address (shown in Cloudflare, Workers & Pages, gamsa, Deployments). Check it there, then open the pull request on GitHub and press Merge. **\[check: preview builds are switched on in Cloudflare\]**
+**A bigger change, tried first:** when you press Commit changes, choose "Create a new branch" instead. Cloudflare builds a private preview copy of the site at its own address (shown in Cloudflare, Workers & Pages, gamsa, Deployments). Check it there, then open the pull request on GitHub and press Merge. **(Branch previews are on: Cloudflare built one for a branch on 12 Dec 2026.)**
 
 **Never edit these files:** `data/medicines.json`, `premiums.json`, `inbox-state.json`, `status.json`, `pi-state.json`, `analytics.json` and `watch-state.json`. The robots own them and will overwrite your change. Corrections to supply data go in `data/manual.json`.
 
@@ -309,13 +309,13 @@ Each **\[check\]** above is listed here. Tick one off once it is confirmed, and 
 - [ ] Time needed: about an hour a week plus page edits, and a developer for a few hours a year.
 - [ ] A credit card is saved in VentraIP for the auto-renew, and whether to keep gamsa.site (auto-renew is off).
 - [ ] The clinical review of every page is yearly.
-- [ ] How mail to enquiries@gamsa.au reaches the GAMSA Gmail, and who can sign in to that mailbox.
+- [ ] Who can sign in to the GAMSA Gmail (how mail reaches it was checked on 12 Dec 2026: see job 4).
 - [ ] Whether Apple Passwords or Chrome holds the GAMSA sign-ins and recovery codes, and whether emergency access is set up. Bitwarden is also installed on Ted's Mac. The Passwords app locks itself, so Claude could not finish this check on 12 Dec 2026.
 - [ ] Whether the backup secrets (`CLOUDFLARE_API_TOKEN`, `BACKUP_PASSPHRASE`) and Healthchecks.io are set up yet. The backup secrets were not, going by the 2 Dec 2026 backup run.
 - [ ] Whether Bing Webmaster Tools is set up.
-- [ ] Whether Cloudflare branch previews are on.
+- [x] Whether Cloudflare branch previews are on. Yes, checked 12 Dec 2026.
 - [ ] Whether to allow an emailed one-time code for the gamsa.au/admin sign-in (it also changes the account's other Access app, so Ted decides first).
-- [ ] Whether TGA, PBS and NHMRC still offer email alerts.
+- [x] Whether TGA, PBS and NHMRC still offer email alerts. Yes, checked 12 Dec 2026.
 - [ ] Name a backup person. None yet (Ted, 12 Dec 2026).
 - [ ] Whether GAMSA has social media accounts (for example Facebook or LinkedIn) to hand over.
 - [x] The hub's address on gamsa.au: gamsa.au/admin/hub, live since 12 Dec 2026.
