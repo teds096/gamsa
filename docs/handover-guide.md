@@ -62,10 +62,10 @@ There are 20 recurring jobs. Most start with an email from GitHub, so the main h
 
 ### New on 12 Dec 2026: more jobs that do themselves
 
-These came in with [PR 46](https://github.com/teds096/gamsa/pull/46) on 12 Dec 2026 and are live, except the on-time checks, which are marked.
+These came in with [PR 46](https://github.com/teds096/gamsa/pull/46) on 12 Dec 2026 and are all live.
 
-- **On-time checks (not working yet: the Worker still needs its GitHub key).** A Cloudflare Worker called "gamsa-helper" will start the scheduled GitHub checks on time, every 15 minutes. GitHub's own timers stay as a back-up, and a late copy stops itself. If the Worker stops, an "ontime" issue opens. Its GitHub key lasts 366 days. Instructions are in workers/helper/README.md in the repo.
-- **GAMSA email.** Mail to updates@gamsa.au goes to the Worker, which forwards it to the GAMSA Gmail and files a copy in the Emails screen at gamsa.au/admin, with a Mark done button. Use updates@gamsa.au for news alert sign-ups (job 12). Mail to enquiries@gamsa.au still goes straight to the GAMSA Gmail for now. Feedback gets Mark done too.
+- **On-time checks.** A Cloudflare Worker called "gamsa-helper" starts the scheduled GitHub checks on time, every 15 minutes (running since 12 Dec 2026). GitHub's own timers stay as a back-up, and a late copy stops itself. If the Worker stops, an "ontime" issue opens. Its GitHub key is kept only in Cloudflare, as the Worker secret GITHUB\_TOKEN, and runs out on 12 Dec 2027. A "renewal" issue warns a month before. Instructions are in workers/helper/README.md in the repo.
+- **GAMSA email.** Mail to updates@, enquiries@ and info@gamsa.au goes to the Worker, which forwards it to the GAMSA Gmail and files a copy in the Emails screen at gamsa.au/admin, with a Mark done button. Use updates@gamsa.au for news alert sign-ups (job 12). To undo, change the rule in Cloudflare Email Routing back to "Send to an email" with the GAMSA Gmail. Feedback gets Mark done too.
 - **Issues that close themselves.** The inbox, monthly check, "watchfail", "renewal" and "ontime" issues close after the next clean run.
 - **Renewal reminders.** A weekly job opens a "renewal" issue a month before gamsa.au, the Cloudflare backup token or the Worker's GitHub key runs out, and 14 days before a website certificate ends. The gamsa.au date is kept by hand in tools/renewals.json: update it after each renewal (job 18).
 - **Previews.** Push a change to a branch whose name starts with preview- and a "Preview ready" issue gives private test links. It closes when the change reaches main.
@@ -101,7 +101,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 1. GitHub emails you each new issue. The label in the title says what it is: `scraper`, `down`, `live`, `browsers`, `inbox`, `pbs`, `links`, `pi`, `backup`, `monthly`, `digest`.
 2. Each Monday, open the "Weekly digest" issue. It lists failed checks and open issues for the week. "All quiet" means nothing to do.
 3. For each open issue, follow the matching job below.
-4. Most issues close themselves once the check passes again. Close the others by hand (Close issue button) once dealt with. New since 12 Dec 2026: "watchfail" (a news source could not be read; it usually clears itself the next week), "renewal" (something runs out within a month: renew it, then update tools/renewals.json) and "Preview ready" (test links for a preview branch: just read it).
+4. Most issues close themselves once the check passes again. Close the others by hand (Close issue button) once dealt with. New since 12 Dec 2026: "watchfail" (a news source could not be read; it usually clears itself the next week), "renewal" (something runs out within a month: renew it, then update tools/renewals.json), "ontime" (the gamsa-helper Worker has stopped; GitHub's own timers carry on, so it is not urgent) and "Preview ready" (test links for a preview branch: just read it).
 
 ### Job 3: form entries (10 minutes each time)
 
@@ -115,7 +115,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 ### Job 4: GAMSA email (10 to 30 minutes a week)
 
-1. Open the GAMSA Gmail. Mail sent to enquiries@gamsa.au also lands there. **(Checked 12 Dec 2026: Cloudflare Email Routing sends enquiries@gamsa.au to the GAMSA Gmail, and the GAMSA Gmail forwards a copy to Ted's own Gmail. Ted replies from his own Gmail, using "Send mail as enquiries@gamsa.au". At handover, change that forward in the GAMSA Gmail's settings, Forwarding, to the new person, or have them use the GAMSA Gmail directly.)**
+1. Open the GAMSA Gmail, or the Emails screen at gamsa.au/admin. Mail sent to enquiries@ and info@gamsa.au lands in both. **(Checked 12 Dec 2026: Cloudflare Email Routing sends enquiries@gamsa.au to the gamsa-helper Worker, which forwards it to the GAMSA Gmail and files a copy in the Emails screen. The GAMSA Gmail forwards a copy to Ted's own Gmail. Ted replies from his own Gmail, using "Send mail as enquiries@gamsa.au". At handover, change that forward in the GAMSA Gmail's settings, Forwarding, to the new person, or have them use the GAMSA Gmail directly.)**
 2. Reply from the GAMSA address with the GAMSA signature.
 3. Never give personal medical advice by email. Point people to their prescriber or pharmacist.
 
@@ -133,6 +133,8 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 2. The usual cause is the TGA website being down. Wait a day: the next daily run closes the issue by itself.
 3. To try now: GitHub, Actions, Refresh site data, Run workflow, Run workflow.
 4. If it fails three days running, the TGA site may have changed. That needs a developer (section 7). Meanwhile the site keeps the last good data and shows the date it was last checked.
+
+**Known problem, 12 Dec 2026:** the daily refresh failed on 10, 11 and 12 Dec because the TGA's shortage site (apps.tga.gov.au) refuses connections from GitHub. [Issue 47](https://github.com/teds096/gamsa/issues/47) tracks it, and a fix is being worked on. Until then, the Supply page keeps its last good data.
 
 ### Job 7: a page broke after a change
 
