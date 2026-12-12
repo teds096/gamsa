@@ -53,7 +53,7 @@ export async function reviewGet(request, env) {
   if (list === "feedback") {
     const where = q.get("new") === "1" ? " WHERE notified = 0" : "";
     const { results } = await DB.prepare(
-      "SELECT id, created, topic, page, message, email, notified FROM feedback" + where + " ORDER BY id DESC LIMIT 200").all();
+      "SELECT id, created, topic, page, message, email, notified, done FROM feedback" + where + " ORDER BY id DESC LIMIT 200").all();
     return json({ ok: true, feedback: results });
   }
   if (list === "pharmacists") {
@@ -105,6 +105,7 @@ export async function reviewGet(request, env) {
       // Dec 2026, for the daily inbox issue: it closes itself once all of these "waiting" numbers are 0
       feedbackOpen: await n("SELECT COUNT(*) AS n FROM feedback WHERE done IS NULL AND notified = 1 AND created > ?", monthAgo()),
       mailNew: await n("SELECT COUNT(*) AS n FROM mail WHERE kind = 'enquiry' AND status = 'new'"),
+      alerts: await n("SELECT COUNT(*) AS n FROM mail WHERE kind = 'alert' AND received > ?", since()),
     };
     return json({ ok: true, counts });
   }

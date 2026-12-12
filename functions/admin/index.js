@@ -10,7 +10,10 @@
 // referrer, no framing. All text from the database is shown with textContent, never as HTML.
 //
 // Links from the daily inbox email open it on one item: /admin?feedback=12  /admin?sighting=40  /admin?report=7
-// /admin?show=pharmacists | sightings | feedback | csp
+// /admin?mail=5  /admin?show=pharmacists | sightings | feedback | csp | mail | alerts
+// Dec 2026: "Emails" lists what was sent to enquiries@gamsa.au (and "Government alert emails", updates@gamsa.au),
+// filed here by the gamsa-helper Worker (workers/helper). Feedback and emails have a "Mark done" button: the daily
+// inbox issue on GitHub closes itself once nothing is left waiting.
 import { SECURITY_HEADERS } from "../_lib/util.js";
 
 const attr = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -166,6 +169,7 @@ a{color:var(--focus)}
   if (P.get("feedback")) START = { v: "feedback", ids: P.get("feedback") };
   else if (P.get("sighting")) START = { v: "sighting", id: P.get("sighting") };
   else if (P.get("report")) START = { v: "report", id: P.get("report") };
+  else if (P.get("mail")) START = { v: "mailone", id: P.get("mail") };
   else if (P.get("show")) START = { v: P.get("show") };
   if (P.has("token")) route("");   // an old-style link: never use a key from the address bar, and wipe it from view
 
@@ -177,6 +181,9 @@ a{color:var(--focus)}
     if (s.v === "report") return heldItem(s.id);
     if (s.v === "pharmacists") return pharmacistsList();
     if (s.v === "csp") return cspList();
+    if (s.v === "mail") return mailList("enquiry");
+    if (s.v === "alerts") return mailList("alert");
+    if (s.v === "mailone") return mailOpen(s.id);
     return home();
   }
 
@@ -201,12 +208,14 @@ a{color:var(--focus)}
     route("");
     return api("GET", "list=summary").then(function (j) {
       var c = j.counts, items = [
-        ["Feedback messages: " + c.feedback, function () { say(""); feedbackList(); }],
+        ["Feedback messages: " + c.feedback + (c.feedbackOpen ? " (" + c.feedbackOpen + " not marked done)" : ""), function () { say(""); feedbackList(); }],
+        ["Emails to enquiries@gamsa.au waiting: " + (c.mailNew || 0), function () { say(""); mailList("enquiry"); }],
         ["Pharmacists waiting for a check: " + c.pending, pharmacistsList],
         ["Pharmacist reports held: " + c.held, pharmacistsList],
         ["Approved pharmacists with no report key: " + c.keyless, pharmacistsList],
         ["Patient sightings in the last 14 days: " + c.sightings + (c.sightingsHeld ? " (" + c.sightingsHeld + " waiting for you)" : ""), sightingsList],
-        ["Blocked-content reports in the last 14 days: " + c.csp, cspList]];
+        ["Blocked-content reports in the last 14 days: " + c.csp, cspList],
+        ["Government alert emails in the last 14 days: " + (c.alerts || 0), function () { say(""); mailList("alert"); }]];
       screen("GAMSA admin", ["Pick what you want to look at.", "Each one opens with its own steps."], [
         h("ul", { "class": "menu" }, items.map(function (x) { return h("li", null, h("button", { type: "button", "class": "big", on: { click: function () { say(""); x[1](); } } }, x[0])); })),
         h("h2", null, "More"),
@@ -227,7 +236,7 @@ a{color:var(--focus)}
       if (want && rows.length === 1) return feedbackItem(rows[0]);
       screen(want ? "Feedback from the email" : "Feedback messages", ["Press Open to read a message.", "Each message has its own Delete button."],
         rows.length ? h("ul", { "class": "cards" }, rows.map(function (f) {
-          return h("li", null, h("p", { "class": "meta" }, "No. " + f.id + " · " + day(f.created) + " · " + (TOPIC[f.topic] || f.topic)),
+          return h("li", null, h("p", { "class": "meta" }, "No. " + f.id + " · " + day(f.created) + " · " + (TOPIC[f.topic] || f.topic) + (f.done ? " · done" : "")),
             h("p", null, cut(f.message, 160)), btn("Open message " + f.id, function () { say(""); feedbackItem(f); }));
         })) : h("p", null, want ? "Those messages are no longer there. They may already have been deleted." : "No feedback messages."));
     }).catch(fail);
@@ -237,10 +246,14 @@ a{color:var(--focus)}
     screen("Feedback message " + f.id, [
       "Read the message.",
       f.email ? "To reply, write to " + f.email + " from your own email." : "No email address was left, so there is no one to reply to.",
-      "When you are done, press Delete. Or press Back to the list to keep it."],
-      [facts([["Sent", when(f.created)], ["Topic", TOPIC[f.topic] || f.topic], ["Page", f.page || "—"], ["Email", f.email || "none given"]]),
+      "When you have dealt with it, press Mark done to keep it, or Delete to remove it."],
+      [facts([["Sent", when(f.created)], ["Topic", TOPIC[f.topic] || f.topic], ["Page", f.page || "—"], ["Email", f.email || "none given"],
+         ["Done", f.done ? when(f.done) : "not yet"]]),
        h("blockquote", { "class": "msg" }, f.message),
-       row(btn("Delete this message", function () {
+       row(f.done ? null : btn("Mark done", function () {
+         api("POST", "", { action: "done", kind: "feedback", id: f.id })
+           .then(function () { return feedbackList().then(function () { say("Message " + f.id + " marked done."); }); }).catch(fail);
+       }, "go"), btn("Delete this message", function () {
          if (!window.confirm("Delete message " + f.id + " for good? This cannot be undone.")) return;
          api("POST", "", { action: "delete", kind: "feedback", id: f.id })
            .then(function () { return feedbackList().then(function () { say("Message " + f.id + " deleted."); }); }).catch(fail);
@@ -416,6 +429,56 @@ a{color:var(--focus)}
         "If the same page and rule appear many times a day, or a page looks broken, tell Claude and copy this list."],
         j.csp.length ? h("div", { "class": "tablewrap" }, t) : h("p", null, "Nothing has been blocked."));
     }).catch(fail);
+  }
+
+  // ---------- emails (Dec 2026) ----------
+  function mailList(kind) {
+    var alerts = kind === "alert";
+    route(alerts ? "show=alerts" : "show=mail");
+    return api("GET", "list=mail&kind=" + kind).then(function (j) {
+      screen(alerts ? "Government alert emails" : "Emails to enquiries@gamsa.au", alerts ? [
+        "These came to updates@gamsa.au: email alerts from the TGA, the Health Department and NHMRC.",
+        "The weekly update check already lists the ones about GAMSA topics on GitHub. Nothing here needs an answer."] : [
+        "Each email was also forwarded to your usual inbox, with any attachments.",
+        "Press Open to read one. Reply from your usual email, then press Mark done."],
+        j.mail.length ? h("ul", { "class": "cards" }, j.mail.map(function (m) {
+          return h("li", null, h("p", { "class": "meta" }, "No. " + m.id + " · " + day(m.received) + " · " + (m.status === "done" ? "done" : "waiting")),
+            h("p", null, h("strong", null, m.from_name || m.from_addr), " · " + cut(m.subject || "(no subject)", 120)),
+            btn("Open email " + m.id, function () { say(""); mailItem(m); }));
+        })) : h("p", null, "No emails yet."));
+    }).catch(fail);
+  }
+  function mailOpen(id) {
+    id = Number(id);
+    return api("GET", "list=mail").then(function (j) {
+      var m = j.mail.filter(function (x) { return x.id === id; })[0];
+      if (m) return mailItem(m);
+      return mailList("enquiry").then(function () { say("Email " + id + " is no longer there. It may already have been deleted.", true); });
+    }).catch(fail);
+  }
+  function mailItem(m) {
+    var back = function () { say(""); mailList(m.kind); };
+    route("mail=" + m.id);
+    screen("Email " + m.id + (m.subject ? ": " + cut(m.subject, 80) : ""), m.kind === "alert" ? ["Read it. Nothing needs an answer."] : [
+      "Read it. Any attachments are in the copy forwarded to your usual inbox.",
+      "To answer, press Reply (it opens your email app), or reply from your usual inbox.",
+      "Then press Mark done. Delete removes this copy only."],
+      [facts([["From", (m.from_name ? m.from_name + " <" + m.from_addr + ">" : m.from_addr)], ["To", m.to_addr], ["Received", when(m.received)],
+         ["Attachments", m.attachments || "none"], ["Forwarded to your inbox", m.forwarded ? "yes" : "no: read it here"],
+         ["Sender checks", !m.auth ? "not recorded" : /dmarc=pass/.test(m.auth) ? "passed: it really came from that address"
+           : "did not all pass (" + m.auth + "): be careful with any links in it"], ["Done", m.done ? when(m.done) : "not yet"]]),
+       h("blockquote", { "class": "msg" }, m.body || "(no text)"),
+       row(m.kind === "alert" || !m.from_addr ? null : h("a", { "class": "button", href: mailto(m.from_addr, "Re: " + (m.subject || "your email to GAMSA"), "") }, "Reply"),
+         m.status === "done" ? null : btn("Mark done", function () {
+           api("POST", "", { action: "done", kind: "mail", id: m.id })
+             .then(function () { return mailList(m.kind).then(function () { say("Email " + m.id + " marked done."); }); }).catch(fail);
+         }, "go"),
+         btn("Delete this copy", function () {
+           if (!window.confirm("Delete this copy of email " + m.id + "? The one in your usual inbox stays.")) return;
+           api("POST", "", { action: "delete", kind: "mail", id: m.id })
+             .then(function () { return mailList(m.kind).then(function () { say("Email " + m.id + " deleted here."); }); }).catch(fail);
+         }, "danger"),
+         btn("Back to the list", back, "quiet"))]);
   }
 
   if (ACCESS || getTok()) { var s0 = START; START = null; api("GET", "list=summary").then(function () { go(s0); }).catch(function (e) { START = s0; fail(e); }); }
