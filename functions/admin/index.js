@@ -1,6 +1,9 @@
-// /admin (v19) — Ted's admin page: paste the admin key (ADMIN_TOKEN) once, then read feedback, check and approve
-// pharmacists, send report keys, and remove sightings. The key is kept in this browser tab only (sessionStorage),
-// never in the address bar; every action is a POST to /api/admin with the key in a header.
+// /admin (v19) — Ted's admin page: read feedback, check and approve pharmacists, send report keys, and remove sightings.
+// Dec 2026: the admin area is behind Cloudflare's email login (functions/admin/_middleware.js, functions/_lib/access.js),
+// so once that is set up there is no key to paste. Until then the page asks for the admin key (ADMIN_TOKEN) once,
+// keeps it in this browser tab only (sessionStorage), never in the address bar, and sends it in a header.
+// Every list and button goes through /admin/api/review (the same code as /api/admin, which stays for the robots).
+// The home screen also links to the hub (/admin/hub) and the handover guide (/admin/guide).
 //
 // Served by a Function rather than a static file so it gets its own strict headers (the site's _headers file
 // does not reach Function replies): a fresh nonce-only Content-Security-Policy, no caching, no indexing, no
@@ -8,13 +11,17 @@
 //
 // Links from the daily inbox email open it on one item: /admin?feedback=12  /admin?sighting=40  /admin?report=7
 // /admin?show=pharmacists | sightings | feedback | csp
-import { SECURITY_HEADERS } from "./_lib/util.js";
+import { SECURITY_HEADERS } from "../_lib/util.js";
 
-export async function onRequestGet() {
+const attr = (s) => String(s || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+export async function onRequestGet({ data }) {
+  const a = (data && data.admin) || { via: "key" };
   const nonce = btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(16))));
   const csp = ["default-src 'none'", "script-src 'nonce-" + nonce + "'", "style-src 'nonce-" + nonce + "'", "connect-src 'self'",
     "img-src 'self'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'", "report-uri /api/csp-report"].join("; ");
-  return new Response(PAGE.split("{{nonce}}").join(nonce), {
+  const page = PAGE.split("{{nonce}}").join(nonce).replace("{{mode}}", a.via === "access" ? "access" : "key").replace("{{who}}", attr(a.email));
+  return new Response(page, {
     headers: {
       "Content-Type": "text/html; charset=utf-8",
       "Cache-Control": "no-store, no-transform",
@@ -51,7 +58,7 @@ ul.cards p{margin:0 0 6px}
 ul.menu li{margin:0 0 10px}
 .meta{color:var(--muted);font-size:.9rem}
 button,a.button{display:inline-block;font:inherit;font-size:1rem;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--fg);cursor:pointer;text-decoration:none;margin:4px 8px 4px 0;min-height:44px}
-button.big{width:100%;text-align:left;padding:14px 16px}
+button.big,a.button.big{display:block;width:100%;text-align:left;padding:14px 16px}
 button.go,a.button.go{background:var(--go);border-color:var(--go);color:var(--goFg)}
 button.danger{background:var(--bad);border-color:var(--bad);color:var(--badFg)}
 button.quiet{background:transparent}
@@ -72,7 +79,7 @@ a{color:var(--focus)}
 </style>
 </head>
 <body>
-<main>
+<main data-mode="{{mode}}" data-who="{{who}}">
 <p id="say" role="status" aria-live="polite"></p>
 <div id="app"><h1>GAMSA admin</h1><noscript><p>This page needs JavaScript switched on.</p></noscript></div>
 </main>
@@ -80,6 +87,7 @@ a{color:var(--focus)}
 (function () {
   "use strict";
   var SK = "gamsaAdminToken", mem = "", app = document.getElementById("app"), sayEl = document.getElementById("say");
+  var MAIN = document.querySelector("main"), ACCESS = MAIN.getAttribute("data-mode") === "access", WHO = MAIN.getAttribute("data-who") || "";
   var REG = "https://www.ahpra.gov.au/Registration/Registers-of-Practitioners.aspx";
   var PR = { in_stock: "In stock", low: "Low stock", order: "Can order", none: "None" };
   var SI = { in_stock: "In stock", limited_qty: "Low stock", out_of_stock: "None available" };
@@ -126,10 +134,12 @@ a{color:var(--focus)}
   }
 
   function api(method, query, body) {
-    var o = { method: method, headers: { "Authorization": "Bearer " + getTok() }, cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer" };
+    var o = { method: method, headers: {}, cache: "no-store", credentials: "same-origin", referrerPolicy: "no-referrer" };
+    if (!ACCESS && getTok()) o.headers["Authorization"] = "Bearer " + getTok();
     if (body) { o.headers["Content-Type"] = "application/json"; o.body = JSON.stringify(body); }
-    return fetch("/api/admin" + (query ? "?" + query : ""), o).then(function (r) {
+    return fetch("/admin/api/review" + (query ? "?" + query : ""), o).catch(function () { throw new Error(ACCESS ? "signin" : "network"); }).then(function (r) {
       return r.json().catch(function () { return null; }).then(function (j) {
+        if (r.status === 401 && j && j.error === "signin") throw new Error("signin");
         if (r.status === 401) { setTok(""); throw new Error("auth"); }
         if (r.status === 429) throw new Error("busy");
         if (!r.ok || !j || !j.ok) throw new Error((j && j.error) || ("code " + r.status));
@@ -139,6 +149,7 @@ a{color:var(--focus)}
   }
   function fail(e) {
     var m = String((e && e.message) || e);
+    if (m === "signin") return say("Your sign-in has run out. Reload the page to sign in again with your email.", true);
     if (m === "auth") return keyScreen("That admin key was not accepted. Paste it again.");
     if (m === "busy") return say("Too many wrong keys from this connection. Wait 15 minutes, then try again.", true);
     if (m === "not-found") return say("That item is no longer there. It may already have been dealt with.", true);
@@ -198,7 +209,12 @@ a{color:var(--focus)}
         ["Blocked-content reports in the last 14 days: " + c.csp, cspList]];
       screen("GAMSA admin", ["Pick what you want to look at.", "Each one opens with its own steps."], [
         h("ul", { "class": "menu" }, items.map(function (x) { return h("li", null, h("button", { type: "button", "class": "big", on: { click: function () { say(""); x[1](); } } }, x[0])); })),
-        h("p", null, btn("Forget the admin key on this tab", function () { setTok(""); keyScreen(""); say("The admin key has been forgotten on this tab."); }, "quiet"))], true);
+        h("h2", null, "More"),
+        h("ul", { "class": "menu" }, [
+          h("li", null, h("a", { "class": "button big", href: "/admin/hub" }, "The GAMSA hub: tasks, checks and how the site is doing")),
+          h("li", null, h("a", { "class": "button big", href: "/admin/guide" }, "The handover guide: how to run GAMSA by hand"))]),
+        ACCESS ? h("p", { "class": "meta" }, "Signed in as " + WHO + ". ", h("a", { href: "/cdn-cgi/access/logout" }, "Sign out"))
+          : h("p", null, btn("Forget the admin key on this tab", function () { setTok(""); keyScreen(""); say("The admin key has been forgotten on this tab."); }, "quiet"))], true);
     }).catch(fail);
   }
 
@@ -402,7 +418,7 @@ a{color:var(--focus)}
     }).catch(fail);
   }
 
-  if (getTok()) { var s0 = START; START = null; api("GET", "list=summary").then(function () { go(s0); }).catch(function (e) { START = s0; fail(e); }); }
+  if (ACCESS || getTok()) { var s0 = START; START = null; api("GET", "list=summary").then(function () { go(s0); }).catch(function (e) { START = s0; fail(e); }); }
   else keyScreen("");
 })();
 </script>

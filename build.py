@@ -1101,6 +1101,37 @@ if (D/"_redirects").exists():
     _frf = R/"functions/_lib/file_redirects.js"
     if not _frf.exists() or _frf.read_text() != _frs: _frf.write_text(_frs)
 
+# Dec 2026: the handover guide (docs/handover-guide.md) is shown behind the admin area's email login at /admin/guide
+# (functions/admin/guide.js). Its text is copied into a small module that page reads, so editing the .md file on
+# GitHub updates the page with the next build.
+# The module is always written (the admin pages fail to load without it), even if the .md file has gone missing.
+_gm = R/"docs/handover-guide.md"
+_gmt = _gm.read_text(encoding="utf-8") if _gm.exists() else "# GAMSA handover guide\n\nThe file docs/handover-guide.md is missing from the repository.\n"
+# The guide's pictures (docs/handover-pictures/*.svg) go into the same module, to be drawn inside the page so they
+# use the site's fonts. Each picture's ids get its own prefix (several pictures share one page), and a picture with
+# anything that could run or fetch something (a script, an event attribute, an outside link or image) is left out.
+def _guide_pic(name, svg):
+    if re.search(r"<script|<foreignObject|<iframe|<image\b|<use\b|\son[a-z]+\s*=|javascript:|xlink:href|href\s*=\s*\"(?!#)|url\(\s*['\"]?(?!#)|@import", svg, re.I):
+        print("guide picture left out (unsafe content):", name); return None
+    svg = re.sub(r"^\s*<\?xml[^>]*\?>\s*", "", svg)
+    svg = re.sub(r"<metadata\b.*?</metadata>\s*", "", svg, flags=re.S)   # content-credential data: not drawn
+    p = "p" + re.sub(r"[^a-z0-9]", "", name.lower()) + "-"
+    svg = re.sub(r'\bid="([^"]+)"', lambda m: f'id="{p}{m.group(1)}"', svg)
+    svg = re.sub(r"url\(#([^)\s]+)\)", lambda m: f"url(#{p}{m.group(1)})", svg)
+    svg = re.sub(r'href="#([^"]+)"', lambda m: f'href="#{p}{m.group(1)}"', svg)
+    svg = re.sub(r'aria-(labelledby|describedby)="([^"]+)"', lambda m: f'aria-{m.group(1)}="' + " ".join(p + t for t in m.group(2).split()) + '"', svg)
+    svg = re.sub(r"<svg\b([^>]*)>", lambda m: "<svg" + re.sub(r'\s(width|height|xmlns:[a-z0-9]+)="[^"]*"', "", m.group(1)) + ' focusable="false">', svg, count=1)
+    return svg.strip()
+_gp = {}
+for _f in sorted((R/"docs/handover-pictures").glob("*.svg")) if (R/"docs/handover-pictures").is_dir() else []:
+    _x = _guide_pic(_f.name, _f.read_text(encoding="utf-8"))
+    if _x: _gp[_f.name] = _x
+_gms = ("// Written by build.py from docs/handover-guide.md and docs/handover-pictures/ (Dec 2026). Do not edit by hand.\n"
+        "export const GUIDE_MD = " + json.dumps(_gmt, ensure_ascii=False) + ";\n"
+        "export const GUIDE_PICS = " + json.dumps(_gp, ensure_ascii=False) + ";\n")
+_gmf = R/"functions/_lib/guide_md.js"
+if not _gmf.exists() or _gmf.read_text(encoding="utf-8") != _gms: _gmf.write_text(_gms, encoding="utf-8")
+
 # v19 security (24 Oct 2026). Browsers report anything this policy blocks to /api/csp-report (functions/api/csp-report.js);
 # Ted reads the totals on /admin -> "Blocked-content reports". 'unsafe-inline' stays in style-src because the pages and
 # their script use many style="" attributes. The Report-Only trial checks whether the <style> blocks could be locked to
