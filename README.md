@@ -36,7 +36,6 @@ clinic audit tool, competency checklist, treatment room card, PBS authority word
   They use the **D1 database** `gamsa` (binding `DB`) and two Cloudflare secrets, `TURNSTILE_SECRET` and `ADMIN_TOKEN`.
   `ADMIN_TOKEN` is also a GitHub Actions secret (the daily inbox step); the two copies must match.
 - **Web Analytics** (Cloudflare, cookieless) and **Turnstile** (spam check on the forms) are the only outside services.
-- `config.js` is a leftover from an old plan for a separate Worker. No page loads it; it can be deleted.
 
 ## Workflows (.github/workflows)
 
