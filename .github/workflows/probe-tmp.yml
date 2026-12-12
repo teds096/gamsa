@@ -9,24 +9,18 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - name: Internet Archive copies of the blocked pages
+      - name: Where the TGA pages moved, and timing of save + read
         run: |
-          for u in \
-            https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people \
-            https://www.nhmrc.gov.au/health-advice/guidelines-care-trans-and-gender-diverse-people/advice-puberty-suppressants \
-            https://www.tga.gov.au/news/safety-alerts https://www.tga.gov.au/news/news https://www.health.gov.au/news \
-            https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/article/news.xml; do
-            j=$(curl -s -m 30 "https://archive.org/wayback/available?url=$u")
-            ts=$(echo "$j" | python3 -c 'import sys,json; d=json.load(sys.stdin); c=d.get("archived_snapshots",{}).get("closest",{}); print(c.get("timestamp","-"), c.get("status","-"))' 2>/dev/null)
-            echo "AVAIL $ts $u"
-            r=$(curl -s -m 40 -L -o /tmp/w -w '%{http_code} %{size_download}' "https://web.archive.org/web/2id_/$u")
-            echo "COPY $r $(grep -o '<title>[^<]*' /tmp/w | head -1 | cut -c1-80) $u"
+          for u in https://www.tga.gov.au/news/safety-alerts https://www.tga.gov.au/news/news; do
+            echo "== $u"; curl -s -m 40 -D - -o /dev/null "https://web.archive.org/web/20261212074125id_/$u" | grep -i '^location\|^HTTP'
+            curl -s -m 40 "https://web.archive.org/cdx/search/cdx?url=$u&limit=-2&output=json"; echo
           done
-      - name: Ask the Internet Archive to save one page now (anonymous)
-        run: |
-          u=https://www.tga.gov.au/news/safety-alerts
-          curl -s -m 90 -o /tmp/s -D /tmp/sh -w '%{http_code}\n' "https://web.archive.org/save/$u"
-          grep -i '^location\|^content-location\|^x-archive' /tmp/sh | head; grep -o '<title>[^<]*' /tmp/s | head -2; head -c 300 /tmp/s
-          sleep 20
-          curl -s -m 30 "https://archive.org/wayback/available?url=$u"; echo
-          echo "CDX latest:"; curl -s -m 30 "https://web.archive.org/cdx/search/cdx?url=$u&limit=-3&output=json"
+          for u in https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/alert/medicine-shortage-alerts.xml https://www.tga.gov.au/feeds/article/news.xml https://www.health.gov.au/news; do
+            t=$(date +%s); code=$(curl -s -m 120 -o /dev/null -w '%{http_code}' "https://web.archive.org/save/$u"); echo "SAVE $code $(( $(date +%s)-t ))s $u"
+          done
+          sleep 30
+          for u in https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/alert/medicine-shortage-alerts.xml https://www.tga.gov.au/feeds/article/news.xml https://www.health.gov.au/news; do
+            echo "CDX $u"; curl -s -m 40 "https://web.archive.org/cdx/search/cdx?url=$u&limit=-2&output=json" | tail -2
+            r=$(curl -s -m 60 -L -o /tmp/w -w '%{http_code} %{size_download} %{url_effective}' "https://web.archive.org/web/2id_/$u"); echo "READ $r"
+            grep -o '<item>' /tmp/w | wc -l; grep -o '<title>[^<]*' /tmp/w | head -4
+          done
