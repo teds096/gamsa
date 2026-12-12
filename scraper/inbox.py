@@ -9,8 +9,8 @@ token it does nothing.
 
 Privacy: the repository is public, so the issue body, the title, the log and the committed state file hold
 counts and row ids only: never a message, email, name, AHPRA number, pharmacy, suburb or note. The links in the
-issue open the admin page (https://gamsa.au/admin?feedback=ID …) with ids only; Ted pastes his admin key there once
-per browser tab and acts on each item with a button. Pending pharmacists have no id, so the state file keeps a
+issue open the admin page (https://gamsa.au/admin?feedback=ID …) with ids only; Ted signs in there with his email
+address (Cloudflare Access, Dec 2026; before that, the admin key once per tab) and acts on each item with a button. Pending pharmacists have no id, so the state file keeps a
 keyed hash of the AHPRA number (HMAC with ADMIN_TOKEN), which cannot be turned back into the number.
 
 B-08 (v19.4): with TIDY=run (the monthly run on the 1st) it also calls the 12-month clean-up (/api/admin action
@@ -72,8 +72,8 @@ def link(**q):
 def body(new_fb, new_pd, new_si=(), new_hd=()):
     """Issue body for the public repository: counts and row ids only, plus admin-page links with ids only.
     Never a message, email, name, AHPRA number, pharmacy, suburb or note (see the module docstring)."""
-    out = ["Counts only: the details stay in the site's database. Each link opens the admin page; paste your admin key "
-           "(ADMIN_TOKEN) there once, then follow the steps on screen.\n"]
+    out = ["Counts only: the details stay in the site's database. Each link opens the admin page; sign in with your "
+           "email address (or paste the admin key if the page asks for it), then follow the steps on screen.\n"]
     if new_fb:
         out.append(f"- **New feedback: {len(new_fb)}** (ids {ids(new_fb)}). Read or delete: {link(feedback=ids(new_fb).replace(', ', ','))}")
     if new_pd:

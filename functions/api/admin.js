@@ -2,6 +2,9 @@
 // The token goes in the header "Authorization: Bearer <token>" and is compared in constant time.
 // It is never accepted in a link (?token=), so it cannot leak through browser history, logs or a forwarded email.
 //
+// Dec 2026: the admin page itself now calls /admin/api/review (behind the email login, functions/admin/api/review.js),
+// which shares reviewGet/reviewPost below. This address stays for the robots (scraper/inbox.py) with ADMIN_TOKEN.
+//
 // GET  /api/admin?list=summary | feedback[&new=1] | pharmacists | sightings | csp | mail[&kind=enquiry|alert][&new=1]
 // POST /api/admin  JSON {action, ...}
 //   ack      {ids:[1,2]}                         feedback: mark as reported by the daily inbox step
@@ -40,6 +43,11 @@ async function gate(request, env) {
 export async function onRequestGet({ request, env }) {
   const stop = await gate(request, env);
   if (stop) return stop;
+  return reviewGet(request, env);
+}
+
+// Shared with /admin/api/review (the same lists behind the email login; functions/admin/api/review.js).
+export async function reviewGet(request, env) {
   const q = new URL(request.url).searchParams, list = q.get("list") || "summary", DB = env.DB;
 
   if (list === "feedback") {
@@ -115,6 +123,11 @@ export async function onRequestPost({ request, env }) {
   if (stop) return stop;
   const { b, res } = await readJson(request, 8192);
   if (res) return res;
+  return reviewPost(env, b);
+}
+
+// Shared with /admin/api/review, which passes only the buttons on the admin page (not ack or tidy).
+export async function reviewPost(env, b) {
   const DB = env.DB, action = String(b.action || ""), now = new Date().toISOString();
 
   if (action === "ack") {
