@@ -151,9 +151,14 @@ jobs:
             const {data: open} = await github.rest.issues.listForRepo({
               owner: context.repo.owner, repo: context.repo.repo, state: "open", labels: "scraper"});
             if (open.length) return;
+            // Dec 2026: the supply step writes why it failed (TGA down, or its page layout changed) to /tmp/refresh-why.txt
+            let why = "";
+            try { why = require("fs").readFileSync("/tmp/refresh-why.txt", "utf8").trim(); } catch (e) { /* no note */ }
             await github.rest.issues.create({owner: context.repo.owner, repo: context.repo.repo,
               title: "Data refresh failed - site figures are going stale", labels: ["scraper"],
-              body: "A scheduled refresh failed, so the site is serving its last good data. Usual cause: the TGA or PBS changed their page layout. The site degrades rather than breaking - nothing is overwritten with bad data."});
+              body: "A scheduled refresh failed, so the site is serving its last good data. " +
+                (why ? "Medicine supply: " + why : "Usual causes: the TGA or PBS site is down, or changed its page layout.") +
+                " The site degrades rather than breaking - nothing is overwritten with bad data. This issue closes itself after the next good refresh."});
 
       - name: Close the refresh issue once data refreshes again
         if: success() && steps.supply.outcome == 'success' && steps.check.outcome == 'success'

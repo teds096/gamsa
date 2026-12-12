@@ -251,27 +251,40 @@ def drop_removed(rows, manual):
 
 def main():
     scraped = []
-    timeouts = 0   # issue #44 (10 Dec 2026): every TGA page timed out; stop after 3 in a row (pages not tried keep their last data)
+    # issue #44 (10 Dec 2026): every TGA page timed out; from 11 Dec apps.tga.gov.au refused all connections, from
+    # GitHub and from Ted's own Mac alike (a TGA outage, not a block). Stop after 3 unreachable pages in a row
+    # (pages not tried keep their last data), and say plainly when the TGA could not be reached at all.
+    timeouts = 0
+    unreachable = tried = 0
     for ingredient, category in INGREDIENTS.items():
         if timeouts >= MAX_TIMEOUTS_IN_A_ROW:
-            print(f"  ! stopped after {timeouts} TGA timeouts in a row; the rest keep their last good data", file=sys.stderr)
+            print(f"  ! stopped after {timeouts} unreachable TGA pages in a row; the rest keep their last good data", file=sys.stderr)
             break
+        tried += 1
         try:
             scraped.extend(scrape(ingredient, category))
             timeouts = 0
-        except requests.exceptions.Timeout as exc:
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as exc:
             timeouts += 1
-            print(f"  ! {ingredient}: timed out ({exc})", file=sys.stderr)
+            unreachable += 1
+            print(f"  ! {ingredient}: could not reach the TGA ({exc})", file=sys.stderr)
         except Exception as exc:  # noqa: BLE001 - report and keep going
             timeouts = 0
             print(f"  ! {ingredient}: {exc}", file=sys.stderr)
 
     if len(scraped) < MIN_EXPECTED_ROWS:
-        print(
-            f"FAIL: only {len(scraped)} rows parsed (expected at least {MIN_EXPECTED_ROWS}). "
-            "The TGA page structure has probably changed — the parser needs updating.",
-            file=sys.stderr,
-        )
+        if tried and unreachable == tried:
+            why = ("The TGA shortage database (apps.tga.gov.au) could not be reached, so it is probably down "
+                   "(check by opening https://apps.tga.gov.au/Prod/msi/search in a browser). Nothing needs fixing here: "
+                   "the site keeps its last good data, the next daily run tries again, and this issue closes itself once it works.")
+        else:
+            why = ("The TGA answered but too few rows could be read, so its page layout has probably changed "
+                   "and the parser (scraper/refresh.py) needs updating.")
+        print(f"FAIL: only {len(scraped)} rows parsed (expected at least {MIN_EXPECTED_ROWS}). {why}", file=sys.stderr)
+        try:
+            pathlib.Path("/tmp/refresh-why.txt").write_text(why + "\n")   # read by the workflow's "Open an issue" step
+        except OSError:
+            pass
         return 1
 
     # Start from what the site already shows, so curated entries survive a refresh,
