@@ -60,14 +60,14 @@ There are 20 recurring jobs. Most start with an email from GitHub, so the main h
 - When BlaQ replies: the Aboriginal and Torres Strait Islander page is built but held. It goes live only after Ted approves.
 - 1 Jul 2027: job 17. About 25 Sep 2027: job 18.
 
-### Coming soon: more jobs that do themselves
+### New on 12 Dec 2026: more jobs that do themselves
 
-These are built ([PR 46](https://github.com/teds096/gamsa/pull/46)) but not live yet. Each applies **once PR 46 is merged and the Worker is set up**. Until then, the steps elsewhere in this guide stand.
+These came in with [PR 46](https://github.com/teds096/gamsa/pull/46) on 12 Dec 2026 and are live, except the on-time checks, which are marked.
 
-- **On-time checks.** A Cloudflare Worker called "gamsa-helper" starts the scheduled GitHub checks on time, every 15 minutes. GitHub's own timers stay as a back-up, and a late copy stops itself. If the Worker stops, an "ontime" issue opens. Its GitHub token lasts 366 days. Instructions are in workers/helper/README.md in the repo.
-- **GAMSA email.** Mail to updates@gamsa.au and enquiries@gamsa.au goes to the Worker. It forwards each email to Ted's inbox first, then files a copy in a new Emails screen at gamsa.au/admin, with a Mark done button. Feedback gets Mark done too.
+- **On-time checks (not working yet: the Worker still needs its GitHub key).** A Cloudflare Worker called "gamsa-helper" will start the scheduled GitHub checks on time, every 15 minutes. GitHub's own timers stay as a back-up, and a late copy stops itself. If the Worker stops, an "ontime" issue opens. Its GitHub key lasts 366 days. Instructions are in workers/helper/README.md in the repo.
+- **GAMSA email.** Mail to updates@gamsa.au goes to the Worker, which forwards it to the GAMSA Gmail and files a copy in the Emails screen at gamsa.au/admin, with a Mark done button. Use updates@gamsa.au for news alert sign-ups (job 12). Mail to enquiries@gamsa.au still goes straight to the GAMSA Gmail for now. Feedback gets Mark done too.
 - **Issues that close themselves.** The inbox, monthly check, "watchfail", "renewal" and "ontime" issues close after the next clean run.
-- **Renewal reminders.** A weekly job opens a "renewal" issue a month before gamsa.au, the Cloudflare backup token or the Worker's GitHub token runs out, and 14 days before a website certificate ends. The gamsa.au date is kept by hand in tools/renewals.json: update it after each renewal (job 18).
+- **Renewal reminders.** A weekly job opens a "renewal" issue a month before gamsa.au, the Cloudflare backup token or the Worker's GitHub key runs out, and 14 days before a website certificate ends. The gamsa.au date is kept by hand in tools/renewals.json: update it after each renewal (job 18).
 - **Previews.** Push a change to a branch whose name starts with preview- and a "Preview ready" issue gives private test links. It closes when the change reaches main.
 
 ## How GAMSA spots clinical updates
@@ -77,14 +77,12 @@ Robots on GitHub check for news that could make a page out of date. They never c
 | When | What the robot checks | What you get |
 | --- | --- | --- |
 | Every day | TGA medicine shortage data for the Supply page, and that this data still matches the medicine pages | A "scraper" issue, only if it fails |
-| Every Sunday (the email comes Monday morning) | 10 guideline, regulator and news pages, looking for new items that mention a GAMSA medicine or gender care: NHMRC guidelines and puberty suppressant advice, AusPATH standards of care, TGA safety alerts, TGA news, PBS news, Health Department news, Queensland Government statements, the RCH gender service, and UK HRA news (PATHWAYS trial) | A "watch" issue, "Clinical and policy updates to read", listing each new item with its link |
+| Every Sunday (the email comes Monday morning) | Guideline, regulator and news sources, looking for new items that mention a GAMSA medicine or gender care: NHMRC guidelines and puberty suppressant advice, AusPATH standards of care, TGA safety alerts, TGA news, PBS news, Health Department news, Queensland Government statements, the RCH gender service, UK HRA news (PATHWAYS trial), TGA's RSS feeds, and government alert emails sent to updates@gamsa.au | A "watch" issue, "Clinical and policy updates to read", listing each new item with its link |
 | 1st of each month | PBS prices and Safety Net figures (the site updates these by itself), brand premiums and listings, revised product information and consumer leaflets, and broken outside links | "pbs", "pi" and "links" issues, when something changed |
 | 2nd of each month | The whole live site, and whether the daily robots are running | A "monthly" issue with a report |
 | Every Monday | Nothing new: it rolls up the week | The Monday digest email, listing every open issue and failed check |
 
-**Some sites block the robot.** NHMRC, TGA and the Health Department refuse GitHub's robot. On its last run (7 Dec 2026) it could read only 5 of the 10 pages: AusPATH, PBS news, RCH, Queensland and UK HRA. Today Claude checks the other five from Ted's Mac. Without Claude, get their news by email instead (job 12).
-
-**The fix, once PR 46 is merged and the Worker is set up:** NHMRC, TGA and the Health Department turn away Cloudflare's servers too, so the weekly check will read them through a fresh Internet Archive copy, and TGA through its RSS feeds. In a test on 12 Dec 2026 it read all 11 sources, 6 of them through the archive. If a source can't be read, a "watchfail" issue opens. It will also read government alert emails sent to updates@gamsa.au, but only from government senders that pass the sender check. Until then, the note above stands.
+**Sites that block robots.** NHMRC, TGA and the Health Department turn away GitHub's and Cloudflare's servers. Since 12 Dec 2026 the weekly check reads them through a fresh Internet Archive copy, and TGA through its RSS feeds. In a test that day it read all 11 sources, 6 of them through the archive. If a source can't be read, a "watchfail" issue opens. It also reads government alert emails sent to updates@gamsa.au, but only from government senders that pass the sender check.
 
 **Who reads the flags after handover:** someone with clinical knowledge, ideally a registered pharmacist, because a flag can mean a change to a dose, a warning or who can get a medicine.
 
@@ -103,7 +101,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 1. GitHub emails you each new issue. The label in the title says what it is: `scraper`, `down`, `live`, `browsers`, `inbox`, `pbs`, `links`, `pi`, `backup`, `monthly`, `digest`.
 2. Each Monday, open the "Weekly digest" issue. It lists failed checks and open issues for the week. "All quiet" means nothing to do.
 3. For each open issue, follow the matching job below.
-4. Most issues close themselves once the check passes again. Close the others by hand (Close issue button) once dealt with.
+4. Most issues close themselves once the check passes again. Close the others by hand (Close issue button) once dealt with. New since 12 Dec 2026: "watchfail" (a news source could not be read; it usually clears itself the next week), "renewal" (something runs out within a month: renew it, then update tools/renewals.json) and "Preview ready" (test links for a preview branch: just read it).
 
 ### Job 3: form entries (10 minutes each time)
 
@@ -153,9 +151,9 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 ### Job 12: clinical and policy news (15 minutes a week)
 
-Each week, read the "watch" issue and follow the four steps under "Who reads the flags after handover" in the section How GAMSA spots clinical updates, above. Because NHMRC, TGA and the Health Department block the robot, also get their news by email:
+Each week, read the "watch" issue and follow the four steps under "Who reads the flags after handover" in the section How GAMSA spots clinical updates, above. Email alerts are a second net. Sign up with updates@gamsa.au, so the robot reads them too:
 
-- Sign up for email alerts, sent to the GAMSA mailbox: TGA (tga.gov.au/subscribe-updates), NHMRC's Tracker newsletter (nhmrc.gov.au/signup), the PBS email list (pbs.gov.au/pbs/subscribe) and the Health Department's Health Update (health.gov.au, Subscribe to Health Update). All four offered email sign-up when checked on 12 Dec 2026.
+- Sign up for email alerts, using the address updates@gamsa.au: TGA (tga.gov.au/subscribe-updates), NHMRC's Tracker newsletter (nhmrc.gov.au/signup), the PBS email list (pbs.gov.au/pbs/subscribe) and the Health Department's Health Update (health.gov.au, Subscribe to Health Update). All four offered email sign-up when checked on 12 Dec 2026.
 - Every few months, read the AusPATH standards of care page in full. The robot watches it too, but a new version needs a person to read it.
 - When an alert touches a GAMSA medicine, read it and decide whether a page needs changing (job 13).
 
