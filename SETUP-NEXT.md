@@ -67,7 +67,7 @@ On the first of each month the workflow also runs `scraper/premiums.py`. It rewr
 
 ## Patient sightings (added v12)
 The "Seen it in stock, or missed out?" form on the Supply page now posts to `/api/reports`, using the same database, Turnstile key and secret as the other forms. Run the `sightings` table statement from `functions/schema.sql` in the D1 console. Nothing identifying is stored (medicine, pharmacy name, suburb, what happened, optional note; notes containing an email, link or long number are rejected). Reports show for 14 days on the Supply page, each medicine page and the Patient sightings page. From v19 each sighting is labelled Unverified, and you remove one on `https://gamsa.au/admin` → Patient sightings → Open → Delete.
-To hold new sightings for your OK instead of showing them at once, set `HOLD_FOR_REVIEW = true` in `functions/api/reports.js` (one line). The old `config.js` / separate Worker idea is gone.
+To hold new sightings for your OK instead of showing them at once, set `HOLD_FOR_REVIEW = true` in `functions/api/reports.js` (one line). The old separate Worker idea is gone.
 
 ## Price reports (added v12, removed from the site in v15)
 The reader price-report form and lists were taken off the costs page in v15. The unused `/api/prices` endpoint was removed in v18.2 (delete `functions/api/prices.js` on GitHub when uploading v18.2). The D1 `prices` table was removed from the database on 18 Oct 2026 (Ted approved 17 Oct). Its definition is still in `functions/schema.sql` until the next security release takes it out.
