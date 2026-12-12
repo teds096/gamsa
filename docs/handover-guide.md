@@ -97,7 +97,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 ### Jobs 1 and 2: alert emails and the Monday digest (10 minutes a week)
 
-![What to do when GitHub emails you. Each label in the email title has a card showing how urgent it is (do it now, this week, this month, or just read it) and which job in this guide covers it: down, live, inbox, scraper, browsers, backup, pbs, links, pi, monthly, digest and Dependabot.](handover-pictures/3-when-github-emails.svg)
+![What to do when GitHub emails you. Each label in the email title has a card showing how urgent it is (do it now, this week, this month, or just read it) and which job in this guide covers it: down, live, inbox, scraper, browsers, backup, renewal, pbs, links, pi, monthly, watchfail, ontime, digest, Dependabot and Preview ready.](handover-pictures/3-when-github-emails.svg)
 1. GitHub emails you each new issue. The label in the title says what it is: `scraper`, `down`, `live`, `browsers`, `inbox`, `pbs`, `links`, `pi`, `backup`, `monthly`, `digest`.
 2. Each Monday, open the "Weekly digest" issue. It lists failed checks and open issues for the week. "All quiet" means nothing to do.
 3. For each open issue, follow the matching job below.
