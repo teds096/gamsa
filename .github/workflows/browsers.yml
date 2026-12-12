@@ -3,6 +3,8 @@ name: Safari and Firefox check
 # Renders key pages in WebKit (the engine behind Safari on iPhone, iPad and Mac) and Firefox,
 # at phone and desktop width, after every release (a push that changes the site) and monthly.
 # Opens a "browsers" issue if anything breaks; closes it when a later run passes.
+# Dec 2026: Cloudflare's gamsa-helper Worker starts the monthly run on time ("On time: ..." runs); the late GitHub
+# back-up stops at the gate. Runs after a push always go ahead.
 on:
   push:
     branches: [main]
@@ -10,12 +12,27 @@ on:
   schedule:
     - cron: '45 19 3 * *'
   workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: Safari and Firefox check' || '' }}"
 
 permissions:
   issues: write
 
 jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      window_hours: 240
+
   engines:
+    needs: gate
+    if: needs.gate.outputs.skip != 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:

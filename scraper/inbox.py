@@ -15,6 +15,10 @@ keyed hash of the AHPRA number (HMAC with ADMIN_TOKEN), which cannot be turned b
 
 B-08 (v19.4): with TIDY=run (the monthly run on the 1st) it also calls the 12-month clean-up (/api/admin action
 "tidy"): a dry-run count first, then the clean-up; TIDY=dry (manual runs) only counts. Counts only in the log.
+
+Dec 2026: also reports new emails to enquiries@gamsa.au (filed in the admin inbox by the gamsa-helper Worker), and
+prints INBOX_CLEAR when nothing is waiting any more (no pharmacist to approve, nothing held, no feedback or email
+still open), so the workflow closes the inbox issue by itself.
 """
 import hashlib, hmac, json, os, pathlib, re, sys
 import requests
@@ -97,7 +101,8 @@ def tidy(auth, mode):
     if mode not in ("dry", "run"):
         return
     names = (("feedback", "feedback"), ("sightings", "sightings"), ("reports", "stock reports"), ("csp", "CSP reports"),
-             ("pharmacists", "inactive pharmacist registrations"), ("blockedTrimmed", "blocked registrations trimmed to the number"))
+             ("pharmacists", "inactive pharmacist registrations"), ("blockedTrimmed", "blocked registrations trimmed to the number"),
+             ("mail", "emails"))
     lines = []
     for dry in ((True, False) if mode == "run" else (True,)):
         try:
@@ -148,23 +153,67 @@ def inbox(token, auth):
     except Exception as exc:
         print(f"inbox: could not read admin endpoints ({safe(exc)})", file=sys.stderr); return 0
     fb, pd, si = out["feedback"], out["pending"], out["sightings"]
+    new_ml = new_mail(auth)
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
     new_fb, new_pd, new_state = diff(fb, pd, state, token)
     new_si, new_state["lastSightingId"] = new_sightings(si, state)
     new_hd, new_state["lastHeldId"] = new_held(out.get("held", []), state)
     STATE.write_text(json.dumps(new_state, indent=1) + "\n")
-    if not new_fb and not new_pd and not new_si and not new_hd:
-        print("inbox: nothing new (token accepted by the admin endpoint for all three lists)"); return 0
-    pathlib.Path("/tmp/inbox.md").write_text(body(new_fb, new_pd, new_si, new_hd))
+    if not new_fb and not new_pd and not new_si and not new_hd and not new_ml:
+        print("inbox: nothing new (token accepted by the admin endpoint for all three lists)")
+        clear(auth)   # only on a day with nothing new: anything new keeps the issue open at least until tomorrow
+        return 0
+    text = body(new_fb, new_pd, new_si, new_hd)
+    if new_ml:
+        text += (f"- **New emails to enquiries@gamsa.au: {len(new_ml)}** (ids {ids(new_ml)}). They are in your email inbox too. "
+                 f"Read, then mark done or delete: {link(show='mail')}\n")
+    pathlib.Path("/tmp/inbox.md").write_text(text)
     spam = len(new_si) >= 10 or len(new_pd) >= 5 or len(new_fb) >= 15   # far above normal daily volume: possible spam or a bot
     pathlib.Path("/tmp/inbox-title.txt").write_text(("UNUSUAL VOLUME — check for spam: " if spam else "") +
         " / ".join(x for x in [f"New feedback ({len(new_fb)})" if new_fb else "", f"pending pharmacist ({len(new_pd)})" if new_pd else "",
                             f"held pharmacist reports ({len(new_hd)})" if new_hd else "",
-                            f"New sightings ({len(new_si)})" if new_si else ""] if x))
+                            f"New sightings ({len(new_si)})" if new_si else "", f"New emails ({len(new_ml)})" if new_ml else ""] if x))
     if new_fb:   # mark as reported so tomorrow's run (or a restored state file) never repeats them
         try: requests.post(f"{SITE}/api/admin", json={"action": "ack", "ids": [int(f["id"]) for f in new_fb]}, headers=auth, timeout=30)
         except Exception as exc: print(f"inbox: could not ack ({safe(exc)})", file=sys.stderr)
+    if new_ml:   # the same for emails
+        try: requests.post(f"{SITE}/api/admin", json={"action": "mailack", "ids": [int(m["id"]) for m in new_ml]}, headers=auth, timeout=30)
+        except Exception as exc: print(f"inbox: could not ack emails ({safe(exc)})", file=sys.stderr)
     print("INBOX_NEW"); return 0
+
+
+def new_mail(auth):
+    """Emails to enquiries@ not yet reported (Dec 2026). Empty until the site has the mail list (then the Worker fills it)."""
+    try:
+        r = requests.get(f"{SITE}/api/admin", params={"list": "mail", "kind": "enquiry", "new": "1"}, headers=auth, timeout=30)
+        if r.status_code == 400: return []   # this site version has no mail list yet
+        r.raise_for_status()
+        return sorted(r.json().get("mail", []), key=lambda m: int(m["id"]))
+    except Exception as exc:
+        print(f"inbox: could not read emails ({safe(exc)})", file=sys.stderr); return []
+
+
+WAITING = (("pending", "pharmacist registrations to check"), ("held", "pharmacist reports held"),
+           ("sightingsHeld", "sightings waiting to be published"), ("feedbackOpen", "feedback messages not marked done"),
+           ("mailNew", "emails not marked done"))
+
+
+def clear(auth):
+    """Print INBOX_CLEAR when nothing in the admin inbox is waiting for Ted, so the open inbox issue can close itself.
+    Numbers only. A site without the Dec 2026 counts (feedbackOpen, mailNew) never reports clear."""
+    try:
+        r = requests.get(f"{SITE}/api/admin", params={"list": "summary"}, headers=auth, timeout=30)
+        r.raise_for_status()
+        c = r.json().get("counts", {})
+    except Exception as exc:
+        print(f"inbox: could not read the summary ({safe(exc)})", file=sys.stderr); return
+    if any(k not in c for k, _ in WAITING):
+        return
+    left = [f"{int(c[k])} {label}" for k, label in WAITING if int(c[k] or 0)]
+    if left:
+        print("inbox: still waiting: " + ", ".join(left))
+    else:
+        print("inbox: nothing waiting"); print("INBOX_CLEAR")
 
 
 if __name__ == "__main__":

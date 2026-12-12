@@ -1,0 +1,72 @@
+name: Renewal reminders
+
+# Dec 2026. Once a week it checks when things GAMSA depends on run out: the gamsa.au domain, the website
+# certificates, the Cloudflare tokens saved in GitHub, and the GitHub token inside Cloudflare's on-time starter
+# (tools/expiry.py has the list and where each date comes from). If anything runs out within a month (14 days for
+# the certificates, which Cloudflare renews by itself), it opens a "renewal" issue saying what to renew and how.
+# The issue closes itself at the first weekly check after everything is renewed.
+# Cloudflare's gamsa-helper Worker starts it on time (Monday 09:15 Adelaide) and passes in its own token's
+# expiry date; GitHub's timer below is the back-up.
+on:
+  schedule:
+    - cron: '45 23 * * 0'   # Sunday 23:45 UTC = Monday 10:15 ACDT / 09:15 ACST (back-up only)
+  workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+      token_expires:
+        description: "Filled in by Cloudflare's on-time starter: when its GitHub token runs out"
+        type: string
+        default: "?"
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: renewal reminders' || '' }}"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      window_hours: 72
+
+  renewals:
+    needs: gate
+    if: needs.gate.outputs.skip != 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - name: Check the dates
+        id: c
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ANALYTICS_TOKEN: ${{ secrets.CLOUDFLARE_ANALYTICS_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          HELPER_TOKEN_EXPIRES: ${{ inputs.token_expires }}
+        run: |
+          python tools/expiry.py | tee /tmp/expiry.log
+          grep -q RENEW_DUE /tmp/expiry.log && echo "due=true" >> "$GITHUB_OUTPUT" || true
+      - name: Open, update or close the renewal issue
+        uses: actions/github-script@v9
+        env:
+          DUE: ${{ steps.c.outputs.due }}
+        with:
+          script: |
+            const o = context.repo.owner, r = context.repo.repo;
+            const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "renewal"});
+            if (process.env.DUE === "true") {
+              const body = require("fs").readFileSync("/tmp/expiry.md", "utf8");
+              if (open.length) await github.rest.issues.createComment({owner: o, repo: r, issue_number: open[0].number, body});
+              else await github.rest.issues.create({owner: o, repo: r, labels: ["renewal"], title: "Something needs renewing soon", body});
+            } else for (const i of open) {
+              await github.rest.issues.createComment({owner: o, repo: r, issue_number: i.number, body: "Everything is renewed: nothing runs out within a month. Closing."});
+              await github.rest.issues.update({owner: o, repo: r, issue_number: i.number, state: "closed"});
+            }

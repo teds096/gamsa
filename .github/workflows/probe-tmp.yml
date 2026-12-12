@@ -5,22 +5,28 @@ on:
     paths: [".github/workflows/probe-tmp.yml"]
 permissions: {contents: read}
 jobs:
-  probe:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with: {kind: daily, watchdog: true}
+  watch:
+    needs: gate
+    if: needs.gate.outputs.skip != 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - name: Where the TGA pages moved, and timing of save + read
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - name: Weekly watch, as it would run (nothing is committed)
         run: |
-          for u in https://www.tga.gov.au/news/safety-alerts https://www.tga.gov.au/news/news; do
-            echo "== $u"; curl -s -m 40 -D - -o /dev/null "https://web.archive.org/web/20261212074125id_/$u" | grep -i '^location\|^HTTP'
-            curl -s -m 40 "https://web.archive.org/cdx/search/cdx?url=$u&limit=-2&output=json"; echo
-          done
-          for u in https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/alert/medicine-shortage-alerts.xml https://www.tga.gov.au/feeds/article/news.xml https://www.health.gov.au/news; do
-            t=$(date +%s); code=$(curl -s -m 120 -o /dev/null -w '%{http_code}' "https://web.archive.org/save/$u"); echo "SAVE $code $(( $(date +%s)-t ))s $u"
-          done
-          sleep 30
-          for u in https://www.tga.gov.au/feeds/alert/safety-alerts.xml https://www.tga.gov.au/feeds/alert/medicine-shortage-alerts.xml https://www.tga.gov.au/feeds/article/news.xml https://www.health.gov.au/news; do
-            echo "CDX $u"; curl -s -m 40 "https://web.archive.org/cdx/search/cdx?url=$u&limit=-2&output=json" | tail -2
-            r=$(curl -s -m 60 -L -o /tmp/w -w '%{http_code} %{size_download} %{url_effective}' "https://web.archive.org/web/2id_/$u"); echo "READ $r"
-            grep -o '<item>' /tmp/w | wc -l; grep -o '<title>[^<]*' /tmp/w | head -4
-          done
+          python scraper/watch.py | tee /tmp/watch.log
+          echo "----- watch.md"; cat /tmp/watch.md
+          echo "----- watch-unread.md"; cat /tmp/watch-unread.md 2>/dev/null || echo none
+          echo "----- state"; python -c "import json;s=json.load(open('data/watch-state.json'));[print(v['checked'],len(v['seen']),v['name']) for v in s.values()]"
+  expiry:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - run: pip install requests && python tools/expiry.py && cat /tmp/expiry.md 2>/dev/null || true

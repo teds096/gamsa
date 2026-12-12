@@ -7,24 +7,41 @@ name: Monthly check
 #      outside services, downloads, redirects, /api/reports). tools/site_check.py is not run: it has no
 #      live part (it builds and tests the site locally with Chromium, axe and the iPhone/iPad checks).
 #   2. data/status.json: did the daily refresh finish in the last 36 hours, and did it pass?
-#   3. A list of every open alert issue (scraper, inbox, pbs, links, pi, down, live, browsers, backup).
+#   3. A list of every open alert issue (scraper, inbox, pbs, links, pi, down, live, browsers, backup; since Dec 2026
+#      also watch, watchfail, renewal, ontime).
 # The judgement parts of the monthly check (PI safety updates, Search Console figures) stay with Claude.
 #
 # GitHub cron runs in UTC. Adelaide is UTC+10:30 in daylight time (early Oct to early Apr) and UTC+9:30
 # otherwise, so there are two lines. In the odd year when daylight time starts or ends on the 1st or 2nd,
 # the run is an hour early or late.
+# Dec 2026: Cloudflare's gamsa-helper Worker starts this on time ("On time: ..." runs); the late GitHub back-up stops at the gate.
 on:
   schedule:
     - cron: '30 22 1 1-4,11,12 *'   # 2nd of Nov-Apr, 09:00 ACDT
     - cron: '30 23 1 5-10 *'        # 2nd of May-Oct, 09:00 ACST
   workflow_dispatch:
+    inputs:
+      started_by:
+        description: "Leave as it is (Cloudflare's on-time starter sets this to cloudflare)"
+        type: string
+        default: hand
+
+run-name: "${{ inputs.started_by == 'cloudflare' && 'On time: monthly check' || '' }}"
 
 permissions:
   contents: read
   issues: write
 
 jobs:
+  gate:
+    permissions: {actions: read, issues: write}
+    uses: ./.github/workflows/on-time-gate.yml
+    with:
+      window_hours: 240
+
   monthly:
+    needs: gate
+    if: needs.gate.outputs.skip != 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -71,7 +88,7 @@ jobs:
             const fs = require("fs"), o = context.repo.owner, r = context.repo.repo;
             const read = f => { try { return fs.readFileSync(f, "utf8"); } catch (e) { return "(no output: " + e.message + ")"; } };
             const bad = process.env.LIVE_FAILED === "true" || process.env.STATUS_FAILED === "true";
-            const labels = ["scraper", "inbox", "pbs", "links", "pi", "down", "live", "browsers", "backup"];
+            const labels = ["scraper", "inbox", "pbs", "links", "pi", "down", "live", "browsers", "backup", "watch", "watchfail", "renewal", "ontime"];
             const {data: all} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", per_page: 100});
             const alerts = all.filter(i => !i.pull_request && i.labels.some(l => labels.includes(l.name)));
             const month = new Date().toISOString().slice(0, 7);
@@ -82,9 +99,20 @@ jobs:
               "", "### Open alert issues: " + alerts.length,
               ...(alerts.length ? alerts.map(i => `- #${i.number} ${i.title} (${i.labels.map(l => l.name).join(", ")})`) : ["None."]),
               "", "Still done by hand each month: PI safety updates and Search Console figures (Claude), pharmacist approvals and backups (Ted).",
-              "Close this issue once read; next month opens a new one."
+              bad ? "This issue closes itself at the first monthly check that passes." : "Nothing to do: this issue is closed already."
             ].join("\n");
+            // Dec 2026: self-closing. A pass closes any open monthly issue (or files this month's already closed, so the
+            // email still arrives); a problem stays open until a later monthly check passes.
             const {data: open} = await github.rest.issues.listForRepo({owner: o, repo: r, state: "open", labels: "monthly"});
-            if (open.length) await github.rest.issues.createComment({owner: o, repo: r, issue_number: open[0].number, body});
-            else await github.rest.issues.create({owner: o, repo: r, labels: ["monthly"],
-              title: `Monthly check ${month}: ` + (bad ? "needs a look" : "all passed"), body});
+            if (bad) {
+              if (open.length) await github.rest.issues.createComment({owner: o, repo: r, issue_number: open[0].number, body});
+              else await github.rest.issues.create({owner: o, repo: r, labels: ["monthly"], title: `Monthly check ${month}: needs a look`, body});
+            } else if (open.length) {
+              for (const i of open) {
+                await github.rest.issues.createComment({owner: o, repo: r, issue_number: i.number, body});
+                await github.rest.issues.update({owner: o, repo: r, issue_number: i.number, state: "closed"});
+              }
+            } else {
+              const {data: made} = await github.rest.issues.create({owner: o, repo: r, labels: ["monthly"], title: `Monthly check ${month}: all passed`, body});
+              await github.rest.issues.update({owner: o, repo: r, issue_number: made.number, state: "closed"});
+            }

@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Cloudflare token for the monthly backup (GitHub secret CLOUDFLARE_API_TOKEN)",
+    "expires": "2027-07-31",
+    "note": "Hand-kept back-up date, used only if Cloudflare cannot be asked. Update it when the token is replaced."
+  }
+]

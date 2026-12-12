@@ -1,0 +1,27 @@
+# gamsa-helper (Dec 2026): a small Cloudflare Worker that does two jobs for gamsa.au. See README.md.
+#   1. Every 15 minutes it starts the GitHub checks that are due (GitHub's own timer runs them hours late).
+#   2. It receives email sent to enquiries@gamsa.au and updates@gamsa.au, forwards it to Ted's inbox as before,
+#      and keeps a copy in the site's database so it shows in the admin inbox (gamsa.au/admin).
+# Cloudflare deploys it from this folder on every push to main (Workers Builds, set up once in the dashboard).
+# Nothing here is secret. The two secrets (GITHUB_TOKEN, FORWARD_TO) are set in the Cloudflare dashboard:
+# Workers & Pages > gamsa-helper > Settings > Variables and Secrets. Never put them in this file.
+name = "gamsa-helper"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false      # no public web address: it only runs on its timer and for incoming email
+preview_urls = false
+
+[triggers]
+crons = ["*/15 * * * *"]   # one timer for everything; src/timetable.js decides what is due
+
+[vars]
+REPO = "teds096/gamsa"
+BRANCH = "main"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gamsa"
+database_id = "a7e08ec4-780c-447f-8cd8-2bae7ae329da"
+
+[observability]
+enabled = true
