@@ -100,18 +100,12 @@
     {
       "h": "Getting your name right on the label",
       "body": [
-        "The name printed on a dispensing label comes from the pharmacy's own software, not from the prescription. So a pharmacy can record the name you use. This works even when it is different from the name on your Medicare card or your script.",
-        "Ask at the counter when you hand the prescription in. Say which name you want on the label. Explain that your legal name may still appear on the script itself. Most dispensing systems have a field for the name a person uses (often labelled \"preferred\" or \"known as\"). Once it is set, it carries across to future labels.",
+        "Your name must be on your medicine label [31]. The national labelling standard asks pharmacies to consider the name you use [31]. Your prescriber can add that name to your script, in brackets [30].",
+        "Ask at the counter when you hand the prescription in. Say which name you want used [30]. The name held by Medicare may still appear on the script itself [30].",
         "If you want the name on your Medicare record changed too, that is a separate process through Services Australia [17].",
-        "Not every pharmacist knows where that field is in their software, and each system is different. A pharmacist who will ring their software support to find out is worth keeping. If you use the same pharmacy each time, you only have to have this talk once."
+        "When your name is in the pharmacy's system, the pharmacist can see it the next time you visit [30]."
       ],
-      "list": [
-        "Ask when you hand in the script, not after the label is printed",
-        "Say the name you want used, and how you want to be addressed at the counter",
-        "If the pharmacist is unsure how, ask whether they can check with their software support",
-        "Once it is set, it stays set for that pharmacy"
-      ],
-      "note": "A pharmacy can put your name on the label [30]. A prescription still has to carry the name held by Medicare for PBS claims [30]. So the two may not match, and that is normal.",
+      "note": "Pharmacies are asked to consider the name you use on the label [31]. A prescription still has to carry the name held by Medicare for PBS claims [30].",
       "nav": "Your name on the label"
     }
   ],
@@ -265,6 +259,11 @@
       "n": 30,
       "text": "Hava C. Top tips for supporting transgender patients. Australian Pharmacist. 28 July 2022. Accessed 12 December 2026.",
       "url": "https://www.australianpharmacist.com.au/top-tips-supporting-transgender-patients/"
+    },
+    {
+      "n": 31,
+      "text": "Australian Commission on Safety and Quality in Health Care. National standard for labelling dispensed medicines. Sydney: ACSQHC; 2021, pp. 9, 19. Accessed 12 December 2026.",
+      "url": "https://www.safetyandquality.gov.au/sites/default/files/resources/attachments/labelling2-publish-web-072aug21.pdf"
     }
   ]
 }

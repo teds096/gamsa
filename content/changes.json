@@ -1,4 +1,5 @@
 [
+ {"date": "2026-12-12", "version": "v21.5.2", "pages": ["/pharmacy"], "text": "Name on the label: lines with no source, about pharmacy software, were removed; the rest now cite their sources."},
  {"date": "2026-12-12", "version": "v21.5.1", "pages": ["/costs/authority"], "text": "Authority wording: a line with no source, about when the PBS listing was written, was removed."},
  {"date": "2026-12-12", "version": "v21.5.1", "pages": ["/medicines/testosterone-undecanoate", "/medicines/testosterone-gel", "/medicines/testosterone-cream"], "text": "PBS note: a line with no source, about when the testosterone listing was written, was removed."},
  {"date": "2026-12-12", "version": "v21.5.1", "pages": ["/clinician-guide"], "text": "PBS Authority wording card is now version 1.10: a line with no source, about the listing's age, was removed."},

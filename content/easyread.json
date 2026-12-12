@@ -602,9 +602,8 @@
             {
               "icon": "clock",
               "lines": [
-                "Some staff will not know how to do this straight away.",
-                "They may need to ring the people who make their computer program.",
-                "It is okay to ask them to find out."
+                "Tell the staff the name you use.",
+                "Your doctor can add it to your script."
               ]
             }
           ]
@@ -656,7 +655,7 @@
         "date": "2026-12-12",
         "fp": {
           "content/pharmacy.json#If you live outside Adelaide": "ff84e9000fe4",
-          "content/pharmacy.json#Getting your name right on the label": "e67312fa17a5",
+          "content/pharmacy.json#Getting your name right on the label": "fbdefa6ae63f",
           "content/pharmacy.json#What to tell the pharmacist, and what to avoid": "2238a0b41d7b"
         }
       }
