@@ -125,7 +125,7 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 1. Open gamsa.au on your phone using mobile data. If it loads, it was a short blip.
 2. Look at [cloudflarestatus.com](https://www.cloudflarestatus.com) for a Cloudflare outage. If there is one, wait.
-3. If it broke straight after a change: Cloudflare, Workers & Pages, gamsa, Deployments. Find the last good one and choose Rollback **\[check labels\]**. Then fix the file on GitHub the same day, because the next daily refresh publishes again.
+3. If it broke straight after a change: Cloudflare, Workers & Pages, gamsa, Deployments. Find the last good one and press its three-dot menu and choose Rollback to this deployment. Then fix the file on GitHub the same day, because the next daily refresh publishes again.
 4. Check the domain has not expired (VentraIP).
 5. The "down" issue closes itself when the site is back.
 
@@ -207,7 +207,7 @@ There is no date to change inside a page's own file (the About page, with its "u
 1. Make a new long random admin key in the password manager. This is ADMIN\_TOKEN, which the robots use to read the form database (people sign in with Cloudflare instead).
 2. Cloudflare, Workers & Pages, gamsa, Settings, Variables and Secrets: replace `ADMIN_TOKEN`.
 3. GitHub, the repo, Settings, Secrets and variables, Actions: replace `ADMIN_TOKEN` with the same key.
-4. Run Actions, Refresh site data, Run workflow. It goes red if the two keys differ. **\[check: Cloudflare may need a new deploy before the new key works\]**
+4. Run Actions, Refresh site data, Run workflow. It goes red if the two keys differ. **Cloudflare only uses a new secret from its next deploy, so before running that check, save any small change on GitHub (for example a changes.json line) and wait about 5 minutes.**
 5. Check two-factor sign-in still works on GitHub, Cloudflare, VentraIP, Google and UptimeRobot.
 
 ### Job 18: renew the domain (10 minutes)
@@ -310,11 +310,11 @@ Each **\[check\]** above is listed here. Tick one off once it is confirmed, and 
 - [ ] A credit card is saved in VentraIP for the auto-renew, and whether to keep gamsa.site (auto-renew is off).
 - [ ] The clinical review of every page is yearly.
 - [ ] How mail to enquiries@gamsa.au reaches the GAMSA Gmail, and who can sign in to that mailbox.
-- [ ] Whether Apple Passwords or Chrome holds the GAMSA sign-ins and recovery codes, and whether emergency access is set up.
-- [ ] Whether the backup secrets (`CLOUDFLARE_API_TOKEN`, `BACKUP_PASSPHRASE`) and Healthchecks.io are set up yet.
+- [ ] Whether Apple Passwords or Chrome holds the GAMSA sign-ins and recovery codes, and whether emergency access is set up. Bitwarden is also installed on Ted's Mac. The Passwords app locks itself, so Claude could not finish this check on 12 Dec 2026.
+- [ ] Whether the backup secrets (`CLOUDFLARE_API_TOKEN`, `BACKUP_PASSPHRASE`) and Healthchecks.io are set up yet. The backup secrets were not, going by the 2 Dec 2026 backup run.
 - [ ] Whether Bing Webmaster Tools is set up.
-- [ ] Whether Cloudflare branch previews are on, and the exact Rollback button wording.
-- [ ] Whether a new `ADMIN_TOKEN` needs a new deploy before it works. Whether to allow an emailed one-time code for the gamsa.au/admin sign-in (it also changes the account's other Access app, so Ted decides first).
+- [ ] Whether Cloudflare branch previews are on.
+- [ ] Whether to allow an emailed one-time code for the gamsa.au/admin sign-in (it also changes the account's other Access app, so Ted decides first).
 - [ ] Whether TGA, PBS and NHMRC still offer email alerts.
 - [ ] Name a backup person. None yet (Ted, 12 Dec 2026).
 - [ ] Whether GAMSA has social media accounts (for example Facebook or LinkedIn) to hand over.
