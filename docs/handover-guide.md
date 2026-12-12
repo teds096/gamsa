@@ -60,6 +60,27 @@ There are 20 recurring jobs. Most start with an email from GitHub, so the main h
 - When BlaQ replies: the Aboriginal and Torres Strait Islander page is built but held. It goes live only after Ted approves.
 - 1 Jul 2027: job 17. About 25 Sep 2027: job 18.
 
+## How GAMSA spots clinical updates
+
+Robots on GitHub check for news that could make a page out of date. They never change clinical wording themselves. Each one opens a GitHub issue, which GitHub emails to you, and a person decides what to do.
+
+| When | What the robot checks | What you get |
+| --- | --- | --- |
+| Every day | TGA medicine shortage data for the Supply page, and that this data still matches the medicine pages | A "scraper" issue, only if it fails |
+| Every Sunday (the email comes Monday morning) | 10 guideline, regulator and news pages, looking for new items that mention a GAMSA medicine or gender care: NHMRC guidelines and puberty suppressant advice, AusPATH standards of care, TGA safety alerts, TGA news, PBS news, Health Department news, Queensland Government statements, the RCH gender service, and UK HRA news (PATHWAYS trial) | A "watch" issue, "Clinical and policy updates to read", listing each new item with its link |
+| 1st of each month | PBS prices and Safety Net figures (the site updates these by itself), brand premiums and listings, revised product information and consumer leaflets, and broken outside links | "pbs", "pi" and "links" issues, when something changed |
+| 2nd of each month | The whole live site, and whether the daily robots are running | A "monthly" issue with a report |
+| Every Monday | Nothing new: it rolls up the week | The Monday digest email, listing every open issue and failed check |
+
+**Some sites block the robot.** NHMRC, TGA and the Health Department refuse GitHub's robot. On its last run (7 Dec 2026) it could read only 5 of the 10 pages: AusPATH, PBS news, RCH, Queensland and UK HRA. Today Claude checks the other five from Ted's Mac. Without Claude, get their news by email instead (job 12).
+
+**Who reads the flags after handover:** someone with clinical knowledge, ideally a registered pharmacist, because a flag can mean a change to a dose, a warning or who can get a medicine.
+
+1. Open the issue from the email and read each item it lists, following its link.
+2. Decide whether any GAMSA page now says something out of date or wrong. Most weeks the answer is no.
+3. If a page needs changing, update it (job 13), with a source for every clinical fact.
+4. Close the issue with a one-line comment: what you changed, or "Read, nothing to change".
+
 ## How to do each job by hand
 
 Each job below needs only a web browser and the accounts in section 5. None of it needs Claude. Rough times are guesses.
@@ -120,15 +141,17 @@ Each job below needs only a web browser and the accounts in section 5. None of i
 
 ### Job 12: clinical and policy news (15 minutes a week)
 
-The robot that watches guideline, TGA, PBS and policy pages cannot reach those sites from GitHub, so today Claude runs it from Ted's Mac each Monday. The simpler way without AI is email alerts.
+Each week, read the "watch" issue and follow the four steps under "Who reads the flags after handover" in the section How GAMSA spots clinical updates, above. Because NHMRC, TGA and the Health Department block the robot, also get their news by email:
 
-1. Sign up for email alerts from TGA safety alerts, PBS news and NHMRC news, sent to the GAMSA mailbox. **\[check each site still offers email alerts\]**
-2. Check the AusPATH standards of care page every few months.
-3. When an alert touches a GAMSA medicine, read it and decide whether a page needs changing.
+- Sign up for email alerts from TGA safety alerts, TGA news, NHMRC news and Health Department news, sent to the GAMSA mailbox. **\[check each site still offers email alerts\]**
+- Every few months, read the AusPATH standards of care page in full. The robot watches it too, but a new version needs a person to read it.
+- When an alert touches a GAMSA medicine, read it and decide whether a page needs changing (job 13).
 
-### Job 13: changing page wording (15 minutes for a small fix)
+### Job 13: updating a page by hand (15 minutes for a small fix)
 
 Each page's words are in the `content` folder on GitHub, in a file whose first line is the page's title. For example "Costs and the PBS" is `content/costs.json` and "Doses and formulations" is `content/dosing.json`. Medicine pages are all in `content/medicines.json`, and Easy Read guides are in `content/easyread.json`. Notes on the Supply page are in `data/manual.json`.
+
+There is no date to change inside a page's own file (the About page, with its "updated" line, is the only exception). The date readers see comes from content/changes.json ("Last updated") or content/review-dates.json ("Last reviewed"): steps 5 and 6 below. Cloudflare rebuilds the site a few minutes after each change, and if the build fails, the live site stays as it was.
 
 ![Change words on a page, on the GitHub website, in five steps: 1, find the file by searching the repo for a sentence from the page. 2, open the file and press the pencil (Edit this file). 3, change only the words inside the quote marks, keeping every quote and comma. 4, press Commit changes, write what changed, press it again. 5, wait 5 minutes, look at the page, and check the Live check is green. Then, every time, add one line to content/changes.json. If the page did not change after 10 minutes, the build failed: open the file's History and fix the missing quote or comma.](handover-pictures/4-change-a-page.svg)
 **A small fix, straight on the GitHub website:**
