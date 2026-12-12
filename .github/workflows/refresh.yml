@@ -34,7 +34,7 @@ jobs:
 
   refresh:
     needs: gate
-    if: needs.gate.outputs.skip != 'true'
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04   # pinned: ubuntu-latest moves to Ubuntu 26 from 19 Oct 2026
     env:
       # daily | monthly | all (by hand). Monthly steps run for monthly and all; the weekly watch for daily (on the Sunday) and all.

@@ -98,28 +98,50 @@ def items(url, text):
     return out
 
 def fetch(url):
-    """(page text, how it was read). Direct first; if the site turns GitHub's servers away, ask the Internet Archive
-    to save the page now and read that copy (Dec 2026). Raises when neither works."""
+    """(page text, how it was read). Direct first; if the site turns GitHub's servers away, read a fresh Internet
+    Archive copy instead (Dec 2026). Raises when neither works."""
     try:
         r = requests.get(url, headers=UA, timeout=15)
         r.raise_for_status()
         return r.text, ""
     except Exception as e:
-        why = type(e).__name__
+        return archive_copy(url, f"the site turned GitHub away ({type(e).__name__})")
+
+
+def archive_copy(url, why):
+    """Ask the Internet Archive to save the page now ("Save Page Now", which these sites let in), then read that copy.
+    If the save does not say where its copy is, use the newest good copy the Archive has, if it is under FRESH_DAYS old."""
+    ts = None
     try:
-        requests.get("https://web.archive.org/save/" + url, headers=ARCHIVE_UA, timeout=120)
+        r = requests.get("https://web.archive.org/save/" + url, headers=ARCHIVE_UA, timeout=120, allow_redirects=False)
+        m = re.search(r"/web/(\d{14})", r.headers.get("Location", "") + " " + r.headers.get("Content-Location", ""))
+        ts = m.group(1) if m else None
     except Exception:
-        pass   # the copy may still have been made; the read below decides
-    now = dt.datetime.now(dt.timezone.utc)
-    r = requests.get(f"https://web.archive.org/web/{now:%Y%m%d%H%M%S}id_/{url}", headers=ARCHIVE_UA, timeout=60)
-    r.raise_for_status()
-    m = re.search(r"/web/(\d{14})", r.url)
-    if not m:
-        raise RuntimeError(f"{why}, and no Internet Archive copy")
-    when = dt.datetime.strptime(m.group(1), "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc)
-    if (now - when).days > FRESH_DAYS:
+        pass
+    for attempt in range(3):
+        if ts:
+            break
+        try:
+            rows = requests.get("https://web.archive.org/cdx/search/cdx", headers=ARCHIVE_UA, timeout=60, params={
+                "url": url, "filter": "statuscode:200", "limit": "-1", "output": "json", "fastLatest": "true"}).json()
+            ts = rows[-1][1] if len(rows) > 1 else None
+            break
+        except Exception:
+            time.sleep(20)
+    if not ts:
+        raise RuntimeError(f"{why}, and the Internet Archive has no copy")
+    when = dt.datetime.strptime(ts, "%Y%m%d%H%M%S").replace(tzinfo=dt.timezone.utc)
+    if (dt.datetime.now(dt.timezone.utc) - when).days > FRESH_DAYS:
         raise RuntimeError(f"{why}, and the newest Internet Archive copy is from {when:%d %b %Y}")
-    return r.text, f"via an Internet Archive copy of {when:%d %b}"
+    err = None
+    for attempt in range(3):
+        try:
+            r = requests.get(f"https://web.archive.org/web/{ts}id_/{url}", headers=ARCHIVE_UA, timeout=60)
+            r.raise_for_status()
+            return r.text, f"via an Internet Archive copy of {when:%d %b}"
+        except Exception as e:
+            err = e; time.sleep(20)
+    raise RuntimeError(f"{why}, and the Internet Archive copy would not load ({type(err).__name__})")
 
 
 def alert_emails():

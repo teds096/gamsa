@@ -38,7 +38,7 @@ jobs:
 
   analytics:
     needs: gate
-    if: needs.gate.outputs.skip != 'true'
+    if: ${{ !cancelled() && needs.gate.outputs.skip != 'true' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:

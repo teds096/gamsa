@@ -3,7 +3,8 @@
 
 Run weekly by .github/workflows/expiry.yml (Cloudflare's gamsa-helper Worker starts it on time, Monday 09:15 Adelaide).
 It reads each date from the source itself where it can, so a renewal is noticed without anyone editing a file:
-  - the gamsa.au domain: the .au registry (RDAP). VentraIP auto-renews it with a saved card.
+  - the gamsa.au domain: the .au registry (RDAP) if it ever gives the date; it did not in Dec 2026, so the date kept
+    in tools/renewals.json is used. VentraIP auto-renews it with a saved card.
   - the website certificates (gamsa.au, www.gamsa.au): from the live site. Cloudflare renews these by itself about
     30 days ahead, so this only warns when one gets close to running out (14 days).
   - Cloudflare API tokens saved in GitHub (CLOUDFLARE_API_TOKEN for the monthly backup, CLOUDFLARE_ANALYTICS_TOKEN):
@@ -125,6 +126,8 @@ def main():
             if when is None:
                 rows.append((name, "unknown", note)); continue
             note += "; using the date in tools/renewals.json"
+            how += (" Once it is renewed, change its date in tools/renewals.json (on GitHub: open the file, press the pencil, "
+                    "edit, Commit changes) so this reminder moves on.")
         days = (when - NOW).days
         rows.append((name, when.strftime("%d %b %Y"), f"{days} days left" + (f" ({note})" if note else "")))
         if days <= warn:
