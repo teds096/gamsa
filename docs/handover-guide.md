@@ -290,7 +290,7 @@ Nine parts would be hard for one person without AI. Most get easier with a one-o
 | 29 printables (PDFs) | Built and branded with tools on Ted's Mac | Edit the Word masters and save as PDF. Consider fewer printables |
 | Diagrams on pages | Drawn by code from definitions in the content files | Numbers can be edited in the file. New diagrams need a developer, or leave them out |
 | Clinical and policy news watch | Runs only from Ted's Mac | Email alerts from TGA, PBS and NHMRC (job 12) |
-| The hub | Lives in Ted's claude.ai account | Moving onto gamsa.au (planned). Until then, a shared Google Sheet |
+| The hub | Lived in Ted's claude.ai account until 12 Dec 2026 | Now on the site at gamsa.au/admin/hub, behind the Cloudflare sign-in. Its lists are kept in the site's database and edited on the page, so it needs no AI |
 | Alerts reach only Ted | GitHub emails only the account owner | Make the successor a repo watcher, and add them to UptimeRobot |
 
 **One-off fixes worth doing before a handover** (suggestions only; nothing has been changed):
