@@ -1,4 +1,4 @@
-name: Probe (temporary)
+name: Probe (temporary) 
 on:
   push:
     branches: [claude/project-thread-6hrryi]
@@ -25,8 +25,3 @@ jobs:
           echo "----- watch.md"; cat /tmp/watch.md
           echo "----- watch-unread.md"; cat /tmp/watch-unread.md 2>/dev/null || echo none
           echo "----- state"; python -c "import json;s=json.load(open('data/watch-state.json'));[print(v['checked'],len(v['seen']),v['name']) for v in s.values()]"
-  expiry:
-    runs-on: ubuntu-24.04
-    steps:
-      - uses: actions/checkout@v7
-      - run: pip install requests && python tools/expiry.py && cat /tmp/expiry.md 2>/dev/null || true
